@@ -1,0 +1,1902 @@
+{
+  "source_ZIP_SHA256": "db8068682b345b5c5ff69dd4d634e1b1d29e0e2548e34cc754b75be810a8c51e",
+  "source": "CLI124 nonshipping source344 from actual0.10.60",
+  "resource_reuse": "Unchanged UIassets/translations/vendorSDK/documentation and vetted domain services are explicit reuse; not claimed to be newly written. Old main/Admin/DB/Settings/Plugin runtime classes excluded.",
+  "excluded_runtime_files": [
+    "ai-editorial-desk-for-wp.php",
+    "includes/class-admin.php",
+    "includes/class-db.php",
+    "includes/class-plugin.php",
+    "includes/class-settings.php",
+    "includes/class-cli.php"
+  ],
+  "reused_files": {
+    "FREEMIUS-SDK-VERSION.txt": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+    "composer.lock": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f",
+    "includes/class-support-diagnostics.php": "783ee2babd189a0acf0ba0cc96da25a9f0436ca8e4f232b8e1f88a01bda73072",
+    "includes/class-budget-policy.php": "dc476b80fc1828b45a4a0d6c2fbbbb5d38a5d73a6a03859d1b3e6a751a05a635",
+    "includes/class-provider-registry.php": "d438c862a85e65e27691d2f38a413e4a10f1319f65bbe8d8a464930e84ba8d9e",
+    "includes/class-awin-affiliate-provider.php": "714666ffff44f11fcc761fa3ed8001abe8c183995b5c69039e91ac6676dc1b84",
+    "includes/class-social-connectors.php": "cf114d52750069d51fbb1fdd5266bf7eddd4a5087bfc9e8a9fdab551d5e730cd",
+    "includes/interface-compatibility-watch-contracts.php": "49665866254ce7f4c41bbb4f4eaa9f1ab74464ed6799486b43acd420b69a00e2",
+    "includes/class-internal-link-presentation.php": "a4bfba37427df4d9f3a2ced570d93f5c36313f0ce936b6ff8b0264ec38b6467c",
+    "includes/class-google-oauth.php": "7ac0a22988f2044e24f41357dc9e8a512b4d2aa7736395952835a5cc8e069f77",
+    "includes/class-language-context.php": "b0f1aa315ef0007799027aca64cbe5fcaa19bf6ca918fce0fbbe66f7a74c6ee5",
+    "includes/class-ai-provider.php": "c7b8f7a0c8836edd545a8e3c6731f0cebc1f05f2324a689c838afdefda17b23c",
+    "includes/class-language-registry.php": "bc7ec75611fcef461fc432829b287b029b42d1e8e625010dfa6c661281a278e0",
+    "includes/class-affiliate-record-store.php": "cb11235ddcde5d0cbfe5048d6a0af2b8100bfb7c16ee74934fbd386eaa1b3e5d",
+    "includes/class-diagnostics.php": "a2e7dbba9f0ecd2e4ae9b36bce4c789974c7e38f572983efb21bdb4bc534efaf",
+    "includes/class-rewrite-preparation.php": "c70c793396fd9380f121e508f8a93c046b9128cac9b542a1460a54c01b77e02a",
+    "includes/class-commercial.php": "d093fe890b3c84310a833e0ea15186e8893c28ba81f70daf77d7bbe65853f911",
+    "includes/class-budget-status.php": "057fd4ba63784690ccae04c11950dbec4d3f32daf52c00000fd17a6825eee7ee",
+    "includes/class-entitlement-resolver.php": "82bfed4e81db6cc77d3a214a751dc51f04fcb09752cf1ea4c5592c8397234d67",
+    "includes/class-package-inclusion-policy.php": "8be19b26f97512e1516d937cf35d35a22c2c6d0a41b4cc2938587086c949abe7",
+    "includes/class-editorial-understanding.php": "4800fac721b95594f5217ae14cc3c411bdd4fa890c5ced873159a6292c4f75d8",
+    "includes/class-rakuten-advertising-affiliate-provider.php": "052bc221f9cadd29c1c0afec4be11f3af456911f19b66e63047491055c9fee5b",
+    "includes/class-provider-state.php": "69792fa50bdef185f5e692f11b62fec9d32088f539fbd06e8b3789a44e187ecb",
+    "includes/class-internal-audit.php": "e33e1c0d0c761b78790a64f9c17c90b77a157e3c35f75e14291e3d234fcd5da2",
+    "includes/class-youtube-article-evidence.php": "2cc72a362f13a17347dc16529c80608f54cab0cc0fb1261a88f2eaed1eee817c",
+    "includes/class-content-rules.php": "0880bcc2bd28de5c7fa28d609d02362416300d192ca321d51a171ccdfe294f68",
+    "includes/class-abilities-adapter.php": "98ba6f13f1b1263428255e907ab0e8b7d4e2bc03428d04b9a74c36d3f2b3d51e",
+    "includes/class-internal-links.php": "6b1a6db379e57aa00eb97e3ad202ba3b9d64903ac4791942a5e997e3e404cce2",
+    "includes/class-job-supervisor.php": "c1fdb57f999639140878a2bce54d5002bb75d0aaae168e420e34e5099aa9eaf3",
+    "includes/interface-p0-contracts.php": "0bdea7ee3d180f65718a82dbcb65b07dbc8c3435aee07eb114126cee10460f62",
+    "includes/class-templates.php": "d8ff8ae6eda92475d8bfcfe10d28e05f921540eb8496b5b0742d0036dd2e5ec5",
+    "includes/class-article-context.php": "4ead1cfc3a1614dfd2313466e2fc07af24422921a686469de2d6ed640f8b03b2",
+    "includes/class-setup.php": "cf14ef087958195d7340fab659e76ca76bb33f76798f7b0167e1c2d614fb054f",
+    "includes/class-external-ai-registry.php": "795ac95729befd6d19462e77d248136cc35bb4af4e9a2745ebc27e4c05970dcf",
+    "includes/class-notifier.php": "55758c0a72a94b874294745e31dbf9cd350fe11a4dc1c291767fc8556ce8d34f",
+    "includes/class-article-artifact-metadata.php": "fefda6673d815dcb826beb91ba196f681156199c93eaedaddef57b75b06cfa8a",
+    "includes/class-service-connection.php": "7fe2d2cdd39190c9b9cf74ec39b08470e760415191ff135030dac46cd2117f76",
+    "includes/class-site-editorial-report.php": "d0e063a85e9a480d66b4c4e8c51a43775c2bf05b6ec7294b9e59adfde7478239",
+    "includes/class-integration-registry.php": "890a1afba59ad68db6a5241c7c54e01a7e5813ad74d29993555651335236f071",
+    "includes/class-seo.php": "909737be37f1f302e80baabc97e55ba94aa2e032ca80ddbb5095a5de3592637c",
+    "includes/class-capability-registry.php": "9577969770f149b7eef51ce1a3461cb908fe2c9da6edb79a94b6e51993502787",
+    "includes/class-site-profile.php": "d34ac2e257e389318f5d868cb2cb7691ed4e98538d50813bb4058b049304d6ae",
+    "includes/class-openai.php": "c5d0ed59a629df189335cce6865b1c0989bda3a6597156bed6cb6ab7500d24d1",
+    "includes/class-social-preparation-store.php": "9b865abef91b893f1751bf354deb418692490bb91772b683c54c8a8e8fee176f",
+    "includes/class-monetization-profile.php": "293cde18b161ed9e787c2ff064253d17a625d4b159b254f139210484142d3f21",
+    "includes/class-market-data.php": "06bc66ddb9e5b95ec70cc667c250d5c2fbe995b4daa4af02ee609c293db1a40a",
+    "includes/class-affiliate-executor.php": "0af8891ab7199dc97b5c688f6787851ab06a7e2a1dcc0c2ea91163cd925fddfe",
+    "includes/class-compatibility-transport-policy.php": "f609c2abbedd3450b3ff29ebc067472f159810ab1cf51517856aac855c023d9e",
+    "includes/class-compatibility-trusted-keys.php": "87881ebeb9a7aca5f2424823b7d9f7e3f6b13b43bb45b8253bf4a0af486219e0",
+    "includes/class-cover.php": "770ca755de30d398695132103388fe06309c7da18afa1b297b9d71953a253789",
+    "includes/class-admin-ui-format.php": "027c94e9c5cf8c5de6782a31b38c32154986ee35d2aa36414e67723218bb5c01",
+    "includes/class-wp-ai-client-adapter.php": "b6ea72c0cd9d3016f22abf17e6770f06401bcb2766139b3dc344c5d37cc2b6a7",
+    "includes/class-content.php": "71fb2a7857506fe23ef4f38e3e5c36055eb91f639fa8a02fe9ef1e19db599ca0",
+    "includes/class-corpus.php": "31a7aa7fc5c63252ed31074d31729f10ca5c38f0904d9376a5307fa17934937d",
+    "includes/class-dependency-registry.php": "54b252220c244aaa4947c63144364a3786faf31c7cd921fa0cd3be6552d7d90e",
+    "includes/class-compatibility-verified-cache.php": "4d688f20b5fd15d3e6ad3c14730f547034acd315e7716f10b0a7fc16b037e73c",
+    "includes/class-site-editorial-profile.php": "90d9fd76f990d2a678ee807d2d8bd15f6766240bed00cdc6c457e11495061b53",
+    "includes/class-manual-affiliate-provider.php": "e62f1d61f1d5b83eaa6520632a2c9956d89b12da953456bae31f39a75e572e61",
+    "includes/class-reference-files.php": "242c6c011c5350ce92e86e93ec6bc60c773a0dc277e57b6bead30fb3c71768a6",
+    "includes/class-connection-state.php": "df275cdade2ed4cd1bb4e3a870324faeb4e4e94c68a0c4ca39cc96cb1b45b1c8",
+    "includes/class-editor-adapter.php": "cf826eaea345100d76dbcb53394fe08d07e34ad2dc860079d9669e7f2d647628",
+    "includes/class-run-recovery.php": "4356b396023786320b1e5eb809f711ce7f884233e9193787e726e2514092a1df",
+    "includes/class-selector.php": "f25393cd5773f5274412e84968fdb8aa55c6beef7bd254b583f500340eaa02a2",
+    "includes/class-new-article-research.php": "cb348119839e1f1a94cdb1f9d3aff685e59fe8f6f80a20c186103805008cef68",
+    "includes/class-compatibility-watch.php": "a150cec098ee59e994858c4eb6bd94ac772075353c8ca3fcea0f1a1100babaa8",
+    "includes/class-new-article-content.php": "9781218dfee3744358090ff7823f1fa721985ec08c0e9683a79064cdace556ac",
+    "includes/class-portability-audit.php": "f93fe771d5889d365924ae5d498135922ea4a75efe88b319e12979ebb77751f8",
+    "includes/class-opportunity.php": "6b6f75b3d01b85c016197a33c48c98e947fc356cf0d7035621083bb411c292cf",
+    "includes/class-swell-integration.php": "561c3b35102287528c5be5ed5f4230f2fc44d271fc04ca5f1f6ed19b681e2d73",
+    "includes/class-market-context.php": "d6fd8a02ecde3fe0da8c688ddbb17ce55eaf520877b26934951f69ce3636c5d9",
+    "assets/sdk-locale.js": "f814e0c6014680481d6b3396b235f1dc5b73bfb47de3f1549dc11703bdbde760",
+    "vendor/autoload.php": "fed65c264c900386589ac84e9dd6c7bd3d3324c2b7b9c86653d0c4ca292a68d6",
+    "languages/admin-ui-ownership-allowlist.json": "c54266c0b270009780a461d25e4a3f54fbc102956f22c759b25eec26bcd02dd7",
+    "languages/ai-editorial-desk-for-wp-sdk-composition.json": "c60ccc9997664aeecfca03dbfc14b5d1f2cbb6f18c553443f9b6660627362578",
+    "languages/ai-editorial-desk-for-wp-sdk-overrides.json": "ac6e23f14988a5b7cd7199c9c10eb40d49e0f5c3902c23a5e31bb8a1a056a590",
+    "languages/ai-editorial-desk-for-wp-sdk-context-ja.json": "6762c06db34129db1d42aecdd7f091fb675bb051e3cfd2d8ade4fd047488a38c",
+    "languages/glossary.json": "c27dcdad5199b0866d748a5135cc1c592ffe634f93ad9af224200ab3a1eeb748",
+    "languages/ai-editorial-desk-for-wp-sdk-ja.json": "5de253ae563bd93d07067f5386756598bb2c0ab6aa44b402dee821c66849ee16",
+    "languages/ai-editorial-desk-for-wp-sdk-en_US.json": "3068cd7b960e95124b761dab1e70598f7168ac9dabf52fb6dc5d4d12572452f8",
+    "languages/ai-editorial-desk-for-wp-admin-terms-ja.json": "589701ce1b345c91b87a75b0950fb1ac52dc3a16dc7797197cef6a675a802b80",
+    "languages/README.md": "d468221753e052d57f4f1511337011dae75570c9dd3d2071d8da50f1b9c9899b",
+    "languages/sdk-cached-notices.json": "51102519bb5d5d20f348b913955172a6a7de2542d65e2da5a785ca90c74e5a31",
+    "bin/cron.php": "f10d8c83678942bd37dc49d94b5d9ef6e1c1a8daa1daadf5f689a89acfa7d558",
+    "assets/fonts/LICENSE_OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "assets/fonts/README.txt": "9d388e33bd65136bb6cec7793ffbce924a13a941c5a2cdc0cb5d3cb0a4c39be2",
+    "vendor/composer/LICENSE": "7855ac293067aebe7e51afdd23b9dea54b8be24187dbecc9b9142581c37f596c",
+    "vendor/composer/installed.php": "099556f3d0972eb2724541214f698abc90f474acae860082f2054cdf3ecdbbad",
+    "vendor/composer/autoload_static.php": "84f9d3a49810e79bd35b46dbbd45f8cfadec2470890038178174b9f095ddf171",
+    "vendor/composer/installed.json": "eea412cb3287d45715d36f15b3b02d18cc204fb687f23be2859471671f94116c",
+    "vendor/composer/InstalledVersions.php": "ea5a4b15026b0ac62f729994780823665b58348ed091b2e77bf321f978cd6470",
+    "vendor/composer/platform_check.php": "a35a93ad352c7c414cd970603b92d1b8f0e01c96108d2e0febfbdc7c9558f1fa",
+    "vendor/composer/autoload_real.php": "d062eb1772ab666a624710e37bf05760047f0ecf7fb09b6812608dc91a4d4de4",
+    "vendor/composer/autoload_namespaces.php": "ede505407590638a435137f4e060136f1008de79fc169b3de9793423b0cea38c",
+    "vendor/composer/autoload_psr4.php": "fba9cc51f6d20bb405fd41d8496349a28151206e4e81f0cd4d7395adfab54e0a",
+    "vendor/composer/autoload_files.php": "429f7c08f4d8841a05c11de9dd661c9947646b8a525ec2da1efc7f98385f4e4d",
+    "vendor/composer/autoload_classmap.php": "375085d0d6690301081436cd75755cb2c882f8a7f6fc385c8814a11734fc413a",
+    "vendor/composer/ClassLoader.php": "d4b2313e562edf942838ec316d983c1a3459ca67da3e5658e861200b0b3693c2",
+    "vendor/freemius/wordpress-sdk/config.php": "f7b6ffbd5c2e7c5fc61deb18b2839dd85875e494e4dff54de13ee7525fcbeb00",
+    "vendor/freemius/wordpress-sdk/start.php": "46a9f263e38423b0b5015c7d3ce9c46debeda63673dde3a173e5d121194d06e2",
+    "vendor/freemius/wordpress-sdk/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/require.php": "6f31eb9adc5a5ae1e6c25bcd7bc86b9b1aa0ccc5d27c4f5f6786b09975442336",
+    "vendor/freemius/wordpress-sdk/LICENSE.txt": "b98fbb37db5b23bc5cfdcd16793206a5a7120a7b01f75374e5e0888376e4691c",
+    "vendor/freemius/wordpress-sdk/templates/tabs-capture-js.php": "6ad031764f84bd4f3ea59ed69b5db3037e5c171aab2ec0a0686095b597a5e7d7",
+    "vendor/freemius/wordpress-sdk/templates/sticky-admin-notice-js.php": "d0dabcf01eefb89c29a655cda333e493e1c2136d1fee20dc26a1d3fc69f20228",
+    "vendor/freemius/wordpress-sdk/templates/tabs.php": "e7890df020fbf02c9dbf25433e5f1754b9d21ceec8c6e3736e465ddff10dcdc1",
+    "vendor/freemius/wordpress-sdk/templates/plugin-icon.php": "b5794c503ac93125c564fe4a30af25ab0ad4c37b1520c476886a50959b8fe04e",
+    "vendor/freemius/wordpress-sdk/templates/add-trial-to-pricing.php": "9e8025201e7c8d08560c20e0e3654ef915ec05903960ec1a9e9577eade023c0b",
+    "vendor/freemius/wordpress-sdk/templates/api-connectivity-message-js.php": "697ab706e6cc4f13c846f3a9f768e72a1aa62aa645f1f62d77a41f35e4e9b1e9",
+    "vendor/freemius/wordpress-sdk/templates/secure-https-header.php": "d6a5020e8b0b5fcae901cabeeb54bfe3cbed8f19d79918872cfa106f51e67d8e",
+    "vendor/freemius/wordpress-sdk/templates/account.php": "af3c6f4e153e6a84351e9f67c742b0a9eb73fc3c07b57ed6762bb8d1c348534d",
+    "vendor/freemius/wordpress-sdk/templates/connect.php": "027e67eb905681fac97adbc37c8dc5642f4feb49199ebcc556048e784d5987a8",
+    "vendor/freemius/wordpress-sdk/templates/auto-installation.php": "e1c4de12807e39bb607e849e72734e52fd53605ec9be6ec12799fe541a67ac71",
+    "vendor/freemius/wordpress-sdk/templates/contact.php": "04b7c240b0864d3f80432f71dd2c1d788d05841eaf538a759212c02a12647ee3",
+    "vendor/freemius/wordpress-sdk/templates/debug.php": "cfca7c6c046bb696ec37fc0f057517c49967473690b78176577706e99cf2186d",
+    "vendor/freemius/wordpress-sdk/templates/gdpr-optin-js.php": "271f0655b6d2135329dd1da29517e5122ce6661e6faeb20833ebd47789a9a605",
+    "vendor/freemius/wordpress-sdk/templates/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/admin-notice.php": "745627875e2338058cc03c733debac934cc50131132c9ea88cea320e52ad4d06",
+    "vendor/freemius/wordpress-sdk/templates/email.php": "db149f416aad88b58cf718d54818d87c26865ed2442a0482858720c0a700c2b1",
+    "vendor/freemius/wordpress-sdk/templates/clone-resolution-js.php": "f38e917d5d66ff813bb4daaa0c5830671e48bbcdb8f9e59fb42ea53831b73603",
+    "vendor/freemius/wordpress-sdk/templates/checkout.php": "0c79f88b582afe59502a2a95db3a9b530b0872084df2d1c59ffc4301b0299d17",
+    "vendor/freemius/wordpress-sdk/templates/ajax-loader.php": "8dc4887d9b97b282dc08ec6aedada447bbabb42cacc82b93f81264362c42383b",
+    "vendor/freemius/wordpress-sdk/templates/add-ons.php": "f2061448c473b1d9a6cddb2551adf57b91ebd93353dc7b93576ec857a7b9c876",
+    "vendor/freemius/wordpress-sdk/templates/pricing.php": "e0ef6de47b727a4c1be1f48227395a9460c46b4e308ea8022cef0ac173cf4390",
+    "vendor/freemius/wordpress-sdk/includes/fs-core-functions.php": "eb5d87fbe692006ca2f6c3a30211169100704ed1dce1ed339a03531e844c4b9c",
+    "vendor/freemius/wordpress-sdk/includes/class-freemius-abstract.php": "7419cf4a382b04fe8b49572e101830a6985821bb5bd1aef443054c3f4083be32",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-user-lock.php": "bc7a341375284146f83636a1ef9eabd45f7ffe68b60e8fdc6dacf9f716ba301c",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-lock.php": "aa1576f8c1e31f94c4ae2efbeb2bb9d9778c62104a597f19524eee4409c4babd",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-storage.php": "dbee5c01bec9bae18eebd7b7c08c1b88abcb5d208e80c6ee5ad213259aa0545d",
+    "vendor/freemius/wordpress-sdk/includes/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-hook-snapshot.php": "29a08ce2304d538220b8a92e0e0f59271571607ad87ed8904822c63ac51cbb9e",
+    "vendor/freemius/wordpress-sdk/includes/fs-plugin-info-dialog.php": "cfba99ae71305cb0decac134e9e81cf7645cc77875c57a6a01586596061f8e32",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-security.php": "8692b7b76fc8ce4c64644a398583db0651fbdc89d5043d0c1be32455498d9da4",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-plugin-updater.php": "b26d4e928f06f2ff19dda3d891ee42533ef37aaba57a85c30ed0358e6a0177ee",
+    "vendor/freemius/wordpress-sdk/includes/class-freemius.php": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-logger.php": "a9bfa21e6c0aa8cdba7c8fd4b724524b2658cbf215966616c1d35c48f28f365c",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-api.php": "4f99778e4e4a86e1de1379e880eff967cc5a9d604887dff553180a9785422d63",
+    "vendor/freemius/wordpress-sdk/includes/l10n.php": "e4e6555be7898eeee72aed3c5410d3c4beccfc9e0c339e205fbac421d970ee4b",
+    "vendor/freemius/wordpress-sdk/includes/fs-essential-functions.php": "0e39a73fe3d50996900c2cfab3ecc35dc42c1b7b72959ed4daa7c22c364d5fa0",
+    "vendor/freemius/wordpress-sdk/includes/fs-html-escaping-functions.php": "348faa4daa7982aea42b8fdfcaaf866b16ff8c02c538cee0edea53a8b0d441c1",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-options.php": "b502fc036e2b6a84ff7b49f7eb52d27c223fad28ff5fa76f64f9c0a4cd99a78a",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-garbage-collector.php": "9f37edea83a9c166213f5e7b3888ee2f3affba672cc2588c26d2429fe2803765",
+    "vendor/freemius/wordpress-sdk/includes/class-fs-admin-notices.php": "25e11373d368bb35d6624fb5b1cea36999cc3225a0558c505d550b65c2f6b533",
+    "vendor/freemius/wordpress-sdk/assets/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/languages/freemius-it_IT.mo": "1bc8abcbdf83359fd0969ef7aee3dc05a71505aee896bc388384b7c79b45eab3",
+    "vendor/freemius/wordpress-sdk/languages/freemius-zh_CN.mo": "f3708281afff3e9c60162236d00189a66bcb5fdc9529545430557c570b5086b5",
+    "vendor/freemius/wordpress-sdk/languages/freemius-fr_FR.mo": "97f4e919760c8ac2d1099bd45c387af6a2e7a7ea53f97ec50b15594af29b403c",
+    "vendor/freemius/wordpress-sdk/languages/freemius-ta.mo": "0623b91f12bbbce348cb152d52a2d6185f6651f85dd829e8d818dc1bc467cf0f",
+    "vendor/freemius/wordpress-sdk/languages/freemius-da_DK.mo": "8a17c612443e168fea40c662345c93e7ba93d45bc47aae8759c4ec12b7deb422",
+    "vendor/freemius/wordpress-sdk/languages/freemius.pot": "f79b3bc011089abaf11bee8b4a1df08ad6042ded40b5f19d67e5420b9d344f20",
+    "vendor/freemius/wordpress-sdk/languages/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/languages/freemius-nl_NL.mo": "71003ff74bd41768a23f5f420da27a9138cfa71389345c688bf4481b6269b4bd",
+    "vendor/freemius/wordpress-sdk/languages/freemius-de_DE.mo": "37269e607d8a13d9632cbf779626f03294c97b36902cc7333daba7a7c136f07b",
+    "vendor/freemius/wordpress-sdk/languages/freemius-cs_CZ.mo": "da65b6e8774cde21a5e6fe5bed07341156aed3721e8cc3b0f55db4ca03e292e8",
+    "vendor/freemius/wordpress-sdk/languages/freemius-hu_HU.mo": "995d95c2baf2a0128570a3f7fb58e85fe90211fc28bf0dfdd8cac5980b61c77a",
+    "vendor/freemius/wordpress-sdk/languages/freemius-ja.mo": "02d824cf52224c62b65e9cc6813c0ffecfc1f678a61100b7227d17c7be711756",
+    "vendor/freemius/wordpress-sdk/languages/freemius-es_ES.mo": "149a9958b1ea2c61571130476281bb20431bba77c3f0c8ae7a56303a1037ac38",
+    "vendor/freemius/wordpress-sdk/languages/freemius-ru_RU.mo": "178b5e206cd2a01564266334faa6b1a63463042bfdeec71bb8ed2ad5bf081111",
+    "vendor/freemius/wordpress-sdk/languages/freemius-he_IL.mo": "15de5ced2d57519e6381dab2172296702ef105ba63441b4f6afb9d8bc3c02d5c",
+    "vendor/freemius/wordpress-sdk/templates/account/billing.php": "775224edc2fe0698ade58c2928079c227061cc703d7c74f8472097f5e2b04c14",
+    "vendor/freemius/wordpress-sdk/templates/account/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/account/payments.php": "e89a2d27688aec9402b6d85276304b25ce33a21cc7d7b4767000e83a4554f409",
+    "vendor/freemius/wordpress-sdk/templates/plugin-info/features.php": "a043b0c7e1ade84b4256c37907fe034dde731460929879cededdd9a159dac169",
+    "vendor/freemius/wordpress-sdk/templates/plugin-info/description.php": "e3334f3c34bd383148f8ed6d7e7cc9da10c426ce2bbcd195fb784edb27742436",
+    "vendor/freemius/wordpress-sdk/templates/plugin-info/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/plugin-info/screenshots.php": "a5fe64b639b78c6c282852ec2fef8ee772b8c4420916ffa61e33629403872e2e",
+    "vendor/freemius/wordpress-sdk/templates/forms/data-debug-mode.php": "cd6f724cb47a09e67916b1a688526170aabe9d333a0efe5aab940619e2e93982",
+    "vendor/freemius/wordpress-sdk/templates/forms/premium-versions-upgrade-metadata.php": "a5fa5a3dbe131feb8665352f1afee2ea1eb14d59240833c09707dff9da08527e",
+    "vendor/freemius/wordpress-sdk/templates/forms/resend-key.php": "b3f60cd9c09ffe26c58786edb38c95320ddf706531e05e7d4ee4d7d57ddef592",
+    "vendor/freemius/wordpress-sdk/templates/forms/premium-versions-upgrade-handler.php": "2a7860fde009d83a64a5686df351074ba130de0899095ddf08ffffc834f23f06",
+    "vendor/freemius/wordpress-sdk/templates/forms/license-activation.php": "019c9b305fe1ea66e33c80c75b1797e6a1b8be0d608ce36150c381d6b592bb0f",
+    "vendor/freemius/wordpress-sdk/templates/forms/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/forms/subscription-cancellation.php": "72e94803ac60a72ba8b496059eb515920985a97e5381540529efaa669024b91c",
+    "vendor/freemius/wordpress-sdk/templates/forms/trial-start.php": "f66c0509e068406fe33ed69ec127b2ec9970c9cf43d19ac71e55627e7be78562",
+    "vendor/freemius/wordpress-sdk/templates/forms/user-change.php": "117cc9749c54ea81c09f09ac3d6329810afca69c5cdc3a3634a430e867caa4f0",
+    "vendor/freemius/wordpress-sdk/templates/forms/optout.php": "72a3d44a294e1f5c44932ce76907226ce6ea00278b643bc5ffca5df6eded00e3",
+    "vendor/freemius/wordpress-sdk/templates/forms/email-address-update.php": "9b1e8165be2945731dfb739f41fadb1b92858ffc9f559062f872bf9ff9020ea2",
+    "vendor/freemius/wordpress-sdk/templates/forms/affiliation.php": "6d44de4faec98545797ee735b92344bc1fdacf4a4ee1210b35fc20b2708b140a",
+    "vendor/freemius/wordpress-sdk/templates/partials/network-activation.php": "6a1a00a5ecdf6195fe56db207048e59eb31ddc00bdfd367e63725ab9f381cb61",
+    "vendor/freemius/wordpress-sdk/templates/partials/index.php": "3b6be3bb5fc5bfa96414255f0579828e5985ef7a0a89a4004c3f01c9afd9a7f3",
+    "vendor/freemius/wordpress-sdk/templates/js/open-license-activation.php": "df4efb41f5af8da05bd270223b2e4eb7718c4fbbd43fe4cbacb62caa23ff957f",
+    "vendor/freemius/wordpress-sdk/templates/js/jquery.content-change.php": "650f29e9c6937d1b2898d0df393773bd7634c9d32a355b2c41f41235447ff106",
+    "vendor/freemius/wordpress-sdk/templates/js/style-premium-theme.php": "78e41bbbb306a0e090907085a8a91e1f927637a0db10eec57d4c8f615200c1b6",
+    "vendor/freemius/wordpress-sdk/templates/js/permissions.php": "8e3240058642cd98e39a16ac5b2739e7c365f4c5b9a8a9dc7ebc988a92a5d2e3",
+    "vendor/freemius/wordpress-sdk/templates/js/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/debug/plugins-themes-sync.php": "327b965d38e8708dfafc50817664f79902b0938ee37a27131630833bb8b3e77c",
+    "vendor/freemius/wordpress-sdk/templates/debug/logger.php": "184255d2e440955ec388714df54396b4974c1a83a64dd8540e77314b665084ef",
+    "vendor/freemius/wordpress-sdk/templates/debug/scheduled-crons.php": "7aa11607b9d269d974384aa48fb511d0e8d41e5fa8d19ec0350e3f471108ce5d",
+    "vendor/freemius/wordpress-sdk/templates/debug/api-calls.php": "cb5c314edf9b0b4c3a305131e47fa2fb55d36acdb32030cf1084f77f5ba99b8e",
+    "vendor/freemius/wordpress-sdk/templates/debug/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/checkout/redirect.php": "7ce09ed1ca3bd788689c99d019c29b8d3118a37df5d75a533208464ea0796ab7",
+    "vendor/freemius/wordpress-sdk/templates/checkout/process-redirect.php": "aa4c31aafcc6929f9113ac7f4bc267783d73efc813a93fac83770aea960fd053",
+    "vendor/freemius/wordpress-sdk/templates/checkout/frame.php": "bbc6d603f37d3a47c96da34580a1799cdaa4ace072e80b305a8da70fd549dda6",
+    "vendor/freemius/wordpress-sdk/templates/connect/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/connect/permission.php": "939c77c080e0fd288f56d0ea15b9150f24735533199c6d28897f95c23883a0ee",
+    "vendor/freemius/wordpress-sdk/templates/connect/permissions-group.php": "30395f64ecbc1cf3f6015f85a31c433df046ac4a462d091b56ccd7d2881653f2",
+    "vendor/freemius/wordpress-sdk/templates/account/partials/site.php": "8fcc660030340086b80aa0bd1bdb1a80b90efb7d676c83859999c9c5d346f440",
+    "vendor/freemius/wordpress-sdk/templates/account/partials/deactivate-license-button.php": "135ba523ed912477d263101cd374645d691898dd91547c0719ddae66a20119d6",
+    "vendor/freemius/wordpress-sdk/templates/account/partials/addon.php": "e7b334bf5256fc7cbc0431c2f53fc48f52f9e1ff4f1b6979a2dbdcb8a3155819",
+    "vendor/freemius/wordpress-sdk/templates/account/partials/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/account/partials/activate-license-button.php": "ac9b5306c54cb7a71958090725c9bd8cc58add7568d68c1b21a45f0fc32d7e11",
+    "vendor/freemius/wordpress-sdk/templates/account/partials/disconnect-button.php": "de8b13a4dec945c7e3863158c1faf30e3ab2609f175c960ca47f36b6eb584710",
+    "vendor/freemius/wordpress-sdk/templates/forms/deactivation/retry-skip.php": "7092c1389fadc05d13b059463732bab910b05e04c9c9aa59fa0fac8e1e2ccd99",
+    "vendor/freemius/wordpress-sdk/templates/forms/deactivation/contact.php": "73e1f8eeebed312f5bbdf51d1ef9abd12841d9fa5b0315fa6a7f6198afc3fc6a",
+    "vendor/freemius/wordpress-sdk/templates/forms/deactivation/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/templates/forms/deactivation/form.php": "59a915e739ef481341691007800d7f35ae3037711e51cb054b3d79a999eb4764",
+    "vendor/freemius/wordpress-sdk/includes/sdk/FreemiusWordPress.php": "c1771316910dcb99847fc8ee804ac1cc4d8459d087a3243b55782eebecc3737f",
+    "vendor/freemius/wordpress-sdk/includes/sdk/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/sdk/FreemiusBase.php": "b646cc13505e3d9487d4f57fe393e932ce332060ddba5c18bc4a82362484e5fe",
+    "vendor/freemius/wordpress-sdk/includes/sdk/LICENSE.txt": "a45d0bb572ed792ed34627a72621834b3ba92aab6e2cc4e04301dee7a728d753",
+    "vendor/freemius/wordpress-sdk/includes/debug/class-fs-debug-bar-panel.php": "470c1047cfff98395ad8a44bf153b46ce92c0d75fc4b9c59066a875fbfffe96b",
+    "vendor/freemius/wordpress-sdk/includes/debug/debug-bar-start.php": "13df3aac107fb25dde83b6abc55ef048231306706b0088c55576f4e1c491011c",
+    "vendor/freemius/wordpress-sdk/includes/debug/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-plan-manager.php": "1de54d4f19696e6fc0f222d6c6dc5313b1d96f1200fc1a7c1349a2b0afa8553b",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-option-manager.php": "8a4dd11fdb6269d7e9a151ff8cdcb0712a07234dd8ef33a76ca40ac081f95577",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-checkout-manager.php": "74d059e70473610dfef72843f6f2737859bf7e69a9d781f0ae44f540c922b3e8",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-admin-menu-manager.php": "4a09301c1dadf7a3c85602db9617277e7cb4a9562c677e0e79d651e5af75acc8",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-admin-notice-manager.php": "ca7ec01d9459238daec6390c7a6fe269f6182d66c5f80de0abf6ce4ded461e8e",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-key-value-storage.php": "35085167afb4ce50bfaa79aea7ce5de69f6a45497c2eadfa09b358116cc1673e",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-clone-manager.php": "0935c6c4df00ac86d13f509a1eeea347d91e29159d43b31cf87ca6f189d00ee5",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-permission-manager.php": "89bfb4016794750cdfb815e917bfbe2706d985f0c5b924c3a5f17381314ea881",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-license-manager.php": "231c87ac14f90bba6bc6fef94dca34886eda51010fe2b48b7421e61584b83b32",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-gdpr-manager.php": "0ea1b5b101eee60d473037ebcde976295ecd2f2320ec58b281cec7fb4d039267",
+    "vendor/freemius/wordpress-sdk/includes/managers/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-cache-manager.php": "987dccc66cdfc994bbe9fd01b0ab4a124628988abc9cda2edd3f3e7460a02822",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-contact-form-manager.php": "b578ae9ebe440ddb5ff153490a588d3f5553d09fb81312b4d44cd7236e3bb882",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-debug-manager.php": "9b61a88d38d07254c3fc1e5246ebf2ca138e13d34e99a07cbfc5500224cbc8d2",
+    "vendor/freemius/wordpress-sdk/includes/managers/class-fs-plugin-manager.php": "b1fecdd18d47026628b05031e400b0547f64d1205647401c0e633791a903d63b",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-affiliate-terms.php": "c9c1da9898b77786fa05c0f272775b69be7218439689c8bbb5f3c3aa684769a0",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-plugin-license.php": "a074b9233b03d11f85a7fecfe6e3d8e3e511be1a2fffffe2b097abfa09ec458e",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-pricing.php": "350749fb2517c0a07187152bb9f0122092697f42dee8775eeddfe66e148bb044",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-plugin-plan.php": "fe82e1707c8d9d4094593851a99afcad4ab267e1714e761eb31bcfaf1b89af01",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-scope-entity.php": "7aeea54684fa99eac3cba01d24834172efc95da23004eb719d9d36a2db77578e",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-entity.php": "fcc21f43851ca73b64895ea398cafe734352a960058c1a3735e7b52083e48dd0",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-affiliate.php": "812574db8b9a1ebf08cf14b9b49aaa90bfa2ef4ebc5cd42b87fb8dca21e6d217",
+    "vendor/freemius/wordpress-sdk/includes/entities/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-plugin.php": "e7b921a00bbb7662bc2fc73ae6c5ffd072289c3a1cad68f05c52c99fc545c28d",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-subscription.php": "44fe2b29845d09f48223f7fadf4ea03df59866084c5a1d4693beac132edb1f48",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-site.php": "0e9c86feae4cbc6ea51560093b71295b5114bd74862b213fe1241471fe8bc4c9",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-plugin-info.php": "cec2d43965b7baad7dff3316ebac43745d329b72408c0da7ec38f09129c98837",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-user.php": "f99968b1c46ed92d7f928c2c2857f5de237eb2f8931088853a61334fc7f4eaef",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-payment.php": "3598d952c30c2a0eb7da7e8d113090b5a78e9126cc0dd56848b6d54520624df1",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-billing.php": "a562123e5f9953e69b51b90298521d9f3d8a135bfeff7386717b3ff30e1a7228",
+    "vendor/freemius/wordpress-sdk/includes/entities/class-fs-plugin-tag.php": "44bd699a657dcceaaef1585b539d13028177a222d4b2a5631d07025f6b8f2e8a",
+    "vendor/freemius/wordpress-sdk/includes/customizer/class-fs-customizer-support-section.php": "061256a4960417b0bed8ae41297836118cee48bc1a8cb3ddcc06fdfbf4e00281",
+    "vendor/freemius/wordpress-sdk/includes/customizer/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/customizer/class-fs-customizer-upsell-control.php": "71388aa44b181d3d0ff573a1620eb71056c841ff2ad9d077c941d914d35c34ae",
+    "vendor/freemius/wordpress-sdk/includes/supplements/fs-essential-functions-2.2.1.php": "f385daaa07ff9eded5176401434d21291a3bb9305dcc7891773e501d50f93a30",
+    "vendor/freemius/wordpress-sdk/includes/supplements/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/supplements/fs-essential-functions-1.1.7.1.php": "4c73b0e449e92442ec5a88094c55d7be71a2963108b145371aa993cfd349da54",
+    "vendor/freemius/wordpress-sdk/includes/supplements/fs-migration-2.5.1.php": "36f0c5831b95ae20f37d965ffde3d713e37caac3d8672f87ab25419603bed125",
+    "vendor/freemius/wordpress-sdk/includes/sdk/Exceptions/ArgumentNotExistException.php": "7d85e5563775698c91a7bc7d1dd1bdfa27b714683a976bf6cf823d5924740e6c",
+    "vendor/freemius/wordpress-sdk/includes/sdk/Exceptions/OAuthException.php": "8a5b7b90b617306c7b751f5753cf670f33022616c3b2f31b48ac6988d7cd896e",
+    "vendor/freemius/wordpress-sdk/includes/sdk/Exceptions/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/includes/sdk/Exceptions/Exception.php": "d2042caa8f8f5cc3577b59bba9fcd298a5bd93295a01ff50f44272361b10e3f8",
+    "vendor/freemius/wordpress-sdk/includes/sdk/Exceptions/InvalidArgumentException.php": "b6e25a1b6bf4b58769d93ea1b3dd9a2dea852edf49c8959aa648ef2fa98a4f46",
+    "vendor/freemius/wordpress-sdk/includes/sdk/Exceptions/EmptyArgumentException.php": "10be60aacb55c44012fec5fb16b9ece47e1012389b53589f2a418d4f88fa5676",
+    "vendor/freemius/wordpress-sdk/assets/img/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/assets/img/theme-icon.png": "c85767ca365172ef9c0b3cf9db30c923c48af455b6b4886017b117256dcb25c1",
+    "vendor/freemius/wordpress-sdk/assets/img/plugin-icon.png": "1cf3bc9425ecb132013b8a33f9d39e22cd1cc2bec8e4d263fe9c5a3fd867a44d",
+    "vendor/freemius/wordpress-sdk/assets/js/jquery.form.js": "7a57dbbb21b1984a356ea4c6280a18abc607264f56fd6e827f68346b4f2314c5",
+    "vendor/freemius/wordpress-sdk/assets/js/postmessage.js": "377b8d2b001acfedf72f5cc43c812b20b672921e3fdecbac285d9410039e3e23",
+    "vendor/freemius/wordpress-sdk/assets/js/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/assets/js/nojquery.ba-postmessage.js": "350027618efd7650fd8b586892923b17e2397d57e7ceaa3858086154efbcd647",
+    "vendor/freemius/wordpress-sdk/assets/css/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/assets/css/customizer.css": "6d50c83cb1d1e89566a9f385326fc48470d113493d93024ab59e8c41865cd4bf",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/b09d0b38b627c2fa564d050f79f2f064.svg": "432f787a66f03577502dede7472513f30d129da9893a0f1e3f80ea1c4a410518",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/d65812c447b4523b42d59018e1c0bb53.png": "ce864136d7f35d4922ab1eed2bf02b4093f55fc893a24d07b11ce9f7e43aa50a",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/fde48e4609a6ddc11d639fc2421f2afd.png": "c85767ca365172ef9c0b3cf9db30c923c48af455b6b4886017b117256dcb25c1",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/f3aac72a8e63997d6bb888f816457e9b.png": "b5e1e045d204cad514f471c00a7c83e813cb5128b817a78282873887a546d16e",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/cb5fc4f6ec7ada72e986f6e7dde365bf.png": "91075802d981a3feaf8b046b4ed2ddbd45602183b928f42d5b81ff28be34386e",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/freemius-pricing.js": "da69c6bfc9e23323958aa839e93eac15a4dd34793eb58cefb75e819a19ff1165",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/14fb1bd5b7c41648488b06147f50a0dc.svg": "c70b4fa1de91a42923e8eca1d2290b277f54eafe30a343899e82037f99355f06",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/c03f665db27af43971565560adfba594.png": "3ec45009437a0e95af2c9991952097a271753e4f643034243c15920cf03f51fa",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/45da596e2b512ffc3bb638baaf0fdc4e.png": "42676d0411a6dcf231a9509f709c39c8ef8bd08468968d76cea34075a4e8c40b",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/27b5a722a5553d9de0170325267fccec.png": "11e2ba99b662bb51c2bd594c34f0d45e2ef1fed2c8f0dc5ddf9c00d2ce6cafcc",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/178afa6030e76635dbe835e111d2c507.png": "53fd46bf1fcdd46aa7e57bcbcdfcc088679671bcad52fdcb56f16eafb1627098",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/a34e046aee1702a5690679750a7f4d0f.svg": "5d530541b9b8a3684b87e9e73bf659ee7ce3c698d16a91d28f2dbe021fb0ea13",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/4375c4a3ddc6f637c2ab9a2d7220f91e.png": "1cf3bc9425ecb132013b8a33f9d39e22cd1cc2bec8e4d263fe9c5a3fd867a44d",
+    "vendor/freemius/wordpress-sdk/assets/js/pricing/freemius-pricing.js.LICENSE.txt": "835a7cc046d6f6caf917bc803e812d2ac2eaeb6a71aad23b90224ff98b3685ea",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/common.css": "917bff808892dc8b5b41a834c0126a3dde8737ae87d42426c12552298ce8ce2b",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/affiliation.css": "a2400ddbf61395cbc600d76a2f20716c8e21b22eae2f4d30964bca2a5ef1e711",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/optout.css": "2fbaed4f483c0afae4ddd6ac1e51ad0007261b32003651aaed95a6f032debac9",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/add-ons.css": "3b6d0cbd5a34d88a4366db952805693ae98a757e988d69baf4b74ec7a205170a",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/account.css": "0863552ad56a38217e8139f1f9211e7bb5845669a917094b666538af5eb1d3a6",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/clone-resolution.css": "e8c52d4bc80cb1bcaa5b4ee8cceccb102ab01acf78b465b37787c6de0932e045",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/index.php": "da7d4679fdd1fc7ed156fe4e91d467fde87970e2f6f914e13fc4362e8a3e4915",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/checkout.css": "ea7cb8cf22163969a3bfcd83f65855a2733e23becbbb85f58e1eb093271a75f9",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/dialog-boxes.css": "a2da42bd20ed34e8ebaeee08764c16b616adffff29e61d54d88c9e4da5b6dd20",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/debug.css": "e95a4b0f57b178d0abc9aa1798fec362e9e094e63596f0de45fe0bc2a3dfc48c",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/connect.css": "1a4da29a4913a6614349d9a7355fa4a0f16af22a4495b33106395b4754b6a065",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/gdpr-optin-notice.css": "fcd2aa4d5ec263e11cfa34492f7caf0f870ffc514c3de61a5ee2c085ae23b408",
+    "vendor/freemius/wordpress-sdk/assets/css/admin/plugins.css": "54018a96f5c384996ca0958b49c00d0b151db2d899b78c4ad16b5064eba3e04a"
+  },
+  "formal_acceptance_reuse": "Only exact component scope; no old wholeZIP acceptance or sale approval.",
+  "adapted_resources": {
+    "includes/class-product-state.php": {
+      "original_SHA256": "6b969e707a38f59a3dc6021e07727ed9528161ef9e1a961a67be5198aa55462f",
+      "current_SHA256": "6ac063050203c17c9f2937e3acda6d252a5ab59e0ec95a585df3d72890d20ce1",
+      "change": "v5migration preserves unknown settings keys instead of blanket deletion; known safety migrations/marker retained; current-version bootstrap preserves original migration report after worker role reconciliation",
+      "verification": "V24_PENDING_TARGETED_PHP74_82_AND_NATIVE_CURRENT_VERSION"
+    },
+    "readme.txt": {
+      "original_SHA256": "9e8583655d26e161126765fd5915ddb191fd2f354f6cb486324c972b367ee9ad",
+      "current_SHA256": "d5b349c018e009998ac98ef8dfae2758291c4077ebfd5c1abce1163233613b31",
+      "change": "Align candidate version and document new composition; historicalchangelog preserved",
+      "current_sha256": "d5b349c018e009998ac98ef8dfae2758291c4077ebfd5c1abce1163233613b31",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only.",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v53_reason": "0.11.6 candidate metadata and factual Account missing-plan changelog only.",
+      "latest_v54_reason": "0.11.7 candidate version metadata and factual release-managed pricing changelog only.",
+      "latest_v55_reason": "0.11.8 candidate metadata for the scoped native Sync notice guard and review revision select width; no vendor, entitlement, Provider, schema, paid replay or publication change.",
+      "reason": "; SOURCE56 article-read projection guards and labelled visible keyboard focus, or version-only metadata as applicable.",
+      "latest_v57_reason": "Certificate-verified HTTPS-only Freemius API transport guard/load order and 0.11.10 metadata/changelog only; SDK vendor and entitlement logic unchanged.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only.",
+      "latest_v59_reason": "WordPress-standard URL parser in the existing TLS guard, verified behavior preservation, and 0.11.12 metadata/changelog only.",
+      "parent_SOURCE59_sha256": "3796e473cd54640fd70b2b08176ad8237eedc51710ca8782f0e1bbabdb317a3c",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only.",
+      "parent_SOURCE60_sha256": "3f18d6a80ae482ec1bfdbac0f447c4bbe298bd9edbc887e657d08f154275597e",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_quality_opt_reason": "Exact Root quality-repair overlay and factual shipping-metadata cleanup; local integrity only, not formal acceptance.",
+      "latest_offline_nullable_opt_reason": "Exactly one explicit-nullability marker in this helper signature, or factual changelog metadata; method bodies and runtime type/default behavior unchanged."
+    },
+    "assets/admin.css": {
+      "reference_sha256": "c9f6359ef0228529e5e935e5b5cda8d88c2c1518c95b8af13687fead0a077520",
+      "current_sha256": "a4838a507073b85bb91d34ae08b9b773c71c003df5f5ae11d3802cf42a08edaf",
+      "reason": "Independent visual review repair: accessible control names and owned English credentials guidance; no setting keys or authorization changed; Fail closed confirmation controls until the shared submit guard is installed; preserve exact known English failure messages and provide explicit permission recovery guidance.; SOURCE56 article-read projection guards and labelled visible keyboard focus, or version-only metadata as applicable.",
+      "latest_v55_reason": "Bound intrinsic select option width only inside the existing review revision form using border-box, min-width:0 and max-width:100%; normal control width remains intrinsic.",
+      "parent_SOURCE60_sha256": "f360c44f9d6713e245752ebce06eea7d663a2e489b523d54a6120729554c6400",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_ux_opt_reason": "Source250 presentation-only optimization overlay, exact candidate pins; no product execution or official acceptance.",
+      "latest_offline_ui_opt_reason": "Source251 CSS-only UI optimization overlay, exact candidate pins; no product execution or official acceptance."
+    },
+    "includes/class-google.php": {
+      "reference_sha256": "3713a56db4cd3de7f311d3b0de31997e0769b9332487dc3696093b2ee7f5dc4d",
+      "current_sha256": "23000800ccb9e9264bfb739a86738be2b879ab845120e256d5a5b496934cc538",
+      "reason": "Independent visual review repair: accessible control names and owned English credentials guidance; no setting keys or authorization changed",
+      "latest_offline_nullable_opt_reason": "Exactly one explicit-nullability marker in this helper signature, or factual changelog metadata; method bodies and runtime type/default behavior unchanged."
+    },
+    "languages/ai-editorial-desk-for-wp-en_US.po": {
+      "reference_sha256": "6c3a095f54f4e9c90b6eb7ce50039aba81e16cba3e07fe2b31016e197b17cc1c",
+      "current_sha256": "2106e46ea56f2b76d873cf121b4948cff6938d1c8b3f42bbf6742ca23e4573cf",
+      "reason": "Independent visual review repair: accessible control names and owned English credentials guidance; no setting keys or authorization changed; add four font recovery failure messages consistently in runtime JSON, PO/MO/POT; add four human object permission messages consistently in runtime JSON, PO/MO/POT; add four confirmation fallback and permission recovery messages in runtime JSON, PO/MO/POT; add seven explicit human lifecycle permission and target recovery messages in runtime JSON, PO/MO/POT; add five worker setup permission and uncertain-registration recovery messages in runtime JSON, PO/MO/POT; add human MCP permission, credential persistence, partial execution and OFF recovery translations in runtime JSON, PO/MO/POT; add two revenue import lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add two Importer preview lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add four paid TLS transport failure/recovery messages in runtime JSON, PO/MO/POT; add explicit draft/source read-permission recovery in runtime JSON, PO/MO/POT; add generic restricted article label for unreadable post-bound run titles; add source read failure and unverified rule recovery guidance; add exact-code internal-link summaries, uncertain-state impact and recovery instructions"
+    },
+    "languages/ai-editorial-desk-for-wp-en_US.mo": {
+      "reference_sha256": "9b9582041a136f77f7519fd87e357e36bd0750944386fb3318d280e9ffb817dd",
+      "current_sha256": "1bf2ea7b527d05c71d4e8637106ec6a9e5b0878d8437a3fbbebfb84c86e1a1cd",
+      "reason": "Independent visual review repair: accessible control names and owned English credentials guidance; no setting keys or authorization changed; add four font recovery failure messages consistently in runtime JSON, PO/MO/POT; add four human object permission messages consistently in runtime JSON, PO/MO/POT; add four confirmation fallback and permission recovery messages in runtime JSON, PO/MO/POT; add seven explicit human lifecycle permission and target recovery messages in runtime JSON, PO/MO/POT; add five worker setup permission and uncertain-registration recovery messages in runtime JSON, PO/MO/POT; add human MCP permission, credential persistence, partial execution and OFF recovery translations in runtime JSON, PO/MO/POT; add two revenue import lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add two Importer preview lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add four paid TLS transport failure/recovery messages in runtime JSON, PO/MO/POT; add explicit draft/source read-permission recovery in runtime JSON, PO/MO/POT; add generic restricted article label for unreadable post-bound run titles; add source read failure and unverified rule recovery guidance; add exact-code internal-link summaries, uncertain-state impact and recovery instructions"
+    },
+    "languages/ai-editorial-desk-for-wp.pot": {
+      "reference_sha256": "79f91f63c1df16572ea733c34f84c7ae4482a87f62fb534e093c0f0bf893edf9",
+      "current_sha256": "2ed64be5804689ec2df6699df5f5e8ac98e6f4812750b9cfcd00ea8fafd4484d",
+      "reason": "Independent visual review repair: accessible control names and owned English credentials guidance; no setting keys or authorization changed; add four font recovery failure messages consistently in runtime JSON, PO/MO/POT; add four human object permission messages consistently in runtime JSON, PO/MO/POT; add four confirmation fallback and permission recovery messages in runtime JSON, PO/MO/POT; add seven explicit human lifecycle permission and target recovery messages in runtime JSON, PO/MO/POT; add five worker setup permission and uncertain-registration recovery messages in runtime JSON, PO/MO/POT; add human MCP permission, credential persistence, partial execution and OFF recovery translations in runtime JSON, PO/MO/POT; add two revenue import lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add two Importer preview lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add four paid TLS transport failure/recovery messages in runtime JSON, PO/MO/POT; add explicit draft/source read-permission recovery in runtime JSON, PO/MO/POT; add generic restricted article label for unreadable post-bound run titles; add source read failure and unverified rule recovery guidance; add exact-code internal-link summaries, uncertain-state impact and recovery instructions"
+    },
+    "languages/ai-editorial-desk-for-wp-en_US.json": {
+      "reference_sha256": "6227bf9e7f21059f83b6cdc2a2764fec1f3c839eab08ea96c23237729c25664d",
+      "current_sha256": "5346d9f251c10bfb2a489882a0bd23c4651c08936aac14c40913e2083215b29d",
+      "reason": "Match five new PO/MO captions in the runtime JSON catalog; effective-locale gettext filter intentionally uses this JSON as authority.; add four font recovery failure messages consistently in runtime JSON, PO/MO/POT; add four human object permission messages consistently in runtime JSON, PO/MO/POT; add four confirmation fallback and permission recovery messages in runtime JSON, PO/MO/POT; add seven explicit human lifecycle permission and target recovery messages in runtime JSON, PO/MO/POT; add five worker setup permission and uncertain-registration recovery messages in runtime JSON, PO/MO/POT; add human MCP permission, credential persistence, partial execution and OFF recovery translations in runtime JSON, PO/MO/POT; add two revenue import lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add two Importer preview lookup failure and Diagnostics recovery messages in runtime JSON, PO/MO/POT; add four paid TLS transport failure/recovery messages in runtime JSON, PO/MO/POT; add explicit draft/source read-permission recovery in runtime JSON, PO/MO/POT; add generic restricted article label for unreadable post-bound run titles; add source read failure and unverified rule recovery guidance; add exact-code internal-link summaries, uncertain-state impact and recovery instructions"
+    },
+    "includes/class-cover-font.php": {
+      "reference_sha256": "981793ed6d4302735da66b88488a1c02e0203ab92b4401134490877bfe5a28f8",
+      "current_sha256": "2efd7d62b1c6f9aedfcfac4805c1d7a22f9af6be769d66b05337d938f3816e75",
+      "reason": "Verify failed-commit restoration and retain recoverable files on uncertainty. Same-directory no-overwrite WordPress Direct moves with copy fallback forbidden replace four native rename sites; bounded reads/exclusive creation/flush remain unchanged. Signature inspection now uses a fixed four-byte binary SPL read with deterministic object release and fail-closed invalid-path/read handling; exclusive copy, flush, fsync and atomic restoration remain byte-identical."
+    },
+    "assets/admin.js": {
+      "reference_sha256": "84db9271300d7cecf3395677228c734c5d948d38105a9a652e56938254533700",
+      "current_sha256": "7893158b561c47c4f26438963bec1ed43ee698dad6968f12d249e149d2107276",
+      "reason": "Move seven fixed form confirmations from executable attributes to localized text data and a capture-phase submit listener; preserve denial before transport.; Fail closed confirmation controls until the shared submit guard is installed; preserve exact known English failure messages and provide explicit permission recovery guidance.; detach only the owned unavailable-state hint from enabled controls and restore it on confirmation failure, preserving other descriptions",
+      "parent_SOURCE60_sha256": "cb49b76041f8dd0fa6a1b6e5c450b2f54be9cea5ec1d57ee8ed2bc0b77db6291",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_quality_opt_reason": "Exact Root quality-repair overlay and factual shipping-metadata cleanup; local integrity only, not formal acceptance."
+    },
+    "includes/class-admin-legacy-translator.php": {
+      "reference_sha256": "79596e95c473fa3cd55ed230008ff582fd14c7c0ed02409cdb413e7b63ab5548",
+      "current_sha256": "2f9d3ca5fbd64c1050cf9550c2133c750f9a6818ff9ae67184908917f90a8ff9",
+      "reason": "Move seven fixed form confirmations from executable attributes to localized text data and a capture-phase submit listener; preserve denial before transport."
+    },
+    "resources/admin/View.php": {
+      "reference_rebuild_V5_sha256": "908da2fa1ee9b7bec592b61fce15b1d526f74eee19dec827736959d0b6b56670",
+      "current_sha256": "de5cfdf6ec16f9e4914b7f58cbfc22b9cd3a276a5e46588e2651247069b4b77a",
+      "reason": "Final WordPress KSES output boundary plus inert localized confirmation attributes; no settings/action/nonce field changes.; Fail closed confirmation controls until the shared submit guard is installed; preserve exact known English failure messages and provide explicit permission recovery guidance.; replace private AED foundations references with product-specific MARR Rebuild namespace; check actor read_post for draft and source before comparison metadata/body/diff output; preserve allowed rendering; common published/read admission, fresh public selector titles and GET field name, post-bound run title/link masking; preserve counts/status and unbound ideas; SOURCE56 article-read projection guards and labelled visible keyboard focus, or version-only metadata as applicable.",
+      "parent_SOURCE60_sha256": "e8024e7612e67a53274d8af9ee1e98568dc27f9bc0c6d8d61b5bfbff717181e3",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_ux_opt_reason": "Source250 presentation-only optimization overlay, exact candidate pins; no product execution or official acceptance.",
+      "latest_offline_quality_opt_reason": "Exact Root quality-repair overlay and factual shipping-metadata cleanup; local integrity only, not formal acceptance."
+    },
+    "includes/class-review-workflow.php": {
+      "reference_sha256": "f8fc438d763f49e9588d79f1f39aff1d0c3d7ecfd219beb27dd52947c6e4a398",
+      "current_sha256": "9a47806cbdec1d4909e1c534b212821d224c523a7f611bd77205afd6b5349330",
+      "reason": "Require target object permissions at human review/adoption or token-bound approval only; preserve unattended executors, data schema, identity checks and existing license/nonce gates.; human lifecycle target guards and permission-specific guidance, shared checked lookup without claim side effects; discard uses same-class action-owned connection and current Core row lock, atomic native trash+ledger/run transaction, rollback/cache cleanup instead of blind untrash compensation; V39 tests/review pending"
+    },
+    "includes/class-yoast.php": {
+      "reference_sha256": "cb10032459619abb53b0cafecd629c03db8fe9ebe6ef7cc308edce9c0339c97d",
+      "current_sha256": "13cd5004af3e64f698df987aefb569bfa9bbae057b5660b160c8ee1680394f32",
+      "reason": "Require target object permissions at human review/adoption or token-bound approval only; preserve unattended executors, data schema, identity checks and existing license/nonce gates.; human lifecycle target guards and permission-specific guidance, shared checked lookup without claim side effects; fail closed on malformed serialized pointers while preserving valid serialized false; replace private AED foundations references with product-specific MARR Rebuild namespace"
+    },
+    "includes/class-affiliate-workflow.php": {
+      "reference_sha256": "d25ee7f173c101059bab97bf25f9dd90ad21f389e06e27eb1a536b26bf9fa959",
+      "current_sha256": "a2b7a0cb3e636e23906d4b7994d2abe2122c6e44ae238425c4ffec37c04909a3",
+      "reason": "Require target object permissions at human review/adoption or token-bound approval only; preserve unattended executors, data schema, identity checks and existing license/nonce gates."
+    },
+    "includes/class-admin-diagnostic-localization.php": {
+      "reference_sha256": "28012494fdcff1473afb140151ec8b006303864cdf7025103e6a2159c31d1fb6",
+      "current_sha256": "78b3955adecb8e6b8649418e5f4c8bd8157a29fd912245224ac3f090c977d047",
+      "reason": "Fail closed confirmation controls until the shared submit guard is installed; preserve exact known English failure messages and provide explicit permission recovery guidance.",
+      "parent_SOURCE60_sha256": "312ba05265d87732a7075e8d685188a7969d44dc4b8e6af0f98f673e2f4fc222",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-error-catalog.php": {
+      "reference_sha256": "82b64bc88fb80fd66a23d58b07a0e521c645fcbf750fdf82390a1a1c8e5ca433",
+      "current_sha256": "b0769ecc2305953f5ee8527de5128a3c9b2d7bfeac1881c18f9c3134d7d899dc",
+      "reason": "Fail closed confirmation controls until the shared submit guard is installed; preserve exact known English failure messages and provide explicit permission recovery guidance.; human lifecycle target guards and permission-specific guidance, shared checked lookup without claim side effects; explicit manual review of uncertain workspace registration; never tell user to repeat setup blindly; exact MCP permission, partial execution and unverified OFF recovery routes; fail closed on duplicate-import lookup DB/readshape failure and route recovery to Diagnostics without CSV replay advice; explicit Importer preview prerequisite lookup failure and Diagnostics recovery before any preview save; Paid stream prerequisite failures route to server Diagnostics, not budget changes; exact internal-link source/rollback code summaries preserve original details and explicit manual recovery; neutral authoritative manual review for uncertain Importer Preview and post-commit readback.; the same neutral manual-review guidance also covers uncertain validation and its readback.",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only.",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only.",
+      "parent_SOURCE59_sha256": "c7c5627c37e1f1394ea023b88fc9f3d93ed719f1aeb03980b5f98eb808463355",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only."
+    },
+    "includes/class-new-article-draft.php": {
+      "reference_sha256": "b1a7b0eb859ac3c6f1d5874a8be855c7734debac0740a13d0832bf46b86f4f0c",
+      "current_sha256": "6215af851d125185b1a25c9724be958552bd8ac888471efab89791faa48c6ee3",
+      "reason": "H1 human lifecycle authorization; shared read-only target selection with writer; preserve background/null-callback behavior and recoverable drafts."
+    },
+    "includes/class-new-article-runner.php": {
+      "reference_sha256": "a960f1ea6b0cb233adaebc5ea74d46014edfdfd4d542452f2a023c2c3a904eb4",
+      "current_sha256": "02e5d84736b3808c4853b380505d2e8962c83896f79d5d3f6ea0efe23391bb49",
+      "reason": "H1 human lifecycle authorization; shared read-only target selection with writer; preserve background/null-callback behavior and recoverable drafts.; replace private AED foundations references with product-specific MARR Rebuild namespace",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only."
+    },
+    "includes/class-runner.php": {
+      "reference_sha256": "95e5e6bc4434430f1fff428b4478d6159570269da91b4d31fcc62c44ef564d1e",
+      "current_sha256": "819e2fbf35733869a9d366a880cabd75a870c9c870625cd0dd4e6ed6dce6e444",
+      "reason": "H1 human lifecycle authorization; shared read-only target selection with writer; preserve background/null-callback behavior and recoverable drafts."
+    },
+    "resources/admin/Commands/Generation.php": {
+      "current_sha256": "c47b701f5a4bd4a8c05177d40bec9a3e7639a355f627f042df1f7e00498c45ed",
+      "reason": "; human lifecycle target guards and permission-specific guidance, shared checked lookup without claim side effects; replace private AED foundations references with product-specific MARR Rebuild namespace"
+    },
+    "resources/admin/Commands/Settings.php": {
+      "reference_rebuild_V14_sha256": "537e7595f414836bd2b080f0c51e0689c13aa3efb6b8dfd98eef3346fe754876",
+      "current_sha256": "cdc435aab6ae56a8d5e4bb13638000b27cda0a81bc47f7402003af9d0166868e",
+      "reason": "Human-only role/create-user capability checks; keep safe selected worker; retain restricted created account on uncertain verified-setting failure instead of unsafe deletion or false rollback.; replace private AED foundations references with product-specific MARR Rebuild namespace; constrain general settings MCP writes to the existing dedicated connection command"
+    },
+    "includes/class-mcp-bridge.php": {
+      "reference_sha256": "acf992c1423dfac30495e2473997fc7fb4e50e56424fb4486dac6e515d21d2f8",
+      "current_sha256": "d8cd23b35bb4ea3293de060ef6b8d5c646e63b19f868e26cd6194896a65f5856",
+      "reason": "Optional explicit-human authorization callbacks and durable UUID/verifier readback; default-null service policy retained; replace private AED foundations references with product-specific MARR Rebuild namespace"
+    },
+    "includes/class-revenue-import.php": {
+      "reference_sha256": "dbe48db067388a0aca634cd0820cdf2ae500302796aada00463caec42c3eacb1",
+      "current_sha256": "2b8e3fc3088b4e5784697ae69c48c249c743b95f834ce6a517aba6a970144366",
+      "reason": "Fail closed on duplicate-import lookup DB/readshape failure; return before parsing/persist and retain lock release/query/transaction behavior.",
+      "parent_SOURCE60_sha256": "dce46e0d4a828a9adab83fb87c7d6ce86e3adb205ec7855f99e77774b2c107c7",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-importer-workflow.php": {
+      "reference_sha256": "b6cedd238a5a12189a2c2af2cb20bd9745f67150e6fb5d4af6a08688404e324d",
+      "current_sha256": "d2c411de4687ae6a505cded8cf4bf1ca3e553d49a5af210639d8e7d1cd94e5bc",
+      "reason": "Reuse the existing owned RunSession for Preview only; read and lock current batch state inside the transaction; preserve completed imports and rolled-back re-preview; retain ambiguity as uncertain/no retry. Validation also owns its session and locks/compares the full current captured batch/items before mutation; a validated no-op requires matching current validation payload.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only."
+    },
+    "includes/class-openai.php": {
+      "reference_sha256": "c5d0ed59a629df189335cce6865b1c0989bda3a6597156bed6cb6ab7500d24d1",
+      "reason": "; Owner-approved paid-only bundled Fsockopen transport with verified direct TLS, one-send guards, post-send uncertainty and disabled-function fail-closed handling; bounded native PHP74/82 proof",
+      "current_sha256": "4b7c2e6c76d9f8c25e88b4657e683b1e82b2347207fde0a7ee88352aceb9bfe5"
+    },
+    "docs/INSTALL.md": {
+      "reference_sha256": "f349567398247bdabd23a34eb8557936667327e0bf74cf77fe928283296fce89",
+      "reason": "Display productname becomes AI Editorial Desk; preserve all technical identifiers and existing functional semantics.; SOURCE56 article-read projection guards and labelled visible keyboard focus, or version-only metadata as applicable.",
+      "current_sha256": "0d1d79516490c05f65272f4a0158e9e8761d988926391ed8dded8e7fc5e1c11e",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only.",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v53_reason": "0.11.6 candidate metadata and factual Account missing-plan changelog only.",
+      "latest_v54_reason": "0.11.7 candidate version metadata and factual release-managed pricing changelog only.",
+      "latest_v55_reason": "0.11.8 candidate metadata for the scoped native Sync notice guard and review revision select width; no vendor, entitlement, Provider, schema, paid replay or publication change.",
+      "latest_v57_reason": "Certificate-verified HTTPS-only Freemius API transport guard/load order and 0.11.10 metadata/changelog only; SDK vendor and entitlement logic unchanged.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only.",
+      "latest_v59_reason": "WordPress-standard URL parser in the existing TLS guard, verified behavior preservation, and 0.11.12 metadata/changelog only.",
+      "parent_SOURCE59_sha256": "f43323d9cda0073b301db048d9d59ece34b0135124423a71f79ce2ad8ce31b0f",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only.",
+      "parent_SOURCE60_sha256": "0f62ba5ac6cac05df4b9db640e0bb2458e5905107010ab4cd0117998e448abb8",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "resources/settings/ValidationRules.php": {
+      "reference_rebuild_V27_sha256": "1c94868ec6d834156e41dd0fead9e9eb3138eb5beb3c6857dd44800f82b9cd2e",
+      "current_sha256": "f0aa24c7811b42961b631c500a8fdfaba81d272b7ea4ca3d24ae6fd651d51ce8",
+      "reason": "Preserve selected worker when Free/settings form omits field; explicit null/0/type normalization, checkbox and internal partial behavior retained."
+    },
+    "includes/class-gsc-detail.php": {
+      "original_sha256": "22da29617896e390b6aab9f7fccf025303c758eb97e2c32125fa54e4c3413c23",
+      "reference_V28_sha256": "22da29617896e390b6aab9f7fccf025303c758eb97e2c32125fa54e4c3413c23",
+      "current_sha256": "22b3644c2b68513fe890b4bdf683b5614fd2083fe0f6d7739ca4949097aee9c6",
+      "reason": "Distinguish SQL-error ARRAY_A [] from cleanempty aggregate/completedday reads; propagate map error before fetch/ready marker. NormalSQL/date/cleanup/lock behavior retained.",
+      "parent_SOURCE59_sha256": "9c7ae72848f6be093cced421aa2b71b400d79a87d26b8b82aafb9e7d862ed302",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only.",
+      "latest_offline_nullable_opt_reason": "Exactly one explicit-nullability marker in this helper signature, or factual changelog metadata; method bodies and runtime type/default behavior unchanged."
+    },
+    "includes/class-internal-links-executor.php": {
+      "original_sha256": "aec3d38fe5c2b0a1222dcaa0ba794f61019808a6bdb70495bd58d5f26efd7077",
+      "reference_V29_sha256": "aec3d38fe5c2b0a1222dcaa0ba794f61019808a6bdb70495bd58d5f26efd7077",
+      "current_sha256": "84eb7356f32b0f83ec4501baf5a5577081e8afdc7647bca1c5f399f76338f100",
+      "reason": "Failclosed before manual-link revalidation when source read cannot be confirmed; consolidate3 post-commit owned rollback paths with exactproposal/rule and verifiedabsence result guards. RetainSQL/normaltransactions/rights/budget."
+    },
+    "includes/class-decision.php": {
+      "reference_V31_sha256": "405b44e810612590f0c158fd653687a84248cf76d1c1a713b33fa72804c22216",
+      "current_sha256": "882d20a17ad5c89dff75e819ed7e5e2014824a767fc5a2e49d0d9bf2ff4e2b8e",
+      "reason": "Stop Decision snapshot replacement immediately on corpus SQL failure, including native get_results empty-array result and error string0. Preserve cleanempty/populated reads, public Corpus contract, SQL, locks and transactions.",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only.",
+      "parent_SOURCE59_sha256": "b05f6f657e48336e5c767dd085d95d6ac3e1603f8078e4dc24793fe7348c3e1e",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only.",
+      "parent_SOURCE60_sha256": "d709f3e2ca2013e336c9e8eeafe9aa0f17b300aa4f630af65a74229512d8bfc4",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_quality_opt_reason": "Exact Root quality-repair overlay and factual shipping-metadata cleanup; local integrity only, not formal acceptance."
+    },
+    "includes/class-editorial-read-service.php": {
+      "reference_sha256": "3f35a6c63344550d5e812541910f7f61f6bbf91d44a4ab53ee71a051305bc689",
+      "current_sha256": "15725878f7cb2405e329e05b87648f97b45c6dab42b9ea385f27a383c30a6f91",
+      "reason": "Propagate unavailable review state from editorial_status instead of reporting verified zero; preserve existing adapter safe error and normal counts/schema. SQL, gates, caches and writes unchanged.",
+      "verification": "V35_PENDING_TARGETED_PHP74_82_AND_OFFICIAL_CHECKER"
+    },
+    "LICENSE.txt": {
+      "original_SHA256": "d17f65f21a0c18a722ad1c3700da75b99ae7bc41abea6ab9c85856db50805eb3",
+      "current_sha256": "cf6d9d7802c9660ea9e1ebf06fb49e34e0dbfed85bdabf8eb5b0afacdc055f17",
+      "reason": "Display productname becomes AI Editorial Desk; preserve all technical identifiers and existing functional semantics."
+    },
+    "composer.json": {
+      "original_SHA256": "c8eedecf9d81727bac68ca61c3d7c548b90feef276bc680a036b6388ebc2b220",
+      "current_sha256": "c47d0c6f40b9abc6428674dd4d6147bbf2ef346762c7db49e20e56a7afd41bf8",
+      "reason": "Display productname becomes AI Editorial Desk; preserve all technical identifiers and existing functional semantics."
+    },
+    "docs/SOURCE-BUILD.md": {
+      "original_SHA256": "d2ec022fa3a17a894ff58c65ebeda0ce890c2a121f95ff47d13dcc33bc1f5bdd",
+      "current_sha256": "829c0719378b5e6534211b719cda7bc1e0016f93a663d4e67b1553477437b8ba",
+      "reason": "Display productname becomes AI Editorial Desk; preserve all technical identifiers and existing functional semantics."
+    },
+    "docs/THIRD-PARTY-SERVICES.md": {
+      "original_SHA256": "73aa0d877ca4406da85171c25b1991eac0d5addeef6788a3e75e7c570b791da3",
+      "current_sha256": "8dffcc84e6dadfd04c0addec0ec928668323cec00e04a6b7a112aeec7aaf88b1",
+      "reason": "Display productname becomes AI Editorial Desk; preserve all technical identifiers and existing functional semantics."
+    },
+    "ai-editorial-desk-for-wp.php": {
+      "reference_sha256": "c910f44f03ea627abe394f29e8ba39753a472d47f0bf923b1fd3b69c7bf1e6d8",
+      "current_sha256": "e0316d7dfa876fe576122310a2aa8c0f31bbf48cefb051a556eb2d0668103bf8",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only.",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v53_reason": "0.11.6 candidate metadata and factual Account missing-plan changelog only.",
+      "latest_v54_reason": "0.11.7 candidate version metadata and factual release-managed pricing changelog only.",
+      "latest_v55_reason": "0.11.8 candidate metadata for the scoped native Sync notice guard and review revision select width; no vendor, entitlement, Provider, schema, paid replay or publication change.",
+      "reason": "; SOURCE56 article-read projection guards and labelled visible keyboard focus, or version-only metadata as applicable.",
+      "latest_v57_reason": "Certificate-verified HTTPS-only Freemius API transport guard/load order and 0.11.10 metadata/changelog only; SDK vendor and entitlement logic unchanged.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only.",
+      "latest_v59_reason": "WordPress-standard URL parser in the existing TLS guard, verified behavior preservation, and 0.11.12 metadata/changelog only.",
+      "parent_SOURCE59_sha256": "9a8cd4f7eb7467dcffa94b52ee261687e5f3199d8855643adc84212553b4cab8",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only.",
+      "parent_SOURCE60_sha256": "ebe165ed2e93a5815acf61314a871585381ca2bdfa4cf1b1d790bf1ac07b209d",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-thirstyaffiliates-importer.php": {
+      "reference_sha256": "4669a11f813a33da25ef2752557548188c7c2fd18aa52206390760acdac3155d",
+      "current_sha256": "6732bbc01f40d2c72f1fda956fc4ac94de6de24c6cf1bbb953aea62aa24858fd",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only.",
+      "latest_offline_nullable_opt_reason": "Exactly one explicit-nullability marker in this helper signature, or factual changelog metadata; method bodies and runtime type/default behavior unchanged."
+    },
+    "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": {
+      "reference_sha256": "a8c822c306f8ee70804d9453d79fe2608760e5fc5093bcbba932b5f0d1fafbaf",
+      "current_sha256": "3f7c8dcf684ea726093a2f1bf6d3dca54ec777ce37e11d748a0774e51ea278c0",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only.",
+      "parent_SOURCE60_sha256": "fa2e7ebbeda097a5dfa684f44ed7fa82533558a2bb0689a4fcab451d82eaa1dc",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_ux_opt_reason": "Source250 presentation-only optimization overlay, exact candidate pins; no product execution or official acceptance.",
+      "latest_offline_quality_opt_reason": "Exact Root quality-repair overlay and factual shipping-metadata cleanup; local integrity only, not formal acceptance."
+    },
+    "languages/ai-editorial-desk-for-wp-admin-legacy-ja.json": {
+      "reference_sha256": "1194a304a9d526bbb59a0203338baf0143b4d9c1478c7352acc034da3ee8021f",
+      "current_sha256": "f63ced42722b0a6c55dbe68f9283793784ae14c932b90d36b1010935ebce4bf6",
+      "latest_v51_reason": "Preserve existing article queue state on same-title collision; distinguish unknown Thirsty count; exact guidance/localization or 0.11.4 candidate metadata only."
+    },
+    "includes/class-daily-brief.php": {
+      "reference_SOURCE51_sha256": "bce2fdf7ac78c6e8a8a870d535fe92dec50391d0e5f7eefcbdb1817447df5581",
+      "current_sha256": "b845ba6b75d88ee57d8734fcb31f5a1448cf3af3e1e917cd26fd3663492379a0",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "parent_SOURCE60_sha256": "cfceb844cdbbad1a556fc703876f95676fb6192187aa2ca9bfce45f4a0f39275",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy.",
+      "latest_offline_quality_opt_reason": "Exact Root quality-repair overlay and factual shipping-metadata cleanup; local integrity only, not formal acceptance."
+    },
+    "includes/class-opportunity.php": {
+      "reference_SOURCE51_sha256": "6b6f75b3d01b85c016197a33c48c98e947fc356cf0d7035621083bb411c292cf",
+      "current_sha256": "9c038d903c1d92f43538ca96faee93d916f1128f206df3eafd6b6c0f393b82cf",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only."
+    },
+    "includes/class-published-article-health.php": {
+      "reference_SOURCE51_sha256": "94f66fc05e14dea53bd6e4efde6b8dde76a36674945abf95873de2bb9bf9a570",
+      "current_sha256": "753944094cab50e11dfa8975f3e54bd579abc5f97e222de66a1ad1ff46851fb6",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only."
+    },
+    "includes/class-selector.php": {
+      "reference_SOURCE51_sha256": "f25393cd5773f5274412e84968fdb8aa55c6beef7bd254b583f500340eaa02a2",
+      "current_sha256": "b57b67c970298ba41b24add34e2cc1090f6a0cac3f021263f3d280144c00bf8e",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only."
+    },
+    "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json": {
+      "reference_SOURCE51_sha256": "319d7e19cc031e7404503c5d8b6f09ee38d231b6b890d14b1cf2d396bc9fb13e",
+      "current_sha256": "350536a03bb997088a97e0e364bec208a4bf0af3d7339d3565c10df9be2ae4da",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only.",
+      "parent_SOURCE59_sha256": "878b4024a433532a547faf51396c24e928bc5edc8758a4ac3931e56f8239a284",
+      "latest_v60_reason": "Owned GSC cache transactions and durable uncertain-result stops, fresh decision readiness with optional Google retained, exact recovery guidance/translations, or 0.11.13 metadata/changelog only."
+    },
+    "languages/ai-editorial-desk-for-wp-admin-structured-ja.json": {
+      "reference_SOURCE51_sha256": "3d35255af6774ed58d16d406454fab16432532d64957c9b08da99c62f884363f",
+      "current_sha256": "2b0f72b3786fec695b926312f90712b3ffdeceea20bf6837bff23fb484c5d6b8",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only.",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only."
+    },
+    "src/Database/Compatibility.php": {
+      "reference_SOURCE51_sha256": "252bf70dedd02767a6aad97f092228d472ee521e487c080837b51c7323da028f",
+      "current_sha256": "4bef45a0de6ac61c26d977904bdb55677a2b4d6fec87cec3319561c5a3cfe64b",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only."
+    },
+    "src/Database/IntegrityRepository.php": {
+      "reference_SOURCE51_sha256": "2503b0c38d7f963a216ac728103dcc860640106122db29b70202b0370290293e",
+      "current_sha256": "def599490621e6e11e4801e7088596de297975d2db5baf4252273af3166b4a0d",
+      "latest_v52_reason": "Checked read boundaries, owned demand persistence, durable no-repeat status and shared invalidation lock, audit-error preservation, completed-republication relation, explicit fresh-read facade; exact guidance/locales or 0.11.5 metadata only."
+    },
+    "includes/class-freemius-menu-localization.php": {
+      "original_SHA256": "437d8520f2b24c45bd16f5863bfa9c8ffecd576ca283d21bc896a8c2cb05dcbc",
+      "current_sha256": "3815af2fff6578729b58c1d377a554dbd3f22d02c39c2429d4ec72cbb3fdc95d",
+      "latest_v53_reason": "Official product Account predeparture guard replaces only a missing-plan renderer before unsafe SDK template evaluation; truthful connection/entitlement JA/EN and native sync link, no licensing/vendor/state mutation.",
+      "latest_v55_reason": "Official product has_paid_plan_account gate skips only missing effective plan notices on the owned native Sync action; native remote synchronization and truthful Account fallback remain."
+    },
+    "includes/class-pricing-catalog.php": {
+      "original_SHA256": "92f4a09b3f7adef71a3139eede0934621f7147052b0cca3de02a1b14dc26ce74",
+      "current_sha256": "6911763d32bf64d54569f90e28e418ebbe4d6bc7dc431467da155c5a13164915",
+      "latest_v54_reason": "Refresh the release-managed official OpenAI pricing snapshot and conservative bounded image reserves; preserve operator budgets, enabled/stop settings and paid transport."
+    },
+    "resources/integrations/freemius-transport.php": {
+      "origin": "New nonvendor integration guard for certificate-verified official Freemius API transport",
+      "current_sha256": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+      "latest_v57_reason": "Certificate-verified HTTPS-only Freemius API transport guard/load order and 0.11.10 metadata/changelog only; SDK vendor and entitlement logic unchanged.",
+      "latest_v59_reason": "WordPress-standard URL parser in the existing TLS guard, verified behavior preservation, and 0.11.12 metadata/changelog only.",
+      "parent_SOURCE60_sha256": "9cc507a41da966e3c1e6bfea4be6c35dd1ac8cf69c879ba1c7259c16ab33928c",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-importer-record-store.php": {
+      "current_sha256": "72db52a2af9c0e35c07c554fc3ecb54766b4e5fb2cdfc43d45bed6a13b74fa5b",
+      "latest_v58_reason": "Caller transaction preservation, durable uncertain snapshot admission/current result readback, unavailable importer evidence and bounded guidance/locale or version metadata only."
+    },
+    "includes/class-admin-ui-localization.php": {
+      "parent_SOURCE60_sha256": "e64286a229114fb3710c3dac6828f15c37f9cf3d3909f8c971f3536dd29ef934",
+      "current_sha256": "698eb7e28b8b40da93349834e28233e609f90fa2717bd7e844204fd9016907b1",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-explainability.php": {
+      "parent_SOURCE60_sha256": "1ae14d81e24611f56a7690eb76f4f3cc53e8128b6e7424556bb898adfeba14aa",
+      "current_sha256": "136f274f58b62fa129e52bc92c8cd59f8967ebc7b8184b219ab0a2a56727be03",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-preflight.php": {
+      "parent_SOURCE60_sha256": "7b302f94436e33b812fe9f8013a24c06a99f77f35202c7da30f30645dcf559d7",
+      "current_sha256": "841a422a3568209e2582133f52d2cd5c3425ad6b0e97e44474b7f76e4a94dad4",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "resources/admin/Commands/Analysis.php": {
+      "parent_SOURCE60_sha256": "6f64828abe082606ac1ec35ac20534e68d58d52a6c400fea33502cdcff742112",
+      "current_sha256": "89990d3c05b70397b6bc0b90de8548d6140388dedf4b5bdb6aa422ff31646486",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "resources/settings/DerivedValues.php": {
+      "parent_SOURCE60_sha256": "671aa6df653f225db277a872f7370f6760946d805a3f2659cd5f2260e3419ed1",
+      "current_sha256": "4f7b454cfc25c09e151a91a9d3eddede0def2ba09e5c6dd0f6c2f3a9775452c0",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "src/Admin/Controller.php": {
+      "parent_SOURCE60_sha256": "74d89958f02f2c410edf887ed2ba355443ae2ee6b259af51a415ca27d279f8da",
+      "current_sha256": "7cc5c03b34b4fe1f52c9286bd41b32074f91d3578c93aabca3e031473eb07563",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "src/Database/OptionStore.php": {
+      "parent_SOURCE60_sha256": "7dd2bf797a881f6bb63fe4837f4ee8f38b989bdd44a773532503eb0c63e62d15",
+      "current_sha256": "0718ec3cde0b1885094d5a0ab12150bf864a38039389bdc96e7aae69b3360263",
+      "latest_offline_01114_reason": "Reviewed UX/security checkpoint retained byte-exact; only provisional version/changelog metadata added in this isolated offline copy."
+    },
+    "includes/class-pretty-links-importer.php": {
+      "reference_sha256": "ec9c7aa3a967d9761677358d1afaaf84ffc15081c9fb14b8827c8f1653808d37",
+      "parent_Source255_actual_sha256": "449914cc07a4244afacca573f4b8c8b478db399274000e02bb08a0ed086ff13c",
+      "current_sha256": "8653b0310016877ae9d792d14f7b1e682694a3d91288016f2331a1153bec2549",
+      "reason": "Preserve declared older origin separately from actual Source255 body lineage.",
+      "latest_offline_nullable_opt_reason": "Exactly one explicit-nullability marker in this helper signature, or factual changelog metadata; method bodies and runtime type/default behavior unchanged."
+    }
+  },
+  "display_name_change_v36": {
+    "from": "AI Editorial Desk for WP",
+    "to": "AI Editorial Desk",
+    "members": {
+      "ai-editorial-desk-for-wp.php": {
+        "reference_V35_sha256": "ca0cf7e0c985ee18ce4da84239c10ad7cf4cb074f000de922f03afed897913bf",
+        "current_sha256": "275382c4e2b6d6f25dec3f2b193cbcc650afb39356b370639b719fe3b803a2d9",
+        "occurrences": 2
+      },
+      "readme.txt": {
+        "reference_V35_sha256": "975c9e1c0d162fcb7542acab99d11ed7ca2f10cf85caeceea72fe17bab5657e8",
+        "current_sha256": "a22f36cc0726befbda4e338136b6807b4572a31954219ee3d5632680d5c95794",
+        "occurrences": 4
+      },
+      "LICENSE.txt": {
+        "reference_V35_sha256": "d17f65f21a0c18a722ad1c3700da75b99ae7bc41abea6ab9c85856db50805eb3",
+        "current_sha256": "cf6d9d7802c9660ea9e1ebf06fb49e34e0dbfed85bdabf8eb5b0afacdc055f17",
+        "occurrences": 1
+      },
+      "composer.json": {
+        "reference_V35_sha256": "c8eedecf9d81727bac68ca61c3d7c548b90feef276bc680a036b6388ebc2b220",
+        "current_sha256": "c47d0c6f40b9abc6428674dd4d6147bbf2ef346762c7db49e20e56a7afd41bf8",
+        "occurrences": 1
+      },
+      "docs/INSTALL.md": {
+        "reference_V35_sha256": "b9b2ffd7c8ce3cb6b001b331c7c37c61f71d2be1e4735c366a0db591388e2bdd",
+        "current_sha256": "4c3d66b3a76fad4cd5363ebf79e56528692c815ea2b41778ff617bc9a7e2eff1",
+        "occurrences": 3
+      },
+      "docs/SOURCE-BUILD.md": {
+        "reference_V35_sha256": "d2ec022fa3a17a894ff58c65ebeda0ce890c2a121f95ff47d13dcc33bc1f5bdd",
+        "current_sha256": "829c0719378b5e6534211b719cda7bc1e0016f93a663d4e67b1553477437b8ba",
+        "occurrences": 1
+      },
+      "docs/THIRD-PARTY-SERVICES.md": {
+        "reference_V35_sha256": "73aa0d877ca4406da85171c25b1991eac0d5addeef6788a3e75e7c570b791da3",
+        "current_sha256": "8dffcc84e6dadfd04c0addec0ec928668323cec00e04a6b7a112aeec7aaf88b1",
+        "occurrences": 2
+      },
+      "languages/ai-editorial-desk-for-wp.pot": {
+        "reference_V35_sha256": "46f5db21a94a7b523d9a24fb1ca37e827d52e12d00c5e1ab289fa11c045b500e",
+        "current_sha256": "2ed64be5804689ec2df6699df5f5e8ac98e6f4812750b9cfcd00ea8fafd4484d",
+        "occurrences": 1
+      }
+    },
+    "compatibility": "Folder/mainbasename/slug/textdomain/Composerpackage/Freemius37250/aedfw_fs/MARR/marr_*DBkeys unchanged. No DBmigration needed. OldSDKdisplayallowlist kept for backwardcompatibility.",
+    "scope": "Localdisplay+docs/metadata only; remoteFreemiusproduct/checkoutname notchanged oraccepted; legacy technicalslug trademarkwarning retained.",
+    "verification": "PENDING_FROZEN_CANDIDATE_STOCK_CHECKER_AND_TECHNICAL_REVIEW"
+  },
+  "recorded_publication_preservation_v40": {
+    "source_reference_commit": "d02c3e5b6305ba683ad2f713d30988c4dbc238a4",
+    "before_SHA256": "890949752a975ce0f5951d1b8f535de9e82da7bf2fe0747ea4db15b82d8a64f6",
+    "after_SHA256": "5c45a65009df0b806460b2d8d62f157dea93323d540df89492203de17285b204",
+    "purpose": "Prevent a freshly read human-publication record being regressed by revision or compensation; preserve original published timestamp and draft identity. Keep exact CAS against later changes.",
+    "scope": "Delayed transition hook is separate and remains open."
+  },
+  "delayed_publication_and_owned_run_sessions_v41": {
+    "classification": "NONSHIPPING_BOUNDED_SOURCE_REPAIR",
+    "changes": {
+      "includes/class-new-article-draft.php": {
+        "prior_SHA256": "6215af851d125185b1a25c9724be958552bd8ac888471efab89791faa48c6ee3",
+        "current_SHA256": "34c655945756bbcabfb153b4f139a6ebe67a1d5b25e1b0ce02215907d105a621"
+      },
+      "includes/class-runner.php": {
+        "prior_SHA256": "819e2fbf35733869a9d366a880cabd75a870c9c870625cd0dd4e6ed6dce6e444",
+        "current_SHA256": "f25d03e7c9dca0218ba47fac9bc736eaabbc363d753e7712ea9f14401dbc7ea4"
+      },
+      "includes/class-run-recovery.php": {
+        "prior_SHA256": "4356b396023786320b1e5eb809f711ce7f884233e9193787e726e2514092a1df",
+        "current_SHA256": "dc32c11bcf8dde865c11b618567891a5f180d41929612fb64669875bcd14f955"
+      },
+      "src/Database/ArtifactRepository.php": {
+        "prior_SHA256": "5c45a65009df0b806460b2d8d62f157dea93323d540df89492203de17285b204",
+        "current_SHA256": "d604910bf51aa2db54e936dbc6e441e96422e168589a02325522255cb9305e32"
+      },
+      "src/Database/Compatibility.php": {
+        "prior_SHA256": "c4c81ceff2585b7dc15263ded78eae997aba7a8478af66d2e26abd78fde08764",
+        "current_SHA256": "252bf70dedd02767a6aad97f092228d472ee521e487c080837b51c7323da028f"
+      },
+      "src/Database/IntegrityRepository.php": {
+        "prior_SHA256": "2882c71821ba3b899acc188679762e1b63aa868a4265445d6fdf815f86c62b92",
+        "current_SHA256": "2503b0c38d7f963a216ac728103dcc860640106122db29b70202b0370290293e"
+      },
+      "src/Database/RunSession.php": {
+        "prior_SHA256": null,
+        "current_SHA256": "50be118c5365b6aaa53abae8fe5a143019a0f7d7e44dfaeb6b5583fe2ccf758f"
+      }
+    },
+    "native": "Actual Core transition+Kernel, public tick all22 new/shared stages, dedicated sessions preserve caller pending work, fiscal/reservation bytes, Owner Recovery and separate-process publication CAS overlap; explicit retained READY seed and no-mail Notifier seam. Native a1 aggregateHOLD remains; only47 completed observations reused with49 fresh a2 observations, exact unchanged a4 product code.",
+    "RAM": "66 domain/fiscal/fault cases with explicit session/Services/DB/Core seams;30 actual RunSession cases with explicit RAM driver/filter seams. Neither is actual Provider/host/SKU acceptance.",
+    "historical_publication": "Closed unfinished revision retains a prior READY tuple while callback records publication. Closing workflow never cancels or settles a Provider request or releases reserved budget.",
+    "compatibility": "Portable SQL replaces MariaDB-only transaction-variable proposal; actual native acceptance MariaDB11.4 only, MySQL native remains unverified.",
+    "limits": [
+      "Entry observation before paid dispatch, not serialization against publication after check or already dispatched requests",
+      "Same-class stock wpdb compatibility; arbitrary pooled/constructor/hook/external side effects unaccepted",
+      "Actual final Freemius packages, host/UI/Provider/license/commercial and formal separatePrincipal audit remain gates"
+    ],
+    "formal_adoption": false
+  },
+  "serialized_core_draft_and_ready_v42": {
+    "classification": "NONSHIPPING_BOUNDED_SOURCE_REPAIR",
+    "changes": {
+      "includes/class-new-article-draft.php": {
+        "prior_SHA256": "34c655945756bbcabfb153b4f139a6ebe67a1d5b25e1b0ce02215907d105a621",
+        "current_SHA256": "24bd8791c1a42115321a4b43e4c29fead88b58499ed01160b71cc3e9981f01f2"
+      },
+      "includes/class-new-article-runner.php": {
+        "prior_SHA256": "0d17f06c9213f62e1b4570aeea48e72b17605aa272b70067e023b68b50534bae",
+        "current_SHA256": "5a091f6b1398239a5d306963988f293b98a6877cc20ef7c6fa09cdfc0fe23353"
+      },
+      "includes/class-runner.php": {
+        "prior_SHA256": "f25d03e7c9dca0218ba47fac9bc736eaabbc363d753e7712ea9f14401dbc7ea4",
+        "current_SHA256": "6a59595d91ea083e248ea0f014ebf1521a7fb5da914ca348f6505c3cb36f08ea"
+      }
+    },
+    "safety": "Short held lease/Run/post/ledger transaction around Core save and owned metadata; actual cover artifact + nonfinancial Run advance commit atomically; READY metadata/ledger/Run commit together. Checked rollback rebinds actual entry generation. Uncertain outcome bypasses pause and lease-delete DML.",
+    "native": "12 actual Core/MariaDB observations across PHP7.4/8.2, including separate-process normal Owner publication-first/after-lock schedules, real production completion/artifact/RunRepository, complete rollback and READY metadata/ledger/Run ordering. Explicit generated-content/media/contract seeds; not Provider or whole stage acceptance.",
+    "RAM": "40 observations for actual Draft wrapper/mark_ready/Runner, explicit SQL/Core/Services seams; covers ambiguous final COMMIT, missing marker, failed rollback, cache failure, advanced generation rebind and tick no-write unknown exit.",
+    "prior_HOLDs": "All original SQL-admission/admin-screen/read-bootstrap fixture failures retained separately, not changed to PASS or replayed. Fresh readback + exact known local workflow disposition precede fresh nativea3 stages.",
+    "limits": [
+      "Post-row lock covers ordinary Core post saves/publication; standalone metadata writers and taxonomy/SEO-only precover edits can still race.",
+      "Arbitrary hook COMMIT/DDL/other table writes/external side effects and persistent-cache providers are unverified. Marker loss reports UNKNOWN, not universal durable no-replay guarantee.",
+      "Oracle MySQL8 native run, real hosted SKU/SEO/licensing/Provider/UX/formal Principal audit remain unverified."
+    ],
+    "fiscal": "No Provider/cost/reservation/inflight mutation.",
+    "host": "No Xserver access during Owner maintenance."
+  },
+  "serialized_remake_copy_writer_v43": {
+    "files": {
+      "includes/class-yoast.php": "0ab0504c76c50c0a919cedd0f70365bb52f30a0109b81ce5c9684125c4fd1618",
+      "includes/class-runner.php": "dbbbf920ab05c07edac1a7fbe1f14bb15045c72f18267698b1f4573e0fb8262b"
+    },
+    "basis": "V42 saved candidate; bounded domain-specific reuse of reviewed lease/owned-session/savepoint/rollback/delete-only-cache lifecycle; accepted new-article writer left byte-for-byte unchanged.",
+    "change": "Lease/currentRun/sortedsource+draft/ledger locks cover Core content+metadata or legacy thumbnail and the actual production ledger+Run completion callback; no unsettled inflight clearing, financial field changes or blind thumbnail compensation.",
+    "scope": "Local technical candidate, not shipping or final actual Freemius/host acceptance; external hooks, standalone metadata edits and persistent caches remain bounded limitations."
+  },
+  "serialized_internal_link_rollback_v44": {
+    "classification": "NONSHIPPING_LOCAL_SOURCE_REPAIR",
+    "files": {
+      "includes/class-internal-links.php": "7f9dfaa0a18049d00e521eb3f5197af3d895138d88661d673334bf45e0c35e0f",
+      "includes/class-internal-links-executor.php": "d66296db0357e36c111c1a01418c506c3c05c79e7380dc632b7e1dd7721bb112"
+    },
+    "change": "Fresh owned zero-reconnect session, captured namedlease token, actual proposal/rule locks and InnoDB/schema revalidation. Short deletion+journal transaction, frontend check aftercommit, second short leased operationUUID/time/JSON journalCAS. Uncertain commit/session/rollback prevents further operation and lease-release. Existing principal/Free recovery and fiscal/article data preserved.",
+    "basis": "Reuse accepted RunSession and local reviewed savepoint/rollback patterns; no generic platform or new paid/host operation.",
+    "RAM": "84 focused cases plus4 distinct rollback-failure supplemental cases across PHP74/82; explicit SQL/WordPress/RunSession/frontend seams. Native evidence is separate, bound at closure.",
+    "review": "Separate Codex context bounded static review, two identified uncertain cleanup/COMMIT classification gaps fixed. Not formal authenticated separatePrincipal audit.",
+    "scope_limits": [
+      "Real ILM plugin/rendering and successful externalfrontend remain separate acceptance.",
+      "Native fixture (when accepted) uses explicit local ILM schema and unchanged MU HTTP blocking; final journalCAS covered byRAM, not successfulnativefrontend.",
+      "No fullproduct/SKU/host/salesGO claim."
+    ]
+  },
+  "post_ack_and_guidance_v45": {
+    "scope": "Classify exceptions after acknowledged save as uncertain without subsequent Run/lease mutation; explicit manual-review route and exact JA/EN owned messages.",
+    "files": {
+      "includes/class-new-article-draft.php": "63cc9fda882495fc11896f84f871ece75e64748ef9a3ab2647aad3a36c7b940e",
+      "includes/class-yoast.php": "112687ea6635a608fd27ea709e5f1250130473ea6307ff578a3b65966bd144a9",
+      "includes/class-error-catalog.php": "7dfb524c4a282c9144f51b5a39d75b7a7d34866d88b78db79e50b61ac1abd87b",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "f87fe8b00dc6981720ed22c9ad9cccbf144bac13b9caf9c4f93ac8aa5dc19b38",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-ja.json": "70370919de1e45dda84dd27e1c84cb6b9ec7d6bfc7ccbc8844f41910090e6104"
+    },
+    "verification": "Focused actual writer/Runner RAM supplement and actual catalog/locale seams, separately pinned; no new native DB or host claim.",
+    "reuse": "V44 rollback common/Executor pair unchanged; V42/V43 native writer cases reused only for unchanged SQL/Core behavior; new exception behavior requires focused proof.",
+    "formal_audit": "Not authenticated separate-Principal audit or shipping authorization."
+  },
+  "precover_managed_snapshot_v46": {
+    "files": {
+      "includes/class-new-article-draft.php": "b2ab38aec039de1e0b43a1700edc5843fface9b2de83d711a417e37a047e4a92",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "a8c822c306f8ee70804d9453d79fe2608760e5fc5093bcbba932b5f0d1fafbaf",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-ja.json": "1194a304a9d526bbb59a0203338baf0143b4d9c1478c7352acc034da3ee8021f"
+    },
+    "scope": "Before media preparation, snapshot13 managed metadata keys and category relationship/mapping raw tuples; under existing lease/Run/post/ledger locks compare before Core/caches/completion. Normal column collation includes matching variants; NULL/empty/duplicates/identity remain raw.",
+    "limits": "Preparation-window changes only. Absent/new-row insertions after comparison and arbitrary external hook effects are not universally serialized. READY with null and historical raw post baseline remain unchanged.",
+    "required_acceptance": "Focused actual public-save RAM with explicit SQL/Core/Cover/SEO/Services seams, and separately bounded actual SQL snapshot/private-writer cases. Not whole public media/host/third-party/final-SKU/formal audit acceptance."
+  },
+  "version_acceptance_v47": {
+    "version": "0.11.0",
+    "classification": "NONSHIPPING_ACCEPTANCE_CANDIDATE",
+    "parent_source_commit": "93f406b2453a635e3c0100af1e182f82d11ac327",
+    "members": {
+      "ai-editorial-desk-for-wp.php": "1116592ebcfa55302363adebc29791399117cdf5ab12e1cfbbdeb83efb02380e",
+      "readme.txt": "3d772c2b051bca5539cebe542c5262fc8c5d45d1b041fb1be2621c5a199ebf86",
+      "docs/INSTALL.md": "e37278706b8514f2f1e0fb2132b6fea74024c111444959c1586f41cbdbb0d3b7"
+    },
+    "changes": "Plugin/header version, Stable tag, factual changelog and installation/update notice only; no domain, schema, identifiers, SDK snippet, entitlement, or safety-gate changes.",
+    "release_authorized": false,
+    "evidence_reuse": "V46 unchanged component hashes only. Version-bound run contracts require normal explicit recovery; no automatic rebind or paid retry."
+  },
+  "importer_preview_preservation_v48": {
+    "files": {
+      "includes/class-importer-workflow.php": "ba0ea6ae540824962697b350e6984a162b84d1493fda918b602e1df812aeb5a7",
+      "includes/class-error-catalog.php": "342d2babae3dec4902b61e7402b1d6d597b0566604ea3cca1f3f8af250dd0a36"
+    },
+    "scope": "Preview-only current locking read on a fresh owned session, no caller transaction adoption or reconnect replay. Other lifecycle methods unchanged. No schema, source-plugin, budget, entitlement or publishing-boundary change.",
+    "verification": "Bounded PHP74/82 RAM plus separately recorded owned native cases; not actual final SKU, real source adapter, license, Provider, host or formal Principal acceptance."
+  },
+  "version_acceptance_v48": {
+    "version": "0.11.1",
+    "classification": "NONSHIPPING_ACCEPTANCE_CANDIDATE",
+    "parent_source_commit": "c0c2703f31ccf7858082f969ac22374a1d6a61d6",
+    "members": {
+      "ai-editorial-desk-for-wp.php": "240996a988d89a3173a8c8c265137a6194ad45ad7960a0c2a5cbccb3889a427e",
+      "readme.txt": "7c58dfc0458061ec35310eca54f0d1e548bdf09f2b25e656e5a0295a91e421d0",
+      "docs/INSTALL.md": "8d5c68e8245808f4a1be48c8eb73ad1c1f7993882eb088c320d1f867bdfcb200"
+    },
+    "release_authorized": false,
+    "no_existing_Freemius_version_overwrite": true,
+    "run_contracts": "Existing version/fingerprint guards retained. No automatic rebind, budget rewrite or paid replay."
+  },
+  "validation_snapshot_preservation_v48": {
+    "files": {
+      "includes/class-importer-workflow.php": "80ae8eba879b2837b117ffa0ac4ca6d5cc1449da04fc9cf90d5f6cd11b60b027",
+      "includes/class-error-catalog.php": "0088ecb51e41f2f553769c7e24e6a922012b26f81416bf48931d209eaf4b6276"
+    },
+    "parent_preview_repair_commit": "c0c2703f31ccf7858082f969ac22374a1d6a61d6",
+    "scope": "Reject stale captured validation before owned writes under batch/item locks. Preserve current validated idempotence and caller transaction. No source-plugin, schema, entitlement, budget or publishing change.",
+    "verification": "Fresh bounded PHP74/82 actual SQL controls plus separately pinned RAM fault/guidance cases; Preview methods byte-identical to the closed first repair. No whole service/final actual SKU/formal audit claim."
+  },
+  "gsc_completion_reset_v49": {
+    "old_component_SHA256": "53c8a05634fb892eb7cbc0e0478dae9e297a53202b3be1d6fe2cc0c6010e4bf9",
+    "fixed_component_SHA256": "9c7ae72848f6be093cced421aa2b71b400d79a87d26b8b82aafb9e7d862ed302",
+    "scope": "Completion transient invalidation, cache format/readiness binding, no completed cache after marker failure. PHP74/82 bounded RAM32 and separate technical review. Native/backend/Google/wholeproduct remain unaccepted.",
+    "actual0111_tag": 165607,
+    "new_candidate_version": "0.11.2",
+    "earlier_actual0111_native24": "Consumed; unchanged components only reused, not rerun."
+  },
+  "persistence_and_discovery_v50": {
+    "version": "0.11.3",
+    "parent_source_commit": "09a6b1e163aad46b45c849bb874a0c6522bd6b78",
+    "files": {
+      "includes/class-pretty-links-importer.php": "449914cc07a4244afacca573f4b8c8b478db399274000e02bb08a0ed086ff13c",
+      "includes/class-importer-workflow.php": "ed0c9689a28781b5bc00ab81274abb7d6ad96b27863e5a02098e4cea37333aa8",
+      "resources/admin/View.php": "4559440adff4f9df1515208a4c04941e6f0f543749d8d247dba9da36967a1fbb",
+      "includes/class-social-preparation-store.php": "f04bd56c142eeac15d15e7cbfd577ed7146af9d31c193515a927b7a1fa784664",
+      "src/Database/LockRepository.php": "f31974f008ed1f258fd5062f14f36ec40defd05a474891a94a2209dcd7c53191",
+      "includes/class-revenue-import.php": "dce46e0d4a828a9adab83fb87c7d6ce86e3adb205ec7855f99e77774b2c107c7",
+      "includes/class-error-catalog.php": "22ab8e9f378bf1fd12504ddc7470c002516f912feecb06250dd5dffb4ad13ee8",
+      "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json": "319d7e19cc031e7404503c5d8b6f09ee38d231b6b890d14b1cf2d396bc9fb13e",
+      "languages/ai-editorial-desk-for-wp-admin-structured-ja.json": "3d35255af6774ed58d16d406454fab16432532d64957c9b08da99c62f884363f"
+    },
+    "scope": "PrettyLinks discovery failure is unknown, not empty; SNS whole-map preservation and Revenue persistence on existing owned RunSession with checked lease/transaction/outcome; explicit no-repeat JA/EN guidance. Existing schema, identifiers, input parsing, entitlement and publication boundary retained.",
+    "compatibility": "InnoDB and provable owned session required for these writes; unsupported/corrupt or duplicate social state preserved and rejected. No automatic table conversion.",
+    "verification": "PHP74/82 bounded RAM Pretty52, Social36, Revenue36; separate guidance4 and technical review. SQL/driver/hooks/cache/backend/concurrency/full-HTTP/host/actual-SKU acceptance not inferred. Existing exact RunSession component reuses only its V44 scoped evidence.",
+    "release_authorized": false
+  },
+  "queue_and_discovery_v51": {
+    "version": "0.11.4",
+    "parent_source_commit": "cb6e555b8657b62bb3ea88bd2938a3626248656c",
+    "files": {
+      "ai-editorial-desk-for-wp.php": "b128c7d82e231650738a311200840876d11e4e13883f86cd5b580cad8373e1b9",
+      "docs/INSTALL.md": "b368063c2279db64ce6579b6c781374049686c43d6fbc16e7f4d2c5521090661",
+      "includes/class-error-catalog.php": "3e838ed2ff16ca6f562b375588ac8be722c224fc7dbd25ba26528255aa2c9411",
+      "includes/class-new-article-runner.php": "02e5d84736b3808c4853b380505d2e8962c83896f79d5d3f6ea0efe23391bb49",
+      "includes/class-thirstyaffiliates-importer.php": "f17e0680fc951462fb3d8095c7ae946462171a6e419a54d65e22c164600b592b",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "fa2e7ebbeda097a5dfa684f44ed7fa82533558a2bb0689a4fcab451d82eaa1dc",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-ja.json": "f63ced42722b0a6c55dbe68f9283793784ae14c932b90d36b1010935ebce4bf6",
+      "readme.txt": "adea71fa2f181e32790aa71f740d77cf6fa4520f364c6845611e2e8a42060c22"
+    },
+    "scope": "Reject nonfresh Run returned by duplicate-title reconciliation before ledger/reference/event writes; keep RunRepository API. Thirsty discovery raw count validates read status/type before zero; existing overview unknown path reused. Exact JA/EN existing-record manual-review guidance.",
+    "verification": "PHP74/82 RAM queue40 and discovery40 with explicit authority/SQL/ledger seams; old regressions distinct. Separate technical review; no native/public-HTTP/host/license/Provider acceptance.",
+    "unchanged_Source50_components": "PrivateSocial3/RevenueACK tests reused only for same exact components, not rerun or promoted to full current product acceptance.",
+    "version_contracts": "Existing version/fingerprint guards retained; no automatic run rebinding, paid retry, schema/key/name migration, or human publication change.",
+    "release_authorized": false
+  },
+  "read_and_persistence_boundaries_v52": {
+    "version": "0.11.5",
+    "parent_source_commit": "e82c1ef265e047b64cd444044460e6a55412477c",
+    "files": {
+      "includes/class-daily-brief.php": "cfceb844cdbbad1a556fc703876f95676fb6192187aa2ca9bfce45f4a0f39275",
+      "includes/class-decision.php": "17e59be6be7aca3e960fc287088a22ef41585a6162b4315f28c46f1473079ab8",
+      "includes/class-error-catalog.php": "832f38123f741e35500ea80b6900973dca5533fe6890f35632f0e19e8061413f",
+      "includes/class-opportunity.php": "9c038d903c1d92f43538ca96faee93d916f1128f206df3eafd6b6c0f393b82cf",
+      "includes/class-published-article-health.php": "a05a2c0a9869387fcf01e93d67b88e0f82186c627cb4476189e202e80c83d9f7",
+      "includes/class-selector.php": "b57b67c970298ba41b24add34e2cc1090f6a0cac3f021263f3d280144c00bf8e",
+      "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json": "c6299d23e45243c00e23623df145b2cfc18056c93e34917e8e55f72233410205",
+      "languages/ai-editorial-desk-for-wp-admin-structured-ja.json": "3944ab77318477648aa3d593899d2b2568015f7943688cfe50db2878447553c9",
+      "src/Database/Compatibility.php": "4bef45a0de6ac61c26d977904bdb55677a2b4d6fec87cec3319561c5a3cfe64b",
+      "src/Database/IntegrityRepository.php": "def599490621e6e11e4801e7088596de297975d2db5baf4252273af3166b4a0d",
+      "ai-editorial-desk-for-wp.php": "7ae334c6034a678fdf75cc02e79fb157bc866c9fc268bcaf5afb330d1f090cbc",
+      "docs/INSTALL.md": "58fad42683dcb00bade7320d19bfe51f3dae95a71d9e9eeb4ed9682e430eb8eb",
+      "readme.txt": "be7507c9234bcb7fa634700239e11a642071e70ca1a173351f636ec9be003318"
+    },
+    "verification": "Bounded PHP74/82 reference+fixed read52, Health36, persistence40 (14a1+26minimalfixturecorrected), caller62, actualfacade12; PHP82 literal native Integrity24/48SELECTs only; separate technical and post-test reviews. No host/provider/license/whole-product/formal-Principal acceptance.",
+    "unchanged": "Schema, existing option and lock identifiers, publication authority, paid transport and font component retained. No automatic source-version rebinding or blanket cache.",
+    "release_authorized": false
+  },
+  "account_missing_plan_guard_v53": {
+    "version": "0.11.6",
+    "parent_SOURCE52_product_commit": "86cf266d50b3d2e1772f8533ecf8b581b579e6f0",
+    "component_SHA256": "745a930ea21adda7306781b5c13624ed5b2c9b3b4bac8a8509cbc31827a69e34",
+    "parent_component_SHA256": "437d8520f2b24c45bd16f5863bfa9c8ffecd576ca283d21bc896a8c2cb05dcbc",
+    "scope": "Official product Account predeparture guard replaces only a missing-plan renderer before unsafe SDK template evaluation; truthful connection/entitlement JA/EN and native sync link, no licensing/vendor/state mutation.",
+    "verification": "Focusedoffline12casesPASS; actualFree0115patchedcomponent nativeJA/EN 6screens: warning2->0, pathabsent, syncURLpresent, documentoverflow0, no pageexceptions. Newactual0116 stillto generate.",
+    "native_scope": "Componenttrial only; not unchangedactual0115 or newactual0116 acceptance.",
+    "unchanged": "SDK2.13.4/Composer/vendor, schema, license/entitlement logic, keys, privacy/Provider, paidstop and human publication boundaries.",
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "pricing_snapshot_refresh_v54": {
+    "version": "0.11.7",
+    "parent_SOURCE53_product_commit": "e21b2466bd5fc48b16afcd6435186069266b4e35",
+    "parent_SOURCE53_SHA256": "5e916f8411511483207f3f12e78a226982c1eaf0d3e650e234053caa57bb84a7",
+    "component_SHA256": "6911763d32bf64d54569f90e28e418ebbe4d6bc7dc431467da155c5a13164915",
+    "parent_component_SHA256": "92f4a09b3f7adef71a3139eede0934621f7147052b0cca3de02a1b14dc26ce74",
+    "catalog": "openai-2026-10-23-a",
+    "verified_at": 1792734399,
+    "scope": "One release-managed price data component plus four version/reuse metadata files. Existing operator budget/stop settings, SDK Account guard, schema and publication authority unchanged.",
+    "verification": "Reuse the already executed nine offline model/quality budget-contract cases and PHP lint for this exact component; no new Provider call, full checker/native16, host or full product acceptance.",
+    "existing_verification": "handoff/REBUILD127/evidence-v53/MINIMUM-SALES-FOLLOWUP.json#pricing_candidate",
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "account_sync_notice_and_review_width_v55": {
+    "version": "0.11.8",
+    "parent_SOURCE54_product_commit": "b71f859aed022651bfba401837d6897ce62aa943",
+    "parent_SOURCE54_SHA256": "df7037efad4bdc3991a9c64c945672749b0448965c8a70c990a53476a7d5dbf4",
+    "parent_actual_tag": 165877,
+    "source_files": 397,
+    "source_PHP": 313,
+    "premium_pruned_exact": 14,
+    "changed_from_SOURCE54": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "docs/INSTALL.md",
+      "includes/class-freemius-menu-localization.php",
+      "readme.txt",
+      "resources/reuse-manifest.json"
+    ],
+    "unchanged_from_SOURCE54": 391,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "6eaa9143ab7fddb6e3b2cbe543fc7661bb53815ec0529d138a0e49d4ce32a4cb",
+      "docs/INSTALL.md": "6b242cea05e85161bdada6af93441fc7b358c1a1d4235da08667d27d3b3d8889",
+      "readme.txt": "214f7dd3e1dfccf2d447add9ccfbd9887796c7e05f799f2f203b310979e5d602",
+      "includes/class-freemius-menu-localization.php": "3815af2fff6578729b58c1d377a554dbd3f22d02c39c2429d4ec72cbb3fdc95d",
+      "assets/admin.css": "be374affaa92f3b2ec715368a86274e9b1e30f8b7a14b5e3df3bcce68a57179d"
+    },
+    "parent_components": {
+      "includes/class-freemius-menu-localization.php": "745a930ea21adda7306781b5c13624ed5b2c9b3b4bac8a8509cbc31827a69e34",
+      "assets/admin.css": "d9e96e23e0bf52b45e897adf881866f6778bec06264e950302630f9d9ed354a6"
+    },
+    "scope": "Two adapted components plus four version/reuse metadata files. The official product Sync notice gate avoids dereferencing absent effective current/trial plan metadata after native synchronization. Existing Account warning remains truthful. One review-form select width clamp; no global select restyle.",
+    "verification": {
+      "sync_notice": {
+        "status": "FOCUSED_OFFLINE_PASS",
+        "existing_Account_cases": 12,
+        "actual_unchanged_SDK_method_current_trial_cases": 6,
+        "incoming_value_cases": 5,
+        "wrong_context_cases": 6,
+        "account_fixture_SHA256": "4ceb41140d19c14515cd5b6a59f0a2a2b1fe7fb6151db44f0270fa0aed9e2941",
+        "sync_fixture_SHA256": "2327922bf43218b26bb54b23d85707ce38630b5db455804041002b82fe363383",
+        "limits": "Actual pinned SDK sync methods with explicit fake remote/DB seams; reproduces the original missing-plan fatal and preserves normal method completion. Not actual new-version remote Sync acceptance."
+      },
+      "review_select": {
+        "status": "OFFLINE_LAYOUT_LIMIT_REQUIRES_REAL_CAPTURE",
+        "widths": [
+          320,
+          768,
+          1440
+        ],
+        "after_inside_form": true,
+        "normal_768_1440_intrinsic_width_unchanged": true,
+        "before_320_overflow_reproduced": false,
+        "limits": "Retained actual compare HTML plus before/current product CSS, JavaScript disabled and all browser network blocked. Missing offline Core stylesheet prevents reproduction of the observed host overflow; Source55 actual mobile acceptance is pending."
+      },
+      "new_Provider_calls": 0,
+      "new_source_ZIP_generation": false,
+      "actual_SOURCE55_Free_Premium": "NOT_GENERATED_OR_RECEIVED",
+      "actual_SOURCE55_license_sync": "NOT_MEASURED",
+      "actual_SOURCE55_mobile": "NOT_MEASURED"
+    },
+    "unchanged_SDK": {
+      "version": "2.13.4",
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only.",
+      "class_freemius_SHA256": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+      "version_file_SHA256": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+      "composer_lock_SHA256": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f"
+    },
+    "evidence_reuse": "391 byte-identical Source54 members retain only their prior bounded evidence. Completed Source54 actual text/image/draft operations remain historical; no paid replay, old native16/full-checker replay, automatic Run contract rebinding or whole-product acceptance follows.",
+    "release_authorized": false,
+    "sales_decision": "SALES_GO_HOLD_TECHNICAL",
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "run_projection_permissions_and_keyboard_v56": {
+    "parent_SOURCE55_product_commit": "4bc05d3e7c6598480f021bea678b79bf5f3c7dcd",
+    "parent_SOURCE55_SHA256": "bbff9a2ce1d6912d2dcd2abf16c65d751a009363c17b4979304eaaef479140dd",
+    "parent_actual_tag": 165921,
+    "changed_from_SOURCE55": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "docs/INSTALL.md",
+      "readme.txt",
+      "resources/admin/View.php",
+      "resources/reuse-manifest.json"
+    ],
+    "unchanged_from_SOURCE55": 391,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "3ec9d927f1f2b2e380402909dbd3be4bf8470820e9d06cd802de81e06853c2c0",
+      "assets/admin.css": "f360c44f9d6713e245752ebce06eea7d663a2e489b523d54a6120729554c6400",
+      "docs/INSTALL.md": "53fac100286b67e3cf55b9caa1815d90fbbc63ac4c7f8ddd1a3f9383b7ef8f6e",
+      "readme.txt": "252322bbeaa834072fe4d1801f2d9ecb862a43d2e8a09dceaf680405dc022f08",
+      "resources/admin/View.php": "e8024e7612e67a53274d8af9ee1e98568dc27f9bc0c6d8d61b5bfbff717181e3"
+    },
+    "unchanged_SDK": {
+      "version": "2.13.4",
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only.",
+      "class_freemius_SHA256": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+      "version_file_SHA256": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+      "composer_lock_SHA256": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f"
+    },
+    "verification": {
+      "human_boundary": "Core6.8.3 genuine login/nonce registered discard deny/authorized/duplicate; exact View hash for complete-response read restriction, ready and running states; no real-site or paid calls. See sales-closeout-source55/HUMAN-POST-AND-READ.json.",
+      "plan_focus": "tabindex0/region/existing Upgrade label, CSS2px outline; actual next-SKU browser acceptance pending.",
+      "Provider": "Unchanged; completed OpenAI operations are consumed and not rebound or replayed.",
+      "new_actual_SOURCE56": "NOT_GENERATED_OR_RECEIVED"
+    },
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "transport_tls_v57": {
+    "parent_SOURCE56_product_commit": "835a7677395f1cc1fbf315ac74b2a95b8d196287",
+    "parent_SOURCE56_SHA256": "fdffaa7d03c9aea92b68ba518267f136c1aaa6cb02b19506963f83dec71d3445",
+    "parent_actual_tag": 165947,
+    "changed_from_SOURCE56": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json"
+    ],
+    "unchanged_from_SOURCE56": 393,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "d82de24cff952ba44fb33736db65ec05aa7a3a1fb1d1ca6375f9775ed6ee1f73",
+      "docs/INSTALL.md": "f9c2815115b0f17c4f1dbdcae04f5556fb20a4e5e0723650fb9bbf11aa7bb189",
+      "readme.txt": "1d31667bf425e35a93ec26a457664565bb1ab949d8812d83ad0656aa837e84fb",
+      "resources/integrations/freemius-transport.php": "06b86a57c14d622ad92e2f4ed53731d2af00622d0cf00d2415d90f6b87a8938b"
+    },
+    "unchanged_SDK": {
+      "version": "2.13.4",
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only.",
+      "class_freemius_SHA256": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+      "version_file_SHA256": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+      "composer_lock_SHA256": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f"
+    },
+    "verification": {
+      "confirmed_original_defect": "Exact saved SDK/Core offline request reaches final Requests boundary with verify=false/name=false under default constants; no livehost exposure or attack claimed.",
+      "focused_guard": "9 actualSDK/Core offline cases PASS, HTTP0; secure transport true, insecure/late mutation blocked; vendor unchanged.",
+      "generated_SKUs": "NOT_GENERATED_OR_RECEIVED",
+      "new_artifact_official_checks": "NOT_MEASURED",
+      "unrelated_evidence": "Only byte-identical components retain their prior bounded scope; no Provider/mail/license/expiry replay.",
+      "scope": "Official api.freemius.com and sandbox-api.freemius.com only; not arbitrary malicious PHP, removed hooks or all other network hosts."
+    },
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "owned_writers_and_read_availability_v58": {
+    "parent_SOURCE57_product_commit": "07777e9b263be2f41d21dc726e6a937e835fc005",
+    "parent_SOURCE57_SHA256": "4e000457ef402d2352ce4d9705edf1219fdeec61a9b9cccb0c40931fe58f2c03",
+    "parent_actual_tag": 166286,
+    "changed_from_SOURCE57": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "includes/class-decision.php",
+      "includes/class-error-catalog.php",
+      "includes/class-importer-record-store.php",
+      "includes/class-importer-workflow.php",
+      "includes/class-published-article-health.php",
+      "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json",
+      "languages/ai-editorial-desk-for-wp-admin-structured-ja.json",
+      "readme.txt",
+      "resources/reuse-manifest.json"
+    ],
+    "unchanged_from_SOURCE57": 387,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "7bc6dd46711eaca7f1715a47cb8df5fd55e4ffeb914e8cbf3389c34b9a8b7524",
+      "docs/INSTALL.md": "69cccd8fd7c42bae91b669eaa8eb5d215cc9acfe48600800a4aa6922fa308750",
+      "includes/class-decision.php": "b05f6f657e48336e5c767dd085d95d6ac3e1603f8078e4dc24793fe7348c3e1e",
+      "includes/class-error-catalog.php": "c7c5627c37e1f1394ea023b88fc9f3d93ed719f1aeb03980b5f98eb808463355",
+      "includes/class-importer-record-store.php": "72db52a2af9c0e35c07c554fc3ecb54766b4e5fb2cdfc43d45bed6a13b74fa5b",
+      "includes/class-importer-workflow.php": "d2c411de4687ae6a505cded8cf4bf1ca3e553d49a5af210639d8e7d1cd94e5bc",
+      "includes/class-published-article-health.php": "753944094cab50e11dfa8975f3e54bd579abc5f97e222de66a1ad1ff46851fb6",
+      "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json": "878b4024a433532a547faf51396c24e928bc5edc8758a4ac3931e56f8239a284",
+      "languages/ai-editorial-desk-for-wp-admin-structured-ja.json": "2b0f72b3786fec695b926312f90712b3ffdeceea20bf6837bff23fb484c5d6b8",
+      "readme.txt": "612d754b245a62cbc40f1313b8ab9f63bb4827ecc50d6f776e1bce2ba006cf61"
+    },
+    "unchanged_SDK": {
+      "version": "2.13.4",
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only.",
+      "class_freemius_SHA256": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+      "version_file_SHA256": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+      "composer_lock_SHA256": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f"
+    },
+    "verification": {
+      "R3": "Native owned/caller/ACK/lease boundaries plus exact cache-only post-native delta and final10modes24assertions; next refresh/freshness/invalidation preserve pending; close-only failure retains existing RunSession HOLD scope.",
+      "R5": "Native execute/rollback14fault/normal plus staleRR2 and nested2 cases. Caller transaction and sentinel preserved; fresh batch/item state readbacks retained.",
+      "R1": "Read errors and malformed stored records produce read_okfalse/null through exact DailyBrief/Health consumers. Successful0/1 and existing expiry attention preserved; post-native relatedID shape-only delta documented.",
+      "guidance": "8 exact new-code/manual-review and locale cases PASS; original technical cause preserved separately.",
+      "TLS": "SOURCE57 actualFree/Premium18cases retained only for byte-identical guard/SDK/Core/load-order boundary; not newartifact acceptance.",
+      "new_actual_SOURCE58": "NOT_GENERATED_OR_RECEIVED",
+      "official_checks_new_artifacts": "NOT_MEASURED",
+      "independent_formal_audit": "HOLD_UNVERIFIED",
+      "scope_limits": "No whole-product arbitrary hooks/caches/drivers/capacities guarantee; no new paid Provider/mail tests or full oldnative replay."
+    },
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "freemius_core_url_parser_v59": {
+    "parent_SOURCE58_product_commit": "b0f074e17f61f94c1b8d18b53ec1a4efeaac817c",
+    "parent_SOURCE58_SHA256": "965649d61ea63855e897f54844e0c59d8fb226c5431b9a0bb891d5864d6badf6",
+    "parent_actual_tag": 166295,
+    "changed_from_SOURCE58": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json"
+    ],
+    "unchanged_from_SOURCE58": 393,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "9a8cd4f7eb7467dcffa94b52ee261687e5f3199d8855643adc84212553b4cab8",
+      "docs/INSTALL.md": "f43323d9cda0073b301db048d9d59ece34b0135124423a71f79ce2ad8ce31b0f",
+      "readme.txt": "3796e473cd54640fd70b2b08176ad8237eedc51710ca8782f0e1bbabdb317a3c",
+      "resources/integrations/freemius-transport.php": "9cc507a41da966e3c1e6bfea4be6c35dd1ac8cf69c879ba1c7259c16ab33928c"
+    },
+    "unchanged_SDK": {
+      "version": "2.13.4",
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only.",
+      "class_freemius_SHA256": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+      "version_file_SHA256": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+      "composer_lock_SHA256": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f"
+    },
+    "verification": {
+      "official_finding": "Source58all34 measured newparse_url recommendation ERROR1perSKU. This changes the actual API call to wp_parse_url rather than waiving or suppressing the rule.",
+      "prebuild": "ActualCore6.8.3 wp_parse_url definition from http.php + Source58actual SDK + newguard:9cases eachSKU,18PASS,HTTP0; not newactualSKU acceptance.",
+      "new_actual_SOURCE59": "NOT_GENERATED_OR_RECEIVED",
+      "official_all34_new_artifacts": "NOT_MEASURED",
+      "unchanged_DB_and_evidence": "R1/R3/R5 fixes and allother393 members are byte-identical to SOURCE58; preserve bounded proof and documentedpost-native deltas only.",
+      "TLS_evidence_reuse": "Oldguard18cases do not automatically apply to changedguard. Newprebuild and finalgeneratedSKU proof are separately required.",
+      "formal_Principal": "HOLD_UNVERIFIED"
+    },
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "gsc_cache_owned_transactions_v60": {
+    "parent_SOURCE59_product_commit": "c4b0764a859561dfc28372648c074d64d734233b",
+    "parent_SOURCE59_SHA256": "01c4ddfa591c8a05fed1a5d5f8b71121255f2d5a7db0ecd3ccebf4a87583cfc9",
+    "parent_actual_tag": 166302,
+    "changed_from_SOURCE59": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "includes/class-decision.php",
+      "includes/class-error-catalog.php",
+      "includes/class-gsc-detail.php",
+      "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json",
+      "readme.txt",
+      "resources/reuse-manifest.json"
+    ],
+    "unchanged_from_SOURCE59": 390,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "ebe165ed2e93a5815acf61314a871585381ca2bdfa4cf1b1d790bf1ac07b209d",
+      "docs/INSTALL.md": "0f62ba5ac6cac05df4b9db640e0bb2458e5905107010ab4cd0117998e448abb8",
+      "includes/class-decision.php": "d709f3e2ca2013e336c9e8eeafe9aa0f17b300aa4f630af65a74229512d8bfc4",
+      "includes/class-error-catalog.php": "b0769ecc2305953f5ee8527de5128a3c9b2d7bfeac1881c18f9c3134d7d899dc",
+      "includes/class-gsc-detail.php": "0300296a44018c6f9e095718922459e82b81ccae89e12c48ac17aa9ad0dde9be",
+      "languages/ai-editorial-desk-for-wp-admin-structured-en_US.json": "350536a03bb997088a97e0e364bec208a4bf0af3d7339d3565c10df9be2ae4da",
+      "readme.txt": "3f18d6a80ae482ec1bfdbac0f447c4bbe298bd9edbc887e657d08f154275597e"
+    },
+    "unchanged_SDK": {
+      "version": "2.13.4",
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only.",
+      "class_freemius_SHA256": "f3cbeae6a457154be40d9030824fbdc1a05c293efd5f2836696127f41a7b1aa8",
+      "version_file_SHA256": "a14df855b22efcfcc33f6687fac1ea1d012428c633b046e228f11ead61fceb14",
+      "composer_lock_SHA256": "2593f94995822a8c0d512048228af9bd8d3e4c8a8c03f46a7c08877240f7bd2f"
+    },
+    "verification": {
+      "R4_baseline": "Actual SOURCE59 public reset normal and first DELETE failure both implicitly commit caller pending sentinel; isolated MariaDB10.5.29 reproduction.",
+      "R4_candidate_GSC_SHA256": "0300296a44018c6f9e095718922459e82b81ccae89e12c48ac17aa9ad0dde9be",
+      "R4_native_result_SHA256": "93278c2ea34f14a8e273f2f1eb0c5afde8853355c8b0daf24e09132cefe6b163",
+      "R4_proof": "handoff/REBUILD127/sales-launch-source59-20261024/residual-current-binding/R4-FIX-DISPOSITION.json",
+      "Decision_consumers": "Eight bounded actual-source synthetic cases; pending/unreadable denies before cache, fresh fingerprint binds scheduler cache, absent unconfigured Google retained. Exact three R3 business method bodies retain their native scope.",
+      "guidance": "Fifteen exact Japanese/English storage-error guidance and owned-message cases; original technical detail retained; no credential reset advice for uncertain local saves.",
+      "TLS_evidence_reuse": "Guard9cc507 and pre-vendor integration unchanged from actualSOURCE59; retain only its finite18cases after newactual member binding.",
+      "new_actual_SOURCE60": "NOT_GENERATED_OR_RECEIVED",
+      "official_all34_new_artifacts": "NOT_MEASURED",
+      "formal_Principal": "HOLD_UNVERIFIED"
+    },
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED"
+  },
+  "offline_next_source_draft_01114": {
+    "classification": "OFFLINE_NONSHIPPING_NOT_OFFICIAL_SKU",
+    "version": "0.11.14",
+    "version_uniqueness": "REMOTE_UNVERIFIED",
+    "source_checkpoint_tree": "3d70065d13903b90c0c5aac532e214df53aba0e9",
+    "checkpoint_baseline_commit": "ac9de35ddb630ee0c3cae0837eef829c2688a289",
+    "final_UX_pins_SHA256": "68d83838d39d7ea767b46714dac4d03d6872814d026e9746a100dadf82552298",
+    "parent_SOURCE60_product_commit": "23b9c0d4ce4c28c9102b33e45191db78bad08f0c",
+    "parent_SOURCE60_SHA256": "4911fa517e089ff3fc72091fbc613899ad64257857117be410507ca06a079a7b",
+    "parent_actual_tag": 166313,
+    "changed_from_SOURCE60": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "assets/admin.js",
+      "docs/INSTALL.md",
+      "includes/class-admin-diagnostic-localization.php",
+      "includes/class-admin-ui-localization.php",
+      "includes/class-daily-brief.php",
+      "includes/class-decision.php",
+      "includes/class-explainability.php",
+      "includes/class-preflight.php",
+      "includes/class-revenue-import.php",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json",
+      "readme.txt",
+      "resources/admin/Commands/Analysis.php",
+      "resources/admin/View.php",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json",
+      "resources/settings/DerivedValues.php",
+      "src/Admin/Controller.php",
+      "src/Database/OptionStore.php"
+    ],
+    "unchanged_from_SOURCE60": 378,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "e0316d7dfa876fe576122310a2aa8c0f31bbf48cefb051a556eb2d0668103bf8",
+      "assets/admin.css": "99147e7f4d0623b344ec098678a5ac42d6870835e7ede66a46a30154b37bfaae",
+      "assets/admin.js": "61c4be8fb87a19962779d2ac67604871690e1c8c1c869b3a04d883cb11e746ff",
+      "docs/INSTALL.md": "0d1d79516490c05f65272f4a0158e9e8761d988926391ed8dded8e7fc5e1c11e",
+      "includes/class-admin-diagnostic-localization.php": "78b3955adecb8e6b8649418e5f4c8bd8157a29fd912245224ac3f090c977d047",
+      "includes/class-admin-ui-localization.php": "698eb7e28b8b40da93349834e28233e609f90fa2717bd7e844204fd9016907b1",
+      "includes/class-daily-brief.php": "8859cf5c07ae199386a0e59c2acb32ac4b4295e9e73436bb4f1bb2e90b10310b",
+      "includes/class-decision.php": "a9883e167126aa8b5a64785d900468782525ee205752df778ce201fc7f8dd3f6",
+      "includes/class-explainability.php": "136f274f58b62fa129e52bc92c8cd59f8967ebc7b8184b219ab0a2a56727be03",
+      "includes/class-preflight.php": "841a422a3568209e2582133f52d2cd5c3425ad6b0e97e44474b7f76e4a94dad4",
+      "includes/class-revenue-import.php": "2b8e3fc3088b4e5784697ae69c48c249c743b95f834ce6a517aba6a970144366",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "f85777654801f34f3c146fcda917a647eb4b5f3e0bebe210d688d0a550223dc1",
+      "readme.txt": "77a8807c1123a6b68c85c7da491f33fcc3476c911179c4467aa91a212847245c",
+      "resources/admin/Commands/Analysis.php": "89990d3c05b70397b6bc0b90de8548d6140388dedf4b5bdb6aa422ff31646486",
+      "resources/admin/View.php": "05934ae370ba6a4216500e9f4c61f902551272ff8b0e98d12e6427b28ecffb8d",
+      "resources/integrations/freemius-transport.php": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+      "resources/settings/DerivedValues.php": "4f7b454cfc25c09e151a91a9d3eddede0def2ba09e5c6dd0f6c2f3a9775452c0",
+      "src/Admin/Controller.php": "7cc5c03b34b4fe1f52c9286bd41b32074f91d3578c93aabca3e031473eb07563",
+      "src/Database/OptionStore.php": "0718ec3cde0b1885094d5a0ab12150bf864a38039389bdc96e7aae69b3360263"
+    },
+    "metadata_only_changed_from_checkpoint": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt",
+      "resources/reuse-manifest.json"
+    ],
+    "all_other_checkpoint_product_bodies_byte_exact": true,
+    "unchanged_SDK": {
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only."
+    },
+    "premium_pruned_exact14": [
+      "includes/class-affiliate-executor.php",
+      "includes/class-ai-provider.php",
+      "includes/class-cover-font.php",
+      "includes/class-cover.php",
+      "includes/class-internal-links-executor.php",
+      "includes/class-new-article-content.php",
+      "includes/class-new-article-draft.php",
+      "includes/class-new-article-research.php",
+      "includes/class-new-article-runner.php",
+      "includes/class-openai.php",
+      "includes/class-reference-files.php",
+      "includes/class-review-workflow.php",
+      "includes/class-rewrite-preparation.php",
+      "includes/class-runner.php"
+    ],
+    "verification": {
+      "scope": "Local source/member/archive integrity only; previous component evidence is historical and does not establish this artifact acceptance.",
+      "new_product_tests_or_customer_effect_replays": 0,
+      "generated_actual_SKUs": "NOT_GENERATED_OR_RECEIVED",
+      "official_Plugin_Check": "NOT_MEASURED"
+    },
+    "generation_authorized": false,
+    "release_authorized": false,
+    "formal_Principal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_ux_optimization_01114": {
+    "classification": "OFFLINE_NONSHIPPING_NOT_OFFICIAL_SKU",
+    "version": "0.11.14",
+    "version_uniqueness": "REMOTE_UNVERIFIED",
+    "base_Source250_commit": "984a73c73f5f43df44784ca3ce587127f24889cf",
+    "base_Source250_tree": "3d70065d13903b90c0c5aac532e214df53aba0e9",
+    "overlay_pins": {
+      "path": "/workspace/work/aed-sales-resume-20261023/work/ux-optimization-20261030/SOURCE-PINS.candidate.json",
+      "SHA256": "04ef2016eec282b175c13a34771fe3b53599c2c7b620dfaf01d5d828876941d4"
+    },
+    "overlay_members": {
+      "resources/admin/View.php": "e4b92a76005e6d982ea2807c710b40682e6a98d867063bf0c8d10c9e3450f5a1",
+      "assets/admin.css": "d30ee9def2e0868ed9570e6901ab78205a09061822354ab9ecf4a26738941e87",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "08a2dbd5abb98c6a5d47587b116eda3191992df1747056fe88ceefd3aca9ea7d"
+    },
+    "native_current_commit": "UNBOUND_PENDING_NATIVE_CHECKPOINT_RECEIPT",
+    "prior_draft_manifest": {
+      "path": "/workspace/.comdecis/system-area/workspaces/aed-next-source-draft-20261030/OFFLINE-DRAFT-MANIFEST.json",
+      "SHA256": "6fd5bbc2a53d36c59fe39108652130cafe325a0fccd1504a1ce1a00d922df1f1"
+    },
+    "prior_draft_SHA256": "3e065fc379f082fb4344d94737cca0f60087620e0a9f5d6434f57e771c29bc66",
+    "preserved_prior_version_metadata_bodies": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt"
+    ],
+    "reuse_manifest_change": "Only three current member hashes/reasons plus this explicit refresh scope; prior historical scopes retained.",
+    "changed_from_SOURCE60": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "assets/admin.js",
+      "docs/INSTALL.md",
+      "includes/class-admin-diagnostic-localization.php",
+      "includes/class-admin-ui-localization.php",
+      "includes/class-daily-brief.php",
+      "includes/class-decision.php",
+      "includes/class-explainability.php",
+      "includes/class-preflight.php",
+      "includes/class-revenue-import.php",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json",
+      "readme.txt",
+      "resources/admin/Commands/Analysis.php",
+      "resources/admin/View.php",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json",
+      "resources/settings/DerivedValues.php",
+      "src/Admin/Controller.php",
+      "src/Database/OptionStore.php"
+    ],
+    "unchanged_from_SOURCE60": 378,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "e0316d7dfa876fe576122310a2aa8c0f31bbf48cefb051a556eb2d0668103bf8",
+      "assets/admin.css": "d30ee9def2e0868ed9570e6901ab78205a09061822354ab9ecf4a26738941e87",
+      "assets/admin.js": "61c4be8fb87a19962779d2ac67604871690e1c8c1c869b3a04d883cb11e746ff",
+      "docs/INSTALL.md": "0d1d79516490c05f65272f4a0158e9e8761d988926391ed8dded8e7fc5e1c11e",
+      "includes/class-admin-diagnostic-localization.php": "78b3955adecb8e6b8649418e5f4c8bd8157a29fd912245224ac3f090c977d047",
+      "includes/class-admin-ui-localization.php": "698eb7e28b8b40da93349834e28233e609f90fa2717bd7e844204fd9016907b1",
+      "includes/class-daily-brief.php": "8859cf5c07ae199386a0e59c2acb32ac4b4295e9e73436bb4f1bb2e90b10310b",
+      "includes/class-decision.php": "a9883e167126aa8b5a64785d900468782525ee205752df778ce201fc7f8dd3f6",
+      "includes/class-explainability.php": "136f274f58b62fa129e52bc92c8cd59f8967ebc7b8184b219ab0a2a56727be03",
+      "includes/class-preflight.php": "841a422a3568209e2582133f52d2cd5c3425ad6b0e97e44474b7f76e4a94dad4",
+      "includes/class-revenue-import.php": "2b8e3fc3088b4e5784697ae69c48c249c743b95f834ce6a517aba6a970144366",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "08a2dbd5abb98c6a5d47587b116eda3191992df1747056fe88ceefd3aca9ea7d",
+      "readme.txt": "77a8807c1123a6b68c85c7da491f33fcc3476c911179c4467aa91a212847245c",
+      "resources/admin/Commands/Analysis.php": "89990d3c05b70397b6bc0b90de8548d6140388dedf4b5bdb6aa422ff31646486",
+      "resources/admin/View.php": "e4b92a76005e6d982ea2807c710b40682e6a98d867063bf0c8d10c9e3450f5a1",
+      "resources/integrations/freemius-transport.php": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+      "resources/settings/DerivedValues.php": "4f7b454cfc25c09e151a91a9d3eddede0def2ba09e5c6dd0f6c2f3a9775452c0",
+      "src/Admin/Controller.php": "7cc5c03b34b4fe1f52c9286bd41b32074f91d3578c93aabca3e031473eb07563",
+      "src/Database/OptionStore.php": "0718ec3cde0b1885094d5a0ab12150bf864a38039389bdc96e7aae69b3360263"
+    },
+    "unchanged_SDK": {
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only."
+    },
+    "premium_pruned_exact14": [
+      "includes/class-affiliate-executor.php",
+      "includes/class-ai-provider.php",
+      "includes/class-cover-font.php",
+      "includes/class-cover.php",
+      "includes/class-internal-links-executor.php",
+      "includes/class-new-article-content.php",
+      "includes/class-new-article-draft.php",
+      "includes/class-new-article-research.php",
+      "includes/class-new-article-runner.php",
+      "includes/class-openai.php",
+      "includes/class-reference-files.php",
+      "includes/class-review-workflow.php",
+      "includes/class-rewrite-preparation.php",
+      "includes/class-runner.php"
+    ],
+    "verification": "Local member/archive integrity only; no product tests, generation or actual-SKU acceptance.",
+    "generation_authorized": false,
+    "release_authorized": false,
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_ui_optimization_01114": {
+    "classification": "OFFLINE_NONSHIPPING_NOT_OFFICIAL_SKU",
+    "version": "0.11.14",
+    "version_uniqueness": "REMOTE_UNVERIFIED",
+    "base_Source251_commit": "ede753d524dbd4b62304f32c174129947ce63801",
+    "base_Source251_tree": "9d71375b4358d32d07cf129682714380f136de84",
+    "overlay_pins": {
+      "path": "/workspace/work/aed-sales-resume-20261023/work/ui-optimization-20261030/SOURCE-PINS.candidate.json",
+      "SHA256": "c93b31d1b77049829bd77c0c89c7c5435f20bfe1e3210caf1122c21e80927ecb"
+    },
+    "overlay_members": {
+      "assets/admin.css": "a4838a507073b85bb91d34ae08b9b773c71c003df5f5ae11d3802cf42a08edaf"
+    },
+    "native_current_checkpoint": "Source252",
+    "native_current_commit": "UNBOUND_PENDING_NATIVE_CHECKPOINT_RECEIPT",
+    "prior_draft_manifest": {
+      "path": "/workspace/.comdecis/system-area/workspaces/aed-next-source-ux-opt-20261030/OFFLINE-DRAFT-MANIFEST.json",
+      "SHA256": "467cafebbcfd8802a36479b451b20340eb7a96ddfb15beb9ad642ee9b5d47107"
+    },
+    "prior_draft_SHA256": "1953f6482ea4094920d0d38126940676965d263cda1890af7f3875b9a79e8af6",
+    "preserved_prior_version_metadata_bodies": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt"
+    ],
+    "reuse_manifest_change": "Only the CSS current member hash/reason plus this explicit refresh scope; prior historical scopes retained.",
+    "changed_from_SOURCE60": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "assets/admin.js",
+      "docs/INSTALL.md",
+      "includes/class-admin-diagnostic-localization.php",
+      "includes/class-admin-ui-localization.php",
+      "includes/class-daily-brief.php",
+      "includes/class-decision.php",
+      "includes/class-explainability.php",
+      "includes/class-preflight.php",
+      "includes/class-revenue-import.php",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json",
+      "readme.txt",
+      "resources/admin/Commands/Analysis.php",
+      "resources/admin/View.php",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json",
+      "resources/settings/DerivedValues.php",
+      "src/Admin/Controller.php",
+      "src/Database/OptionStore.php"
+    ],
+    "unchanged_from_SOURCE60": 378,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "e0316d7dfa876fe576122310a2aa8c0f31bbf48cefb051a556eb2d0668103bf8",
+      "assets/admin.css": "a4838a507073b85bb91d34ae08b9b773c71c003df5f5ae11d3802cf42a08edaf",
+      "assets/admin.js": "61c4be8fb87a19962779d2ac67604871690e1c8c1c869b3a04d883cb11e746ff",
+      "docs/INSTALL.md": "0d1d79516490c05f65272f4a0158e9e8761d988926391ed8dded8e7fc5e1c11e",
+      "includes/class-admin-diagnostic-localization.php": "78b3955adecb8e6b8649418e5f4c8bd8157a29fd912245224ac3f090c977d047",
+      "includes/class-admin-ui-localization.php": "698eb7e28b8b40da93349834e28233e609f90fa2717bd7e844204fd9016907b1",
+      "includes/class-daily-brief.php": "8859cf5c07ae199386a0e59c2acb32ac4b4295e9e73436bb4f1bb2e90b10310b",
+      "includes/class-decision.php": "a9883e167126aa8b5a64785d900468782525ee205752df778ce201fc7f8dd3f6",
+      "includes/class-explainability.php": "136f274f58b62fa129e52bc92c8cd59f8967ebc7b8184b219ab0a2a56727be03",
+      "includes/class-preflight.php": "841a422a3568209e2582133f52d2cd5c3425ad6b0e97e44474b7f76e4a94dad4",
+      "includes/class-revenue-import.php": "2b8e3fc3088b4e5784697ae69c48c249c743b95f834ce6a517aba6a970144366",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "08a2dbd5abb98c6a5d47587b116eda3191992df1747056fe88ceefd3aca9ea7d",
+      "readme.txt": "77a8807c1123a6b68c85c7da491f33fcc3476c911179c4467aa91a212847245c",
+      "resources/admin/Commands/Analysis.php": "89990d3c05b70397b6bc0b90de8548d6140388dedf4b5bdb6aa422ff31646486",
+      "resources/admin/View.php": "e4b92a76005e6d982ea2807c710b40682e6a98d867063bf0c8d10c9e3450f5a1",
+      "resources/integrations/freemius-transport.php": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+      "resources/settings/DerivedValues.php": "4f7b454cfc25c09e151a91a9d3eddede0def2ba09e5c6dd0f6c2f3a9775452c0",
+      "src/Admin/Controller.php": "7cc5c03b34b4fe1f52c9286bd41b32074f91d3578c93aabca3e031473eb07563",
+      "src/Database/OptionStore.php": "0718ec3cde0b1885094d5a0ab12150bf864a38039389bdc96e7aae69b3360263"
+    },
+    "unchanged_SDK": {
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only."
+    },
+    "premium_pruned_exact14": [
+      "includes/class-affiliate-executor.php",
+      "includes/class-ai-provider.php",
+      "includes/class-cover-font.php",
+      "includes/class-cover.php",
+      "includes/class-internal-links-executor.php",
+      "includes/class-new-article-content.php",
+      "includes/class-new-article-draft.php",
+      "includes/class-new-article-research.php",
+      "includes/class-new-article-runner.php",
+      "includes/class-openai.php",
+      "includes/class-reference-files.php",
+      "includes/class-review-workflow.php",
+      "includes/class-rewrite-preparation.php",
+      "includes/class-runner.php"
+    ],
+    "verification": "Local member/archive integrity only; no product tests, generation or actual-SKU acceptance.",
+    "generation_authorized": false,
+    "release_authorized": false,
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_quality_optimization_01114": {
+    "classification": "OFFLINE_NONSHIPPING_NOT_OFFICIAL_SKU",
+    "version": "0.11.14",
+    "version_uniqueness": "REMOTE_UNVERIFIED",
+    "base_Source253_commit": "6290a239e69d846ae2f71b9c5b8ac9afb69757e0",
+    "base_Source253_tree": "bb7afffc7e08cb92c965293cbfe91b543479f50b",
+    "product_Source252_commit": "924e77c31a5e1eba4eca0f4ad619a54ca0704cf7",
+    "overlays": {
+      "assets/admin.js": "7893158b561c47c4f26438963bec1ed43ee698dad6968f12d249e149d2107276",
+      "includes/class-daily-brief.php": "b845ba6b75d88ee57d8734fcb31f5a1448cf3af3e1e917cd26fd3663492379a0",
+      "includes/class-decision.php": "882d20a17ad5c89dff75e819ed7e5e2014824a767fc5a2e49d0d9bf2ff4e2b8e",
+      "resources/admin/View.php": "de5cfdf6ec16f9e4914b7f58cbfc22b9cd3a276a5e46588e2651247069b4b77a",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "3f7c8dcf684ea726093a2f1bf6d3dca54ec777ce37e11d748a0774e51ea278c0"
+    },
+    "native_final_product_commit": null,
+    "archive_native_source_ref": null,
+    "prior_draft_manifest": {
+      "path": "/workspace/.comdecis/system-area/workspaces/aed-next-source-ui-opt-20261030/OFFLINE-DRAFT-MANIFEST.json",
+      "SHA256": "07c6c5d7583cce48e2ff2f8633fe01ede003715215b39a819972c84ff54fa5c6"
+    },
+    "prior_draft_SHA256": "872188c467f82ae1a574e98c4d7842df581a60bdb9e6e03262420bf3ad03c7ee",
+    "metadata_only_deviation_from_effective_product": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt",
+      "resources/reuse-manifest.json"
+    ],
+    "changelog": "Remove obsolete local-pending status; document current-permission display guards, checked-read failure and input-method confirmation repairs without formal audit/release claims.",
+    "changed_from_SOURCE60": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "assets/admin.js",
+      "docs/INSTALL.md",
+      "includes/class-admin-diagnostic-localization.php",
+      "includes/class-admin-ui-localization.php",
+      "includes/class-daily-brief.php",
+      "includes/class-decision.php",
+      "includes/class-explainability.php",
+      "includes/class-preflight.php",
+      "includes/class-revenue-import.php",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json",
+      "readme.txt",
+      "resources/admin/Commands/Analysis.php",
+      "resources/admin/View.php",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json",
+      "resources/settings/DerivedValues.php",
+      "src/Admin/Controller.php",
+      "src/Database/OptionStore.php"
+    ],
+    "unchanged_from_SOURCE60": 378,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "e0316d7dfa876fe576122310a2aa8c0f31bbf48cefb051a556eb2d0668103bf8",
+      "assets/admin.css": "a4838a507073b85bb91d34ae08b9b773c71c003df5f5ae11d3802cf42a08edaf",
+      "assets/admin.js": "7893158b561c47c4f26438963bec1ed43ee698dad6968f12d249e149d2107276",
+      "docs/INSTALL.md": "0d1d79516490c05f65272f4a0158e9e8761d988926391ed8dded8e7fc5e1c11e",
+      "includes/class-admin-diagnostic-localization.php": "78b3955adecb8e6b8649418e5f4c8bd8157a29fd912245224ac3f090c977d047",
+      "includes/class-admin-ui-localization.php": "698eb7e28b8b40da93349834e28233e609f90fa2717bd7e844204fd9016907b1",
+      "includes/class-daily-brief.php": "b845ba6b75d88ee57d8734fcb31f5a1448cf3af3e1e917cd26fd3663492379a0",
+      "includes/class-decision.php": "882d20a17ad5c89dff75e819ed7e5e2014824a767fc5a2e49d0d9bf2ff4e2b8e",
+      "includes/class-explainability.php": "136f274f58b62fa129e52bc92c8cd59f8967ebc7b8184b219ab0a2a56727be03",
+      "includes/class-preflight.php": "841a422a3568209e2582133f52d2cd5c3425ad6b0e97e44474b7f76e4a94dad4",
+      "includes/class-revenue-import.php": "2b8e3fc3088b4e5784697ae69c48c249c743b95f834ce6a517aba6a970144366",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "3f7c8dcf684ea726093a2f1bf6d3dca54ec777ce37e11d748a0774e51ea278c0",
+      "readme.txt": "7c34f5ec26e807ef6f341c3a41d9ab06936a350033d342f3df5e14ab433deaa3",
+      "resources/admin/Commands/Analysis.php": "89990d3c05b70397b6bc0b90de8548d6140388dedf4b5bdb6aa422ff31646486",
+      "resources/admin/View.php": "de5cfdf6ec16f9e4914b7f58cbfc22b9cd3a276a5e46588e2651247069b4b77a",
+      "resources/integrations/freemius-transport.php": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+      "resources/settings/DerivedValues.php": "4f7b454cfc25c09e151a91a9d3eddede0def2ba09e5c6dd0f6c2f3a9775452c0",
+      "src/Admin/Controller.php": "7cc5c03b34b4fe1f52c9286bd41b32074f91d3578c93aabca3e031473eb07563",
+      "src/Database/OptionStore.php": "0718ec3cde0b1885094d5a0ab12150bf864a38039389bdc96e7aae69b3360263"
+    },
+    "unchanged_SDK": {
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only."
+    },
+    "premium_pruned_exact14": [
+      "includes/class-affiliate-executor.php",
+      "includes/class-ai-provider.php",
+      "includes/class-cover-font.php",
+      "includes/class-cover.php",
+      "includes/class-internal-links-executor.php",
+      "includes/class-new-article-content.php",
+      "includes/class-new-article-draft.php",
+      "includes/class-new-article-research.php",
+      "includes/class-new-article-runner.php",
+      "includes/class-openai.php",
+      "includes/class-reference-files.php",
+      "includes/class-review-workflow.php",
+      "includes/class-rewrite-preparation.php",
+      "includes/class-runner.php"
+    ],
+    "verification": "Local source/archive integrity only; Root product tests and future official SKU acceptance are separate.",
+    "generation_authorized": false,
+    "release_authorized": false,
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_nullability_optimization_01114": {
+    "classification": "OFFLINE_NONSHIPPING_NOT_OFFICIAL_SKU",
+    "version": "0.11.14",
+    "version_uniqueness": "REMOTE_UNVERIFIED",
+    "base_Source255_commit": "031966faf63ed58d293883686caaab6a2690c472",
+    "base_Source255_tree": "a4c8ac3699e40de4da00c129be4f0566d3258dac",
+    "product_Source252_commit": "924e77c31a5e1eba4eca0f4ad619a54ca0704cf7",
+    "overlays": {
+      "includes/class-google.php": "23000800ccb9e9264bfb739a86738be2b879ab845120e256d5a5b496934cc538",
+      "includes/class-gsc-detail.php": "22b3644c2b68513fe890b4bdf683b5614fd2083fe0f6d7739ca4949097aee9c6",
+      "includes/class-pretty-links-importer.php": "8653b0310016877ae9d792d14f7b1e682694a3d91288016f2331a1153bec2549",
+      "includes/class-thirstyaffiliates-importer.php": "6732bbc01f40d2c72f1fda956fc4ac94de6de24c6cf1bbb953aea62aa24858fd"
+    },
+    "native_final_product_commit": null,
+    "archive_native_source_ref": null,
+    "prior_draft_manifest": {
+      "path": "/workspace/.comdecis/system-area/workspaces/aed-next-source-quality-opt-20261030/OFFLINE-DRAFT-MANIFEST.json",
+      "SHA256": "3da902573232ca92a83e61d8da743ea38a9faf6b9fa194d8cbfec2b260294782"
+    },
+    "prior_draft_SHA256": "7530d98c749e6844b50894e7af214b168675ea56b7e83a457ae5922459b07e48",
+    "metadata_only_deviation_from_effective_product": [
+      "ai-editorial-desk-for-wp.php",
+      "docs/INSTALL.md",
+      "readme.txt",
+      "resources/reuse-manifest.json"
+    ],
+    "changelog": "Preserve the prior quality repair changelog and append one factual PHP8.4 explicit-nullability compatibility bullet; no formal audit/release claims.",
+    "changed_from_SOURCE60": [
+      "ai-editorial-desk-for-wp.php",
+      "assets/admin.css",
+      "assets/admin.js",
+      "docs/INSTALL.md",
+      "includes/class-admin-diagnostic-localization.php",
+      "includes/class-admin-ui-localization.php",
+      "includes/class-daily-brief.php",
+      "includes/class-decision.php",
+      "includes/class-explainability.php",
+      "includes/class-google.php",
+      "includes/class-gsc-detail.php",
+      "includes/class-preflight.php",
+      "includes/class-pretty-links-importer.php",
+      "includes/class-revenue-import.php",
+      "includes/class-thirstyaffiliates-importer.php",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json",
+      "readme.txt",
+      "resources/admin/Commands/Analysis.php",
+      "resources/admin/View.php",
+      "resources/integrations/freemius-transport.php",
+      "resources/reuse-manifest.json",
+      "resources/settings/DerivedValues.php",
+      "src/Admin/Controller.php",
+      "src/Database/OptionStore.php"
+    ],
+    "unchanged_from_SOURCE60": 374,
+    "files": {
+      "ai-editorial-desk-for-wp.php": "e0316d7dfa876fe576122310a2aa8c0f31bbf48cefb051a556eb2d0668103bf8",
+      "assets/admin.css": "a4838a507073b85bb91d34ae08b9b773c71c003df5f5ae11d3802cf42a08edaf",
+      "assets/admin.js": "7893158b561c47c4f26438963bec1ed43ee698dad6968f12d249e149d2107276",
+      "docs/INSTALL.md": "0d1d79516490c05f65272f4a0158e9e8761d988926391ed8dded8e7fc5e1c11e",
+      "includes/class-admin-diagnostic-localization.php": "78b3955adecb8e6b8649418e5f4c8bd8157a29fd912245224ac3f090c977d047",
+      "includes/class-admin-ui-localization.php": "698eb7e28b8b40da93349834e28233e609f90fa2717bd7e844204fd9016907b1",
+      "includes/class-daily-brief.php": "b845ba6b75d88ee57d8734fcb31f5a1448cf3af3e1e917cd26fd3663492379a0",
+      "includes/class-decision.php": "882d20a17ad5c89dff75e819ed7e5e2014824a767fc5a2e49d0d9bf2ff4e2b8e",
+      "includes/class-explainability.php": "136f274f58b62fa129e52bc92c8cd59f8967ebc7b8184b219ab0a2a56727be03",
+      "includes/class-google.php": "23000800ccb9e9264bfb739a86738be2b879ab845120e256d5a5b496934cc538",
+      "includes/class-gsc-detail.php": "22b3644c2b68513fe890b4bdf683b5614fd2083fe0f6d7739ca4949097aee9c6",
+      "includes/class-preflight.php": "841a422a3568209e2582133f52d2cd5c3425ad6b0e97e44474b7f76e4a94dad4",
+      "includes/class-pretty-links-importer.php": "8653b0310016877ae9d792d14f7b1e682694a3d91288016f2331a1153bec2549",
+      "includes/class-revenue-import.php": "2b8e3fc3088b4e5784697ae69c48c249c743b95f834ce6a517aba6a970144366",
+      "includes/class-thirstyaffiliates-importer.php": "6732bbc01f40d2c72f1fda956fc4ac94de6de24c6cf1bbb953aea62aa24858fd",
+      "languages/ai-editorial-desk-for-wp-admin-legacy-en_US.json": "3f7c8dcf684ea726093a2f1bf6d3dca54ec777ce37e11d748a0774e51ea278c0",
+      "readme.txt": "d5b349c018e009998ac98ef8dfae2758291c4077ebfd5c1abce1163233613b31",
+      "resources/admin/Commands/Analysis.php": "89990d3c05b70397b6bc0b90de8548d6140388dedf4b5bdb6aa422ff31646486",
+      "resources/admin/View.php": "de5cfdf6ec16f9e4914b7f58cbfc22b9cd3a276a5e46588e2651247069b4b77a",
+      "resources/integrations/freemius-transport.php": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+      "resources/settings/DerivedValues.php": "4f7b454cfc25c09e151a91a9d3eddede0def2ba09e5c6dd0f6c2f3a9775452c0",
+      "src/Admin/Controller.php": "7cc5c03b34b4fe1f52c9286bd41b32074f91d3578c93aabca3e031473eb07563",
+      "src/Database/OptionStore.php": "0718ec3cde0b1885094d5a0ab12150bf864a38039389bdc96e7aae69b3360263"
+    },
+    "unchanged_SDK": {
+      "files": 195,
+      "member_hash_digest_SHA256": "aa9a9c3dbb16b957ffa548b5732ba4a694c2724106521f0b435b7d63dd60da1b",
+      "digest_algorithm": "SHA256 of sorted relative_path + NUL + lowercase file SHA256 + LF; SDK subtree only."
+    },
+    "premium_pruned_exact14": [
+      "includes/class-affiliate-executor.php",
+      "includes/class-ai-provider.php",
+      "includes/class-cover-font.php",
+      "includes/class-cover.php",
+      "includes/class-internal-links-executor.php",
+      "includes/class-new-article-content.php",
+      "includes/class-new-article-draft.php",
+      "includes/class-new-article-research.php",
+      "includes/class-new-article-runner.php",
+      "includes/class-openai.php",
+      "includes/class-reference-files.php",
+      "includes/class-review-workflow.php",
+      "includes/class-rewrite-preparation.php",
+      "includes/class-runner.php"
+    ],
+    "verification": "Local source/archive integrity only; Root product tests and future official SKU acceptance are separate.",
+    "generation_authorized": false,
+    "release_authorized": false,
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_recovery_safety_01115": {
+    "version": "0.11.15",
+    "status": "UNRELEASED_LOCAL_CANDIDATE_REMOTE_VERSION_UNIQUENESS_NOT_YET_VERIFIED",
+    "actual_prior_source_product_commit": "9d79c9029ea097821b4950bc4e926c5b763358ef",
+    "actual_prior_pending_tag": 168528,
+    "actual_prior_Free_SHA256": "4516ea092650f1d09856de4e99843cdfc958cffccf8134f5b669cf13a74edb78",
+    "actual_prior_Premium_SHA256": "89350d0885d896f892667fc4ca88db403377234e071551497532d0ce329bfdfb",
+    "changes": [
+      "Settings cronfailure preserves durablelatestsettings and returns an explicitpartial-success error; no oldsnapshot compensation or schedulereplay.",
+      "Existing ILMrule rollback requires the saved fullrow signature under the ownedtransaction before deleting a presentrow.",
+      "Two actionablefailuremessages added to the existingEN catalog; all oldentries retained."
+    ],
+    "existing_evidence_reuse": "Only unchanged actual body/method/tool/backend scopes. Sourcelevel 87methodwarningtriage is technical, not formal independentlyauthenticated audit.",
+    "new_actual_Free_Premium": "NOT_GENERATED",
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_wordpress_ca_compatibility_01116": {
+    "version": "0.11.16",
+    "status": "UNRELEASED_LOCAL_CANDIDATE_REMOTE_VERSION_UNIQUENESS_UNVERIFIED",
+    "actual_prior_product_source_commit": "8cd1a32685f7d97be417f9a420fe171c7651beee",
+    "actual_prior_pending_tag": 168549,
+    "actual_prior_Free_SHA256": "ff1dc344322d458d685160814d1fd790b606cc3cc1c6cf7513c11296977b3fe5",
+    "actual_prior_Premium_SHA256": "8ffc11fc39ede3e76241cd738730db6c86bf14f444278e927496afc06ee390e0",
+    "changes": [
+      "Preserve each finalized WordPress CA bundle and verify hostname with a one-use bound Requests transport guard.",
+      "Keep API/archive TLS checks, exact redirect limits and credential separation; reject later trust changes."
+    ],
+    "transport_before_SHA256": "1bdb9effbcb7cc3fe37e9a4c1bc00cda4383005b05f483bb758811d4dddf808d",
+    "transport_after_SHA256": "12c953dc8e9412132c18c85ecdc992e19482bc0cab79be0a0a1fdcc63372ca1d",
+    "local_Core_Requests_TLS_measurements": 45,
+    "real_provider_or_customer_acceptance": false,
+    "new_actual_Free_Premium": "NOT_GENERATED",
+    "generation_authorized": false,
+    "release_authorized": false,
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_common_feedback_01117": {
+    "version": "0.11.17",
+    "status": "UNRELEASED_LOCAL_CANDIDATE_REMOTE_VERSION_UNIQUENESS_UNVERIFIED",
+    "actual_prior_source_commit": "b9dd8539556d556daeb2984321b9cd710b5c2703",
+    "actual_prior_pending_tag": 168592,
+    "changes": [
+      "Default-OFF administrator-consented local counters with preview/copy/purge in the existing advanced pane.",
+      "Portable versioned COMDECIS V1 format and trusted AED policy; no global customer identifier or reused support/Freemius consent.",
+      "RAM-only observation and action-owned fresh-session persistence with atomic prior-state/exact lease fencing."
+    ],
+    "customer_auto_sharing": "NOT_CONFIGURED; no HTTP sender or purpose authentication is supplied.",
+    "common_core_location": ".comdecis/usage-feedback-v1 (COMDECIS system component, not bundled into the WordPress product)",
+    "native_fenced_SQL_schedules": 9,
+    "previous_data_and_CA_fixes": "Unchanged byte bodies; actual0.11.16 proof remains historical baseline.",
+    "new_actual_Free_Premium": "NOT_GENERATED",
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false
+  },
+  "offline_fixed_feedback_receiver_client_01118": {
+    "version": "0.11.18",
+    "status": "LOCAL_DRAFT_NOT_GENERATED_OR_RELEASED",
+    "baseline_source_SHA256": "301c664b01b89d6491c63b6777b00ae100148e1d39ffc7d4d7429731b7859357",
+    "baseline_product_commit": "972d6f0d14b0711dd7c9249cb73d3882a0d11a5b",
+    "fixed_recipient": "https://aieditorialdesk.com/wp-json/comdecis-feedback/v1/",
+    "sharing_default": "OFF; separate administrator consent",
+    "local_collection_consent_preserved": true,
+    "enrollment_identity": "LOW_TRUST_SELF_ASSERTED_PURPOSE_CAPABILITY_NOT_CUSTOMER_IDENTITY",
+    "token": "Dedicated256bit capability persisted before request; never support/Freemius/WordPress credential",
+    "live_receiver_deployment_verified": false,
+    "actual_SKUs_generated": false,
+    "release_authorized": false,
+    "formal_audit": "HOLD_UNVERIFIED",
+    "sales_GO": false,
+    "adapted_previous_reuse_claims": {
+      "includes/class-privacy.php": "49c667b6c2807263eae2660db7c9a9cf2ded0fdc37b44fa1af7389025872682a"
+    }
+  },
+  "offline_expired_feedback_outbox_01119": {
+    "version": "0.11.19",
+    "base_source_commit": "581413de79b09f44967552aabd475370ad59010c",
+    "base_source_SHA256": "f7a4ebb9b4e959a7d50c8f6e9ed17eb861fce832414c2cbe8244f18844eb0632",
+    "behavioral_change": "Expired sharing outbox payload/local_hash are purged on maintenance before paused/retry gates. Dedicated erase capability and unknown-result honesty retained.",
+    "changed_runtime": "src/Feedback/SharingClient.php",
+    "changed_runtime_SHA256": "a8caed08731898fbddf3446718247fa931f9ab57567c5415e8d793f53647a316",
+    "verification": "Focused paired runtime and native SQL acceptance are separate recorded results; old source/proof entries stay historical.",
+    "official_generated_packages_or_release_claimed": false
+  },
+  "frozen_source20_derivation": {
+    "schema": "COMDECIS_PRIVATE_SOURCE20_HISTORICAL_APPEND_V1",
+    "base_private_source19_sha256": "a39bea82e9d4b2c1539deadb09a139b0ef23d0fc6271424ebee5559f02d57c9a",
+    "status": "ROOT_ADOPTED_LOCALLY_FROZEN_SOURCE_PENDING_ACTUAL_FREEMIUS_GENERATION",
+    "not_current_release_inventory": true,
+    "actual_Freemius20_generated_or_released_here": false,
+    "org_projection_omits_this_unused_engineering_file": true,
+    "Root_accepted_runtime_inputs": {
+      "includes/class-gsc-detail.php": "32115faa529a192dafff34e8d49543e970503e8cd6b9d1d535453a5b40bd6ea6",
+      "src/Feedback/Protocol.php": "6f79d5f231f01c17cccfa39d467c2c9314e7ea6be779ce668ce76e8ea7acdac9",
+      "resources/admin/View.php": "9d3cfa7c8355c5f071caa75e58c97fc9f7c0198bbc090da4046f92d155560505",
+      "includes/class-internal-links.php": "6496aa179793aa20f3da11847dbc24200f958de9501f072be181c712076915ba",
+      "resources/runtime/Operations.php": "5cc026a7e456fe15659599043f7d8d6295af21d19b818f7771b6f1a82893e7b8"
+    },
+    "manual_guard_sha256": "2fd6daf365e33ba1f4d633302b14f30fe70b85e1ea3b0452ca9ab72965b419ad",
+    "transport_annotated_sha256": "5311cbded15a8779354cc0c6cd9843e1a5cc038513ded07cf94242b00abe4dc5",
+    "transport_normalized_original_body_unchanged": true,
+    "vendor195_and_Premium14_unchanged": true
+  }
+}

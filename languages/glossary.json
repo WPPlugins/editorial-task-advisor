@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source_locale": "ja",
+  "terms": [
+    {"concept":"Editorial Task Advisor","ja":"AI編集部","en":"Editorial Task Advisor","locked":true},
+    {"concept":"rewrite","ja":"リライト","en":"rewrite","locked":true},
+    {"concept":"draft","ja":"下書き","en":"draft","locked":true},
+    {"concept":"review draft","ja":"確認用原稿","en":"review draft","locked":true},
+    {"concept":"work copy","ja":"作業用コピー","en":"work copy","locked":true},
+    {"concept":"daily recommendation","ja":"今日のおすすめタスク","en":"today's recommended task","locked":false},
+    {"concept":"monthly AI budget","ja":"今月のAI予算","en":"monthly AI budget","locked":false},
+    {"concept":"review queue","ja":"確認待ち","en":"awaiting review","locked":false}
+  ]
+}

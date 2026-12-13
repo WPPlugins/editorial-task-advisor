@@ -1,0 +1,11 @@
+{
+  "schema_version": "13",
+  "source": "reference/ai-editorial-desk-for-wp/includes/class-db.php",
+  "source_sha256": "27a09a28356e5c7c1a8b42f29a598b3733374c9bfc3076b0d451eded44516416",
+  "reused": [
+    "install(): 17 CREATE TABLE column/index bodies",
+    "schema_requirements(): required column and index signatures"
+  ],
+  "reason": "Keep existing marr_* tables, column defaults, unique identities and import/run histories compatible.",
+  "changes": "DDL interpolation replaced by TableMap and validated wpdb charset; execution code is independently implemented."
+}

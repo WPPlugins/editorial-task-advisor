@@ -1,0 +1,4613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Editorial Task Advisor editorial-task-advisor\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-admin.php:1949
+msgid " / 約¥"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid " ／ 停止線に達しています。"
+msgstr ""
+
+#: includes/class-admin.php:1306 includes/class-admin.php:1307 includes/class-admin.php:3375 includes/class-admin.php:3386 includes/class-admin.php:3391 includes/class-admin.php:3417
+msgid "%d件"
+msgstr ""
+
+#: includes/class-admin.php:3375
+msgid "%d日間"
+msgstr ""
+
+#: includes/class-admin.php:457
+msgid "%sのショートカットを開く"
+msgstr ""
+
+#: includes/class-integration-registry.php:182
+msgid "%sへSEO情報を保存します。新規記事では検索向けタイトルと検索結果の説明文、既存記事のリライトでは検索結果の説明文を保存します。"
+msgstr ""
+
+#: includes/class-admin.php:459
+msgid "%sへ直接移動"
+msgstr ""
+
+#: includes/class-integration-registry.php:90
+msgid "%sを検出（Editorial Task Advisorの現在の有料生成経路とは別です）"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "/ 100万tokens"
+msgstr ""
+
+#: includes/class-admin.php:3425
+msgid "0と未取得を区別"
+msgstr ""
+
+#: includes/class-admin.php:1950
+msgid "1,000円"
+msgstr ""
+
+#: includes/class-admin.php:1222
+msgid "1. このサイトについて"
+msgstr ""
+
+#: includes/class-admin.php:3350
+msgid "180日以上更新なし"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "1件分の内部安全上限："
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "1回に取得する詳細データ"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "1回の分析で候補として比較する検索語数の上限です。"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "1回の原稿作成でAIがWeb検索できる回数の上限です。"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "1回の原稿作成でAIが出力できる文章量の上限です。"
+msgstr ""
+
+#: includes/class-admin.php:63 includes/class-admin.php:1265
+msgid "1日の流れ"
+msgstr ""
+
+#: includes/class-admin.php:1223
+msgid "2. AIをつなぐ"
+msgstr ""
+
+#: includes/class-admin.php:1223
+msgid "2. 基本環境"
+msgstr ""
+
+#: includes/class-admin.php:1909
+msgid "2項目に整理"
+msgstr ""
+
+#: includes/class-admin.php:1950
+msgid "3,000円"
+msgstr ""
+
+#: includes/class-admin.php:1224
+msgid "3. サイト分析の準備"
+msgstr ""
+
+#: includes/class-admin.php:1224
+msgid "3. 確認用下書きの準備"
+msgstr ""
+
+#: includes/class-admin.php:1225
+msgid "4. 判断材料を増やす"
+msgstr ""
+
+#: includes/class-admin.php:1909
+msgid "4項目に整理"
+msgstr ""
+
+#: includes/class-admin.php:1950
+msgid "5,000円"
+msgstr ""
+
+#: includes/class-admin.php:1227
+msgid "5. AI費用を決める"
+msgstr ""
+
+#: includes/class-admin.php:1228
+msgid "5. 準備完了"
+msgstr ""
+
+#: includes/class-admin.php:1228
+msgid "6. 準備完了"
+msgstr ""
+
+#: includes/class-admin.php:64
+msgid "<p>1. AI編集部が検索・アクセス・公開記事全体を確認します。<br>2. 今日の最優先タスクを1つ提案します。<br>3. 理由と判断に使ったデータを確認します。<br>4. 原稿を作る場合は人間が開始します。<br>5. 公開・差し替えも最後は人間が行います。</p>"
+msgstr ""
+
+#: includes/class-admin.php:69
+msgid "<p><strong>分析だけで記事は変わる？</strong><br>変わりません。</p><p><strong>毎日必ず記事を作る？</strong><br>作りません。根拠が弱い日は「作業なし」をおすすめします。手動では1件完了後に同じ日でも次の作業を開始できます。</p><p><strong>テーマ更新後は？</strong><br>通常は操作不要です。現在のテーマで安全に記事生成できるかを内部で再確認し、互換性を確認できない場合だけ有料生成を止めて対処方法を表示します。</p>"
+msgstr ""
+
+#: includes/class-admin.php:59
+msgid "<p><strong>普段は「自動運営 → 今日」だけ見れば構いません。</strong> AI編集部がサイト全体を確認し、リライト、新規記事、今日は作業しない、から最優先を提案します。原稿を作るか、公開・差し替えるかは人間が決めます。</p>"
+msgstr ""
+
+#: includes/class-admin.php:74
+msgid "<p>AI編集部は毎日の提案だけで原稿作成を開始せず、公開・予約公開も行いません。既存記事のURL変更や削除もしません。あなたが原稿作成を開始した後も、料金が発生する処理は接続・予算・保存先・テーマ互換性などの事前確認を通過した場合だけ開始します。</p>"
+msgstr ""
+
+#: includes/class-mcp-bridge.php:230
+msgid "A compatible WordPress MCP Adapter is required before preparing credentials."
+msgstr ""
+
+#: includes/class-mcp-bridge.php:191
+msgid "A safe MCP service account name could not be allocated."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:26
+msgid "Editorial Task Advisor"
+msgstr ""
+
+#: includes/class-mcp-bridge.php:123 includes/class-mcp-bridge.php:175 includes/class-mcp-bridge.php:196
+msgid "Editorial Task Advisor MCP Reader"
+msgstr ""
+
+#: includes/class-admin.php:879
+msgid "AIOSEOやRank MathなどのSEOプラグインの代わりになりますか？"
+msgstr ""
+
+#: includes/class-admin.php:870
+msgid "AIがそう判断した根拠も確認できますか？"
+msgstr ""
+
+#: includes/class-admin.php:2894
+msgid "AIが公開記事へ直接書き込まないよう、確認用下書きを保存する作業ユーザーと権限を安全な状態にします。"
+msgstr ""
+
+#: includes/class-admin.php:872
+msgid "AIが分からないことはどう扱いますか？"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:370
+msgid "AIが意味を整理した情報です。運営者の事実には昇格させません。現在の確認画面では外部AI推定を使用していません。"
+msgstr ""
+
+#: includes/class-admin.php:909
+msgid "AIが推測せず理解するための情報"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "AIが自動でしないこと"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:171
+msgid "AIと人間の役割分担"
+msgstr ""
+
+#: includes/class-setup.php:48
+msgid "AIと基本環境を確認"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:370
+msgid "AIによる整理・推定"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:178
+msgid "AIによる整理・推定の扱い"
+msgstr ""
+
+#: includes/class-admin.php:1273
+msgid "AIの現在認識"
+msgstr ""
+
+#: includes/class-admin.php:871
+msgid "AIの理解が間違っていたら、どう直しますか？"
+msgstr ""
+
+#: includes/class-admin.php:2884
+msgid "AIは下書きまで。公開はあなたが決めます。"
+msgstr ""
+
+#: includes/class-admin.php:835
+msgid "AIは現在、このサイトをどう理解している？"
+msgstr ""
+
+#: includes/class-admin.php:869
+msgid "AIは私のサイトをどう理解していますか？"
+msgstr ""
+
+#: includes/class-admin.php:2838
+msgid "AIをつなぐ"
+msgstr ""
+
+#: includes/class-service-connection.php:27
+msgid "AIを接続"
+msgstr ""
+
+#: includes/class-admin.php:1754
+msgid "AI・Google・記事エディターなどの接続状態"
+msgstr ""
+
+#: includes/class-admin.php:674
+msgid "AI出力とサポートの責任範囲"
+msgstr ""
+
+#: includes/class-admin.php:674
+msgid "AI出力は不正確・不完全な場合があります。公開前の確認はユーザーが行い、必要な場合は適切な専門家の確認を受けてください。サポートはこのプラグインの導入・設定・機能・再現可能な不具合等を対象とし、第三者サービスの障害解消、OpenAIやGoogleの請求・アカウント管理、無関係なWordPress開発、生成内容の法務レビューを保証するサービスではありません。"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "AI利用総額の緊急停止"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "AI利用額を確認できません"
+msgstr ""
+
+#: includes/class-admin.php:505 includes/class-admin.php:1234
+msgid "AI利用額・予算"
+msgstr ""
+
+#: includes/class-integration-registry.php:68
+msgid "AI接続済み・Pro利用権の確認が必要"
+msgstr ""
+
+#: includes/class-explainability.php:96
+msgid "AI掲載を保証する特殊なschema・llms.txt・AI専用マークアップ"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "AI料金情報"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "AI料金情報の確認期限が過ぎています"
+msgstr ""
+
+#: includes/class-admin.php:1233
+msgid "AI生成の設定"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "AI生成の詳細設定"
+msgstr ""
+
+#: includes/class-integration-registry.php:204
+msgid "AI編集部から個別指定せず、SEOプラグイン側の通常動作に任せます"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "AI編集部がMCP専用に作成した低権限ユーザー名です。"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "AI編集部がすること"
+msgstr ""
+
+#: includes/class-admin.php:713
+msgid "AI編集部が作る専用の低権限ユーザー＋Application Password"
+msgstr ""
+
+#: includes/class-admin.php:687
+msgid "AI編集部が利用する外部サービスと、このWordPress内で自動連携している機能を確認できます。"
+msgstr ""
+
+#: includes/class-admin.php:1440
+msgid "AI編集部が外部サービスと通信する場面と、扱うデータの範囲をここで確認できます。利用していない連携や、人間が開始していない有料生成のために記事本文を外部へ送ることはありません。"
+msgstr ""
+
+#: includes/class-admin.php:510
+msgid "AI編集部が自動では行わないこと"
+msgstr ""
+
+#: includes/class-service-connection.php:61
+msgid "AI編集部で接続確認"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "AI編集部との役割分担"
+msgstr ""
+
+#: includes/class-admin.php:900
+msgid "AI編集部に「このサイトは本来どうあるべきか」を伝える場所です。"
+msgstr ""
+
+#: includes/class-admin.php:904
+msgid "AI編集部に知っておいてほしい編集ルール"
+msgstr ""
+
+#: includes/class-admin.php:627
+msgid "AI編集部の「今日」で現在の状態を確認し、必要なときにおすすめを更新できます。"
+msgstr ""
+
+#: includes/class-admin.php:835
+msgid "AI編集部の現在認識"
+msgstr ""
+
+#: includes/class-admin.php:1200
+msgid "AI編集部の画面切り替え"
+msgstr ""
+
+#: includes/class-service-connection.php:60
+msgid "AI編集部はWordPress設定画面や通常ログへAPIキーを保存しません。"
+msgstr ""
+
+#: includes/class-privacy.php:14
+msgid "AI編集部は、サイト運営支援のため、設定に応じて外部AIサービスへ記事作成に必要な情報を送信し、Google Search ConsoleおよびGoogle Analyticsから検索・アクセス指標を取得する場合があります。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:173
+msgid "AI編集部はサイト分析とおすすめを行い、有料の原稿・画像生成は人間が開始します。生成結果は確認用の下書き・レビューで止まり、公開、予約公開、公開記事の差し替え、削除は人間だけが行います。理解が深くなっても、この権限境界は広がりません。"
+msgstr ""
+
+#: includes/class-admin.php:2876
+msgid "AI編集部は公開記事から「現在の傾向」を読み取れますが、"
+msgstr ""
+
+#: includes/class-admin.php:706
+msgid "AI編集部は安全性と現在のAPI互換性を確認するため、v%s以上を必要とします。現在: %s"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "AI編集部は平文を保存しません。外部AIへ設定してからこの画面を離れてください。"
+msgstr ""
+
+#: includes/class-admin.php:1195
+msgid "AI編集部内を検索"
+msgstr ""
+
+#: includes/class-service-connection.php:59
+msgid "AI編集部専用APIキーを作成"
+msgstr ""
+
+#: includes/class-admin.php:588
+msgid "AI編集部｜今日のおすすめタスク"
+msgstr ""
+
+#: includes/class-admin.php:1914 includes/class-admin.php:1944
+msgid "AI費用"
+msgstr ""
+
+#: includes/class-setup.php:68
+msgid "AI費用の上限を決める"
+msgstr ""
+
+#: includes/class-admin.php:2841
+msgid "AI費用を決める"
+msgstr ""
+
+#: includes/class-admin.php:2893
+msgid "AI費用を設定"
+msgstr ""
+
+#: includes/class-privacy.php:20
+msgid "AI費用画面で管理者が明示的に有効化した場合だけ、欧州中央銀行（ECB）の公開Data Portal APIからUSD/JPY参考為替レートを取得します。初期状態はOFFで、取得値は表示用の参考換算にだけ使います。"
+msgstr ""
+
+#: includes/class-admin.php:1782
+msgid "APIキー、Application Password、メールアドレスなどの個人情報・秘密情報が写っている画像は削除してください。AI編集部は画像内の秘密情報を自動判定しません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:73
+msgid "APIキーそのものを通常画面・AI編集部のログへ表示しません。WordPress標準Connectorsの認証情報はWordPress側で管理します。"
+msgstr ""
+
+#: includes/class-admin.php:1443
+msgid "API料金"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:222
+msgid "Analyticsは未接続です。接続すると公開後の閲覧状況も判断材料に加わります。"
+msgstr ""
+
+#: includes/class-admin.php:726
+msgid "Application Passwordをコピー"
+msgstr ""
+
+#: includes/class-explainability.php:94
+msgid "ChatGPT・Perplexity・Copilotの引用監視"
+msgstr ""
+
+#: includes/class-error-catalog.php:187
+msgid "Check AI costs"
+msgstr ""
+
+#: includes/class-error-catalog.php:190
+msgid "Check AI generation settings"
+msgstr ""
+
+#: includes/class-error-catalog.php:193
+msgid "Check Importer"
+msgstr ""
+
+#: includes/class-error-catalog.php:198
+msgid "Check Integrations"
+msgstr ""
+
+#: includes/class-error-catalog.php:197
+msgid "Check settings"
+msgstr ""
+
+#: includes/class-error-catalog.php:196
+msgid "Check setup"
+msgstr ""
+
+#: includes/class-mcp-bridge.php:226
+msgid "Enable the read-only MCP connection before preparing credentials."
+msgstr ""
+
+#: includes/class-admin.php:549
+msgid "Engineering受入版です。"
+msgstr ""
+
+#: includes/class-setup.php:49
+msgid "Engineering受入用の原稿・画像生成に必要"
+msgstr ""
+
+#: includes/class-integration-registry.php:66
+msgid "Engineering受入用・記事生成AIを利用可能"
+msgstr ""
+
+#: includes/class-admin.php:893
+msgid "English"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:118
+msgid "Explain editorial recommendation"
+msgstr ""
+
+#: resources/admin/View.php:1548
+msgid "管理者が不具合を報告すると、diagnostics.aieditorialdesk.com にプラグインの版、接続状態、安全設定と、管理者が追加したメモや画像を送ります。自動で作成する診断情報には記事本文や認証情報を含めません。受付番号が返り、診断本文は暗号化して保存し、初期設定では90日を過ぎると削除処理の対象になります。"
+msgstr ""
+
+#: includes/class-privacy.php:16
+msgid "管理者が不具合報告画面から送信すると、diagnostics.aieditorialdesk.com に診断情報、入力した症状メモ、選んだ画像が送られます。自動で作成する診断情報はバージョン、接続状態、安全設定などに限り、記事本文、APIキー、Googleトークン、メールアドレス、秘密鍵、WordPress管理者パスワードを含みません。サービスは受付番号を返し、診断本文を暗号化して保存します。初期設定では90日を過ぎると削除処理の対象になります。送信元IDと署名用情報はこのサイトのデータベースに保存します。"
+msgstr ""
+
+#: includes/class-admin.php:1445
+msgid "Freemiusとの通信・ライセンス管理"
+msgstr ""
+
+#: includes/class-admin.php:1428
+msgid "Freemiusの購入画面へ進む"
+msgstr ""
+
+#: includes/class-admin.php:1435
+msgid "FreeからProへ移っても、原稿作成開始と公開・差し替えの最終判断を人間に残す安全境界は変わりません。"
+msgstr ""
+
+#: includes/class-admin.php:1404
+msgid "Freeでは、サイト分析と「今日のおすすめ」をそのまま使えます。"
+msgstr ""
+
+#: includes/class-admin.php:1910
+msgid "Freeでは、毎日のおすすめ更新と基本設定を管理します。Google接続は任意です。原稿生成用のAI・費用設定はProコードに含まれます。"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "Freeでは記事生成AIの接続は不要です。WordPress環境と保存データを確認できれば、サイト分析を開始できます。"
+msgstr ""
+
+#: includes/class-admin.php:874
+msgid "FreeでもOpenAIの接続が必要ですか？"
+msgstr ""
+
+#: includes/class-admin.php:1422
+msgid "Freeの機能に加え、あなたが開始した時だけ、リライト・新規記事・画像などの確認用原稿生成を進めます。"
+msgstr ""
+
+#: includes/class-admin.php:1936
+msgid "GPT Image 2 ／ 品質"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:110
+msgid "Get Editorial Task Advisor health"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:41
+msgid "Get AI budget status"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:92
+msgid "Get Google signals"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:49
+msgid "Get editorial status"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:83
+msgid "Get post evidence"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:101
+msgid "Get recent editorial activity"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:65
+msgid "Get review queue"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:57
+msgid "Get today editorial task"
+msgstr ""
+
+#: includes/class-integration-registry.php:107
+msgid "Google Analyticsのアクセス指標"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:373
+msgid "Google Search Centralなど、公式一次情報の原則です。"
+msgstr ""
+
+#: includes/class-admin.php:856 includes/class-admin.php:2979
+msgid "Google Search Centralの公式ガイドを見る"
+msgstr ""
+
+#: includes/class-explainability.php:89
+msgid "Google Search Centralの最新公式ガイドを説明上の基準にします。"
+msgstr ""
+
+#: includes/class-integration-registry.php:110
+msgid "Google プライバシー"
+msgstr ""
+
+#: includes/class-admin.php:1442
+msgid "Google プライバシーポリシー"
+msgstr ""
+
+#: includes/class-admin.php:1442 includes/class-integration-registry.php:109
+msgid "Google 利用規約"
+msgstr ""
+
+#: includes/class-admin.php:1442
+msgid "Googleから取得するもの"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "Googleと接続"
+msgstr ""
+
+#: includes/class-explainability.php:83
+msgid "Googleの生成AI検索でも通常のSEOの基礎を分断せず、読者に役立つ固有の内容、クロール・インデックス可能性、内部リンク、ページ体験、Search Console等の確認できる根拠を使います。"
+msgstr ""
+
+#: includes/class-admin.php:753 includes/class-admin.php:2892
+msgid "Googleへの接続を確認"
+msgstr ""
+
+#: includes/class-service-connection.php:41
+msgid "Googleを接続"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "Googleアカウントで接続するための準備"
+msgstr ""
+
+#: includes/class-service-connection.php:50
+msgid "Googleアカウントで読取接続済み"
+msgstr ""
+
+#: includes/class-admin.php:3413
+msgid "Googleアクセス解析"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "Googleデータの待機期間"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "Googleデータを設定"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "Google側への負荷を分散するため、1回の定期処理で詳しく取得する日数を制限します。"
+msgstr ""
+
+#: includes/class-explainability.php:93
+msgid "Google内部の非公開ランキング指標"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:224
+msgid "Google接続はありますが、サイト全体の比較分析はまだ準備できていません。分析を更新すると表示します。"
+msgstr ""
+
+#: includes/class-service-connection.php:41
+msgid "Google接続を直す"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "Google接続を解除"
+msgstr ""
+
+#: includes/class-admin.php:3402 includes/class-admin.php:3427
+msgid "Google検索"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:204
+msgid "Google検索の日次詳細データに品質警告があります。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:203
+msgid "Google検索の検索語詳細に取得上限があります。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:226
+msgid "Google検索の生成AI機能でもSEOの基礎は引き続き重要で、独自のAI専用ハックや特別なschemaは前提にしない。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:202
+msgid "Google検索の記事別データが取得上限に達しています。"
+msgstr ""
+
+#: includes/class-admin.php:856
+msgid "Google検索・AI検索の公式原則"
+msgstr ""
+
+#: includes/class-admin.php:503 includes/class-admin.php:1281 includes/class-integration-registry.php:106 includes/class-service-connection.php:38 includes/class-service-connection.php:47
+msgid "Google検索・アクセス"
+msgstr ""
+
+#: includes/class-admin.php:741
+msgid "Google検索・アクセスの設定"
+msgstr ""
+
+#: includes/class-integration-registry.php:114
+msgid "Google設定へ移動"
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Google設定を保存"
+msgstr ""
+
+#: includes/class-admin.php:876
+msgid "Google連携では何を読み取りますか？"
+msgstr ""
+
+#: includes/class-admin.php:875
+msgid "Google連携は必須ですか？"
+msgstr ""
+
+#: includes/class-error-catalog.php:173
+msgid "Importer safety mode does not modify data or activation state in the source plugin, or article content. An import that cannot be confirmed is stopped on the Editorial Task Advisor side."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:74
+msgid "List rewrite candidates"
+msgstr ""
+
+#: includes/class-admin.php:501
+msgid "MCP Adapter"
+msgstr ""
+
+#: includes/class-admin.php:706
+msgid "MCP Adapterの更新が必要です。"
+msgstr ""
+
+#: includes/class-admin.php:724
+msgid "MCP URLをコピー"
+msgstr ""
+
+#: includes/class-admin.php:502
+msgid "MCP diagnostics technical 技術"
+msgstr ""
+
+#: includes/class-admin.php:499
+msgid "MCP 外部AI AI連携"
+msgstr ""
+
+#: includes/class-admin.php:500
+msgid "MCP 接続設定 Application Password"
+msgstr ""
+
+#: includes/class-integration-registry.php:135
+msgid "MCPサーバー準備済み・接続待ち"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "MCPユーザー名"
+msgstr ""
+
+#: includes/class-admin.php:724
+msgid "MCPユーザー名ではありません。"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "MCPユーザー名をコピー"
+msgstr ""
+
+#: includes/class-integration-registry.php:129
+msgid "MCP対応の外部AIから、今日のおすすめ・判断材料・レビュー状況など、許可した情報だけを読み取り参照できるようにします。"
+msgstr ""
+
+#: includes/class-admin.php:726
+msgid "MCP専用ユーザーの認証用パスワードです。外部AIへ設定後は安全な場所で扱ってください。"
+msgstr ""
+
+#: includes/class-admin.php:502 includes/class-admin.php:1280
+msgid "MCP技術情報"
+msgstr ""
+
+#: includes/class-admin.php:720
+msgid "MCP接続情報を準備・再発行"
+msgstr ""
+
+#: includes/class-admin.php:500 includes/class-admin.php:1278
+msgid "MCP設定"
+msgstr ""
+
+#: includes/class-admin.php:708
+msgid "MCP設定の場所："
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "MCP設定を保存"
+msgstr ""
+
+#: includes/class-integration-registry.php:150
+msgid "MCP設定を見る"
+msgstr ""
+
+#: includes/class-admin.php:713
+msgid "MCP認証方法"
+msgstr ""
+
+#: includes/class-admin.php:703
+msgid "MCP連携を使う場合は、WordPress公式MCP Adapterをインストールして有効化してください。このプラグイン単体では外部AI向けのMCP接続を開きません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:142
+msgid "MCP（外部AIと機能をつなぐ共通方式）"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "OAuth用のクライアントID・シークレットは配布ZIPへ埋め込みません。サーバー側で設定すると「Googleと接続」を利用できます。現在のサービスアカウント方式も引き続き利用できます。"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "OFFにすると、AI編集部が発行したMCP用Application Passwordも失効させます。"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "ONにすると、ここまで自動で行います"
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "ON（読み取り専用）"
+msgstr ""
+
+#: includes/class-error-catalog.php:211
+msgid "Open AI Costs, review the budget and pricing status, and retry only after the warning is resolved."
+msgstr ""
+
+#: includes/class-error-catalog.php:214
+msgid "Open AI generation settings and review the safety checks. Retry only after the warning is resolved."
+msgstr ""
+
+#: includes/class-error-catalog.php:223
+msgid "Open Compare and review the current source article and review draft before deciding whether to continue."
+msgstr ""
+
+#: includes/class-error-catalog.php:222
+msgid "Open Integrations and confirm the relevant connection and authentication state before retrying."
+msgstr ""
+
+#: includes/class-error-catalog.php:224
+msgid "Open History and review the stopped process and its current state. Restart only when the screen provides a safe restart action."
+msgstr ""
+
+#: includes/class-error-catalog.php:217
+msgid "Open Importer and review its current Preview, batch, and validation state. Do not repeat an import or rollback until the state is confirmed."
+msgstr ""
+
+#: includes/class-error-catalog.php:225
+msgid "Open New Article, review the stopped state and required settings, and start again only after the issue is resolved."
+msgstr ""
+
+#: includes/class-error-catalog.php:221
+msgid "Open Settings, review the indicated values, save any required changes, and retry only after the warning is resolved."
+msgstr ""
+
+#: includes/class-error-catalog.php:220
+msgid "Open Setup and complete the item marked as requiring attention before retrying."
+msgstr ""
+
+#: includes/class-error-catalog.php:228
+msgid "Open Technical Information and review the current diagnostics. Do not repeat the same action until the issue is resolved."
+msgstr ""
+
+#: includes/class-error-catalog.php:227
+msgid "Open Today and refresh the current site state. This does not publish or replace article content."
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "OpenAI API Platformで、このサイト用に使うProjectを開きます。"
+msgstr ""
+
+#: includes/class-admin.php:1761
+msgid "OpenAI APIキー、Googleトークン、秘密鍵"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "OpenAI APIキーを用意する手順"
+msgstr ""
+
+#: includes/class-integration-registry.php:79
+msgid "OpenAI プライバシー"
+msgstr ""
+
+#: includes/class-integration-registry.php:77
+msgid "OpenAI 料金"
+msgstr ""
+
+#: includes/class-service-connection.php:58
+msgid "OpenAIでAI編集部用のプロジェクトを用意"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "OpenAIのAPIキー管理画面を開く ↗"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "OpenAIへの接続を確認"
+msgstr ""
+
+#: includes/class-admin.php:1443
+msgid "OpenAIへ送るものと公式情報"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "OpenAI公式のAPIキー案内を見る ↗"
+msgstr ""
+
+#: includes/class-integration-registry.php:86
+msgid "OpenAI（Editorial Task Advisorの既存Provider経路）"
+msgstr ""
+
+#: includes/class-admin.php:1779
+msgid "PNG / JPEG / WebP、最大3枚、1枚2MBまで"
+msgstr ""
+
+#: includes/class-admin.php:4080
+msgid "POSTリクエストだけを受け付けます。"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "Projectの「API Keys」で「Create new secret key」を選び、専用キーを作成します。"
+msgstr ""
+
+#: includes/class-admin.php:1443
+msgid "Proで人間が原稿・画像生成やWeb調査を開始した場合、処理に必要な記事情報、編集指示、検索文脈、画像データ等をOpenAIへ送る場合があります。Freeのサイト分析・おすすめ表示だけを理由にOpenAIへ記事本文を送信しません。"
+msgstr ""
+
+#: includes/class-admin.php:1441
+msgid "Proで人間が原稿・画像生成を開始した場合、処理に必要な対象記事、編集プロファイル、入力タイトル、今回の指示、調査に必要な文脈などを設定したAIサービスへ送る場合があります。APIキーの中身やWordPress管理者パスワードを記事生成データとして送る設計ではありません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:64
+msgid "Proで人間が原稿・画像生成を開始した後に使うAI接続と、現在の生成経路を確認します。WordPress標準AI基盤は将来境界として別に検出します。"
+msgstr ""
+
+#: includes/class-privacy.php:18
+msgid "Proで参考ファイルを添付した場合、この機能は原本ファイルを恒久保存しません。一方、ファイル名・サイズ・SHA-256と安全上限内で抽出した文字情報は、再現性と確認のため対象Runの履歴としてWordPressデータベースへ保存され、現在の版では自動削除されません。明白な秘密鍵・APIキー・認証情報らしいファイル名や文字列は保存前にfail-closedで拒否しますが、秘密情報検出が完全であることは保証できません。人間が該当する有料原稿生成を開始した場合、保存済みの抽出内容が生成入力の一部として外部AIへ送信されることがあります。不要な機密情報・個人情報を含むファイルは添付しないでください。"
+msgstr ""
+
+#: includes/class-integration-registry.php:66
+msgid "Proで記事生成AIを利用可能"
+msgstr ""
+
+#: includes/class-admin.php:1444
+msgid "ProのAI費用画面で管理者が明示的にONにした場合だけ、ECB Data Portalの公開APIからUSD/JPYの参考為替レートを取得します。初期状態はOFFです。取得値は日本円表示の参考換算に使い、AI費用の安全判定そのものはUSDで行います。"
+msgstr ""
+
+#: includes/class-admin.php:881
+msgid "Proのライセンスが切れると記事や設定は消えますか？"
+msgstr ""
+
+#: includes/class-admin.php:1406
+msgid "Proを利用中です。"
+msgstr ""
+
+#: includes/class-admin.php:1408
+msgid "Proコードはありますが、有効な利用権を確認できません。"
+msgstr ""
+
+#: includes/class-setup.php:49
+msgid "Pro原稿・画像生成に必要"
+msgstr ""
+
+#: includes/class-admin.php:670
+msgid "Pro失効"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:27
+msgid "Read-only editorial status provided by the Editorial Task Advisor."
+msgstr ""
+
+#: includes/class-error-catalog.php:203
+msgid "Refresh Today"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:111
+msgid "Returns a sanitized local health snapshot without secrets, content bodies, or network requests."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:102
+msgid "Returns bounded recent Run state without exposing prompts, credentials, article bodies, or raw logs."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:66
+msgid "Returns bounded review-waiting work that requires a human editorial decision."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:50
+msgid "Returns current editorial recommendation and review counts without changing the site."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:42
+msgid "Returns current monthly AI budget status without changing the site."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:93
+msgid "Returns saved Search Console and Analytics signals for one post; it does not contact Google."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:75
+msgid "Returns saved rewrite candidates from the latest editorial decision snapshot without creating a Run."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:84
+msgid "Returns the saved evidence behind the current editorial decision for one post."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:119
+msgid "Returns the saved explanation for one recommendation instead of asking an external AI to invent a reason."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:58
+msgid "Returns today’s saved editorial recommendation and its human-control state without starting any work."
+msgstr ""
+
+#: includes/class-error-catalog.php:226
+msgid "Review the current source article before starting the rewrite again."
+msgstr ""
+
+#: includes/class-error-catalog.php:230
+msgid "Review the current state and resolve the displayed checks before retrying."
+msgstr ""
+
+#: includes/class-error-catalog.php:201
+msgid "Review the new article"
+msgstr ""
+
+#: includes/class-error-catalog.php:202
+msgid "Review the rewrite"
+msgstr ""
+
+#: includes/class-error-catalog.php:199
+msgid "Review the source article and review draft"
+msgstr ""
+
+#: includes/class-error-catalog.php:200
+msgid "Review the stopped process"
+msgstr ""
+
+#: includes/class-error-catalog.php:206
+msgid "Review this issue"
+msgstr ""
+
+#: includes/class-admin.php:2975
+msgid "SEOとGoogleのAI検索では、何を使っている？"
+msgstr ""
+
+#: includes/class-admin.php:877
+msgid "SEOやGoogleのAI検索にも対応していますか？"
+msgstr ""
+
+#: includes/class-integration-registry.php:186
+msgid "SEOプラグインを検出しましたが、AI編集部からSEO情報を書き込む連携はまだ対応していません。記事本文はWordPress標準の範囲で安全に作成できます。"
+msgstr ""
+
+#: includes/class-integration-registry.php:189
+msgid "SEOプラグイン未検出（操作不要）"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:189
+msgid "SEO・GoogleのAI検索"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:40 includes/class-editorial-understanding.php:149
+msgid "SEO・GoogleのAI検索への姿勢"
+msgstr ""
+
+#: includes/class-integration-registry.php:192 includes/class-integration-registry.php:198
+msgid "SEO情報の保存先"
+msgstr ""
+
+#: includes/class-admin.php:2875
+msgid "STEP 1 ／ 推奨"
+msgstr ""
+
+#: includes/class-integration-registry.php:161
+msgid "SWELL / WordPress標準エディター"
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid "Search Console"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "Search Console / Analyticsは任意です。接続しなくても利用でき、接続すると実際の検索・アクセス実績を判断材料へ追加できます。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:218
+msgid "Search Console / Analyticsを接続すると、検索・アクセス実績も同じ画面の判断材料に加わります。"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "Search Console / Analyticsを設定"
+msgstr ""
+
+#: includes/class-explainability.php:98
+msgid "Search ConsoleのGenerative AI performance reportは一部サイトへ段階提供されていますが、このプラグインは現時点で専用レポートをAPI取得して分離表示しません。通常のSearch Console検索データを既存SEO判断に使用します。"
+msgstr ""
+
+#: includes/class-explainability.php:95
+msgid "Search ConsoleのGenerative AI専用レポートをAPIで分離取得したデータ"
+msgstr ""
+
+#: includes/class-admin.php:3410
+msgid "Search Consoleのページ別保存データを分析対象記事について集計しています。Search Console本体のプロパティ全体値と完全一致するとは限りません。"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "Search Consoleの検索データから、既存記事では十分に扱えていないテーマ候補を探す基準です。通常は標準値のままで構いません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:107
+msgid "Search Consoleの検索指標"
+msgstr ""
+
+#: includes/class-admin.php:878
+msgid "Search Consoleの生成AIレポートも使いますか？"
+msgstr ""
+
+#: includes/class-admin.php:876
+msgid "Search Consoleの表示回数・クリック・CTR・平均掲載順位などと、Google Analyticsの取得済みアクセス指標を編集判断に使います。読み取り用途であり、AI編集部からGoogle側の検索順位やAnalyticsデータを書き換える機能はありません。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:220
+msgid "Search Consoleは未接続です。接続すると検索表示・クリックも判断材料に加わります。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:372
+msgid "Search ConsoleやAnalyticsなど、接続済みサービスから取得した実測値です。"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "Search Console・Google Analytics・公開記事全体・サイト内部の状態"
+msgstr ""
+
+#: includes/class-mcp-bridge.php:204
+msgid "The MCP service account could not be verified after creation."
+msgstr ""
+
+#: includes/class-mcp-bridge.php:179
+msgid "The MCP service account could not be verified after saving."
+msgstr ""
+
+#: includes/class-mcp-bridge.php:116
+msgid "The read-only MCP connection is disabled."
+msgstr ""
+
+#: includes/class-mcp-bridge.php:126
+msgid "The read-only MCP role could not be created safely."
+msgstr ""
+
+#: includes/class-mcp-bridge.php:134
+msgid "The read-only MCP role could not be verified after saving."
+msgstr ""
+
+#: includes/class-abilities-adapter.php:198 includes/class-abilities-adapter.php:210
+msgid "The requested Editorial Task Advisor data could not be read safely."
+msgstr ""
+
+#: includes/class-mcp-bridge.php:278
+msgid "This account cannot use the read-only Editorial Task Advisor MCP server."
+msgstr ""
+
+#: includes/class-error-catalog.php:256
+msgid "This process has been stopped for safety. Published articles are not changed, and any existing review draft is kept as-is."
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "URLではありません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:204
+msgid "URLの正規化設定"
+msgstr ""
+
+#: includes/class-error-catalog.php:204
+msgid "View diagnostics"
+msgstr ""
+
+#: includes/class-error-catalog.php:253
+msgid "We detected a condition that prevents this process from continuing."
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "Web検索:"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "Web調査の上限"
+msgstr ""
+
+#: includes/class-explainability.php:87
+msgid "WordPress / サイト観測"
+msgstr ""
+
+#: includes/class-mcp-bridge.php:233
+msgid "WordPress Application Passwords are not available in this environment."
+msgstr ""
+
+#: includes/class-admin.php:501
+msgid "WordPress MCP Adapter Adapter"
+msgstr ""
+
+#: includes/class-admin.php:703
+msgid "WordPress MCP Adapterが見つかりません。"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "WordPress MCP Adapterのインストール手順を見る"
+msgstr ""
+
+#: includes/class-admin.php:737
+msgid "WordPress MCP Adapterを見る"
+msgstr ""
+
+#: includes/class-mcp-bridge.php:244
+msgid "WordPress did not return the new Application Password."
+msgstr ""
+
+#: includes/class-admin.php:3349
+msgid "WordPressから読み取った公開記事"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "WordPressの更新を確認"
+msgstr ""
+
+#: includes/class-admin.php:1962
+msgid "WordPressの標準機能を使って、設定した時刻以降に自動でサイトを確認します。定期実行が停止・制限されている環境では、「履歴・保守」に確認方法を表示します。"
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "WordPressの設定に従う"
+msgstr ""
+
+#: includes/class-admin.php:1938
+msgid "WordPressサーバーからもURLへ接続して追加確認する"
+msgstr ""
+
+#: includes/class-integration-registry.php:89
+msgid "WordPress側で登録を検出したAI"
+msgstr ""
+
+#: includes/class-integration-registry.php:153
+msgid "WordPress公式 MCP解説"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "WordPress公式のMCP Adapter%sを使い、AI編集部が許可した読み取り情報だけを外部AIへ公開します。MCP連携%sにはWordPress 6.9以上とMCP Adapter v%s以上が必要です。"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "WordPress公式の配布ページ"
+msgstr ""
+
+#: includes/class-admin.php:3382
+msgid "WordPress内部データ"
+msgstr ""
+
+#: includes/class-integration-registry.php:70
+msgid "WordPress標準AIを検出・現在の記事生成AIは未接続"
+msgstr ""
+
+#: includes/class-integration-registry.php:88
+msgid "WordPress標準AI基盤"
+msgstr ""
+
+#: includes/class-integration-registry.php:90
+msgid "WordPress標準AI経由の生成"
+msgstr ""
+
+#: includes/class-admin.php:687
+msgid "WordPress標準で管理できる接続は標準画面を利用し、このプラグイン固有の接続だけここで管理します。"
+msgstr ""
+
+#: includes/class-admin.php:1962
+msgid "WordPress標準のWP-Cronを使用しています。指定時刻ぴったりの実行を保証する仕組みではなく、指定時刻を過ぎた後、WordPressが次に処理できるタイミングで実行されます。サーバー側でWP-Cronを停止・制限している場合は、定期実行の設定確認が必要です。"
+msgstr ""
+
+#: includes/class-integration-registry.php:161
+msgid "WordPress標準エディター"
+msgstr ""
+
+#: includes/class-integration-registry.php:198
+msgid "WordPress標準＋AI編集部の保管情報"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "WordPress管理画面の「プラグイン」→「プラグインを追加」→「プラグインのアップロード」を開きます。"
+msgstr ""
+
+#: includes/class-admin.php:3427
+msgid "WordPress記事"
+msgstr ""
+
+#: includes/class-abilities-adapter.php:157
+msgid "You do not have permission to read Editorial Task Advisor status."
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "define( 'MARR_OPENAI_API_KEY', '専用プロジェクトキー' );"
+msgstr ""
+
+#: includes/class-admin.php:724
+msgid "https:// で始まる接続先URLです。"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "tokens（標準: 40,000）"
+msgstr ""
+
+#: includes/class-service-connection.php:67
+msgid "wp-config.php等のサーバー定数から読込"
+msgstr ""
+
+#: includes/class-admin.php:1332 includes/class-admin.php:1908
+msgid "← %sに戻る"
+msgstr ""
+
+#: includes/class-admin.php:3395
+msgid "。停止・失敗など原因確認が必要な処理は履歴・保守に分けています。"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "。実際の請求予想ではありません。"
+msgstr ""
+
+#: includes/class-admin.php:755
+msgid "「Googleへの接続を確認」はSearch ConsoleとGoogle Analyticsへ読み取り接続を行い、現在の認証・対象設定でデータ取得できるか確認します。記事は変更しません。"
+msgstr ""
+
+#: includes/class-admin.php:922
+msgid "「その他の言語を指定」を選んだ場合だけ使用します。AI編集部側で対応言語数を制限しません。"
+msgstr ""
+
+#: includes/class-admin.php:3435
+msgid "「今日」と同じ判断"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "「既存記事をリライトする」「新規記事を作る」「今日は何もしない」から、今日のおすすめタスクを1つ決めます。"
+msgstr ""
+
+#: includes/class-admin.php:836
+msgid "「理解しています」だけで終わらせず、何を知っていて、何が不足し、どこから得た情報かを確認できます。"
+msgstr ""
+
+#: includes/class-admin.php:871
+msgid "「編集プロファイル」に登録した元の情報を修正してください。公開記事から読み取った傾向とあなたの方針が違う場合は、あなたが明示した方針を優先します。"
+msgstr ""
+
+#: includes/class-admin.php:869
+msgid "「設定 → 編集プロファイル」の「AIは現在、このサイトをどう理解している？」で確認できます。サイトの目的、想定読者、運営者背景、編集ルール、情報源方針などを、運営者入力・サイト観測・安全ルールに分けて表示します。"
+msgstr ""
+
+#: includes/class-admin.php:1910
+msgid "」から変更できます。"
+msgstr ""
+
+#: includes/class-admin.php:2875 includes/class-admin.php:899
+msgid "あとから設定できます"
+msgstr ""
+
+#: includes/class-admin.php:2882
+msgid "あと少しで準備完了です"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "あなたがすること"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:368
+msgid "あなたが登録"
+msgstr ""
+
+#: includes/class-admin.php:1240
+msgid "あなたの仕事"
+msgstr ""
+
+#: includes/class-admin.php:879
+msgid "いいえ。Editorial Task Advisorはサイト運営と記事作成を支援する製品で、SEOプラグインそのものを置き換えるものではありません。SEOプラグインを検出できることと、安全に書き込めることも別に扱います。"
+msgstr ""
+
+#: includes/class-admin.php:884
+msgid "いいえ。編集プロファイルを作る際は、公開記事をWordPress内で分析し、文章量、構成、文体などの傾向をまとめます。サイト理解のために全公開記事の全文を外部AIへ一括送信する設計ではありません。"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "おすすめした理由と、判断に使った検索・アクセス・サイト内部のデータを表示します。"
+msgstr ""
+
+#: includes/class-admin.php:1510
+msgid "おすすめした記事のリライト原稿ができています"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "おすすめと判断材料を確認します。必要ならWordPressで編集します。"
+msgstr ""
+
+#: includes/class-admin.php:748
+msgid "おすすめへの反映"
+msgstr ""
+
+#: includes/class-admin.php:1957
+msgid "おすすめを自動更新する時刻"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "おすすめを見直す間隔"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "おすすめ判断に使う期間"
+msgstr ""
+
+#: includes/class-setup.php:60
+msgid "おすすめ判断に必要"
+msgstr ""
+
+#: includes/class-integration-registry.php:162
+msgid "お使いのテーマとWordPressの記事編集方式に合わせて、安全な形式で原稿を保存します。"
+msgstr ""
+
+#: includes/class-admin.php:1935
+msgid "かなり丁寧"
+msgstr ""
+
+#: includes/class-admin.php:1928
+msgid "か月"
+msgstr ""
+
+#: includes/class-admin.php:1910
+msgid "ここでは、AI編集部の毎日の動き方、記事生成AI、費用上限、通知などを設定します。"
+msgstr ""
+
+#: includes/class-admin.php:901
+msgid "ここで明示した方針は、公開記事から自動で読み取った現在の傾向より優先します。ただし、公開権限、安全確認、情報源確認、予算などのシステム上の安全条件は上書きできません。"
+msgstr ""
+
+#: includes/class-admin.php:2878
+msgid "ここに書いた原文を保存します。AI接続前でも利用でき、AIが一方的に運営方針を書き換えることはありません。"
+msgstr ""
+
+#: includes/class-admin.php:1780
+msgid "ここに追加した画像だけを、送信ボタンを押した時に送ります。画面を自動撮影しません。"
+msgstr ""
+
+#: includes/class-admin.php:687
+msgid "ここは認証情報を二重保存する場所ではありません。"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "このApplication Password"
+msgstr ""
+
+#: includes/class-admin.php:549
+msgid "このRCは実サイト確認のためPro生成コードを含み、Freemius画面でFreeを選んでも実Freeパッケージの利用権境界を再現しません。Free / Proの最終確認はFreemiusが生成したactual Free / Premium ZIPで行います。"
+msgstr ""
+
+#: includes/class-admin.php:1967
+msgid "この「動作設定」画面の値をまとめて保存します。連携サービスと編集プロファイルは、それぞれの画面で保存します。"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "この「連携サービス」画面へ戻って再読み込みします。対応版を検出すると、MCP設定を有効にできるようになります。"
+msgstr ""
+
+#: includes/class-admin.php:109
+msgid "このサイト"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:36
+msgid "このサイトが現在の方針になった経緯を書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:2830 includes/class-admin.php:2837
+msgid "このサイトについて"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:126
+msgid "このサイトの目的"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:129
+msgid "このサイトの経緯"
+msgstr ""
+
+#: includes/class-admin.php:899
+msgid "このサイトの編集方針"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:33
+msgid "このサイトはなぜ存在し、何を解決したいですか？"
+msgstr ""
+
+#: includes/class-admin.php:2887
+msgid "このセットアップ項目は現在の製品エディションでは利用しません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:229
+msgid "このプラグインによる追加料金なし"
+msgstr ""
+
+#: includes/class-integration-registry.php:106
+msgid "このプラグインによる追加料金はありません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:129
+msgid "このプラグインによる追加料金はありません。利用する外部AIサービス側で料金が発生する場合があります。"
+msgstr ""
+
+#: includes/class-admin.php:1447
+msgid "このプラグインの開発者への診断送信"
+msgstr ""
+
+#: resources/admin/View.php:1931
+msgid "報告ボタンを押すと、今回の診断情報、入力したメモ、選んだ画像の送信に同意したことになります。製品改善のための利用状況の集計や外部共有は有効になりません。"
+msgstr ""
+
+#: includes/class-admin.php:3376
+msgid "この分析は現在の最新状態として扱えません。"
+msgstr ""
+
+#: includes/class-admin.php:819
+msgid "この原稿には編集プロファイルの現在情報を反映します"
+msgstr ""
+
+#: includes/class-admin.php:1743
+msgid "この問題を報告できます"
+msgstr ""
+
+#: includes/class-admin.php:1733 includes/class-admin.php:1734 includes/class-admin.php:1770 includes/class-admin.php:3752
+msgid "この問題を開発者に報告"
+msgstr ""
+
+#: includes/class-admin.php:1785
+msgid "この問題を開発者に報告する"
+msgstr ""
+
+#: includes/class-admin.php:648
+msgid "この接続を管理"
+msgstr ""
+
+#: includes/class-admin.php:4065
+msgid "この操作の権限境界を確認できません。"
+msgstr ""
+
+#: includes/class-admin.php:124
+msgid "この操作を行う権限がありません。"
+msgstr ""
+
+#: includes/class-run-recovery.php:45
+msgid "この新規記事は編集評価画面の「今回は作らない」から閉じてください。"
+msgstr ""
+
+#: includes/class-admin.php:1950
+msgid "この月にAI編集部の文章・画像生成へ使ってよい総額です。今月の利用額と開始前の最大安全枠を確認し、超える可能性がある場合は送信前に止まります。"
+msgstr ""
+
+#: includes/class-admin.php:860
+msgid "この理解は現在の入力・サイト状態と一致しています。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:190
+msgid "この理解を使っても公開・予約公開・差し替え・削除は自動化しません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:90
+msgid "この環境では利用可能な生成機能を確認できません"
+msgstr ""
+
+#: includes/class-integration-registry.php:88
+msgid "この環境では未対応"
+msgstr ""
+
+#: includes/class-admin.php:3378
+msgid "この画面は保存済みのWordPress記事情報・Search Console・Analytics・内部監査・今日の判断をまとめて表示します。画面を開くだけでGoogleへ再取得したり、有料AI生成や記事変更を始めたりしません。"
+msgstr ""
+
+#: includes/class-admin.php:836
+msgid "この画面を作るためだけに外部AIへ送信しません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:180
+msgid "この確認画面を作るためだけに外部AIへ送信したり、AI推定を運営者の事実として保存したりしません。運営者入力、公開サイトの観測、製品の安全ルールを区別したまま整理します。分からない項目は補完せず「情報不足」として残します。"
+msgstr ""
+
+#: includes/class-admin.php:654
+msgid "この連携は自動検出します。通常はON/OFFを選ぶ必要はありません。"
+msgstr ""
+
+#: includes/class-admin.php:2879
+msgid "これは方針ではなく参考情報です。明示した編集プロファイルと食い違う場合は、運営者の指定を優先します。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:313
+msgid "これは現在の実態を観測した参考情報で、運営者が今後も同じ書き方を望むという意味ではありません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:228
+msgid "これは第二の運営者プロフィールではありません。operator_providedは運営者が明示した正本、site_observedは公開サイトの現在傾向、hard_contractは製品の安全・権限ルールです。AI推定をoperator_providedへ昇格させず、missing_informationは推測で補完しないでください。文章・構成ではoperator_providedをsite_observedより優先し、system hard safetyはすべてより優先してください。"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "さらに細かい費用安全設定"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:244
+msgid "すでに作業中・確認待ちの記事%d件は、新しい作業候補から除外しています。"
+msgstr ""
+
+#: includes/class-language-registry.php:142
+msgid "その他の言語を指定"
+msgstr ""
+
+#: includes/class-admin.php:922
+msgid "その他を選んだ場合の言語コード（例: ar / hi / nl-NL / sw）"
+msgstr ""
+
+#: includes/class-admin.php:855
+msgid "それでも生成時に根拠がない事実は推測で補完しません。"
+msgstr ""
+
+#: includes/class-admin.php:870
+msgid "できます。運営者が登録した情報、公開サイトから確認した傾向、AIによる整理、安全ルールなどを区別して表示します。AIの推測を、あなたが登録した事実として扱いません。"
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid "とGoogle Analyticsの対象を設定します。どちらも任意で、未接続でもAI編集部は利用できます。"
+msgstr ""
+
+#: includes/class-admin.php:1960
+msgid "どちらの場合も、原稿作成はあなたが開始します。"
+msgstr ""
+
+#: includes/class-admin.php:3425
+msgid "どのデータを使えている？"
+msgstr ""
+
+#: includes/class-integration-registry.php:89 includes/class-integration-registry.php:197
+msgid "なし"
+msgstr ""
+
+#: includes/class-admin.php:1385
+msgid "このFree版では「履歴・保守 → 技術情報」の「不具合の報告」から、診断情報と、任意の症状メモや自分で選んだ画像を送れます。送信ボタンを押すまで送信されません。診断情報に記事本文やAPIキーは含まれませんが、メモや画像に秘密情報がないか送信前に確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:877
+msgid "はい。ただし、AI検索だけを狙った特別なスコアを作るのではなく、通常のSEO、読者に役立つ固有の内容、内部リンク、Search Consoleなど確認できる情報を編集判断に使います。AI OverviewsやAI Modeへの掲載は保証しません。"
+msgstr ""
+
+#: includes/class-admin.php:873
+msgid "はい。リライト・新規記事の原稿を作る際に、登録した編集方針を参照します。処理の途中で方針が勝手に入れ替わらないよう、開始時点の編集条件を固定します。ただし、安全条件、権限、予算、情報源確認より優先されることはありません。"
+msgstr ""
+
+#: includes/class-admin.php:1312
+msgid "はじめに"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "は今だけ表示します。"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "へ追加し、専用キー部分を取得した値へ置き換えます。"
+msgstr ""
+
+#: includes/class-admin.php:39 includes/class-admin.php:158 includes/class-admin.php:1183
+msgid "ほぼ自動AI編集部"
+msgstr ""
+
+#: includes/class-admin.php:1184
+msgid "ほぼ自動AI編集部の役割"
+msgstr ""
+
+#: includes/class-admin.php:2875
+msgid "まず、このサイトについて教えてください"
+msgstr ""
+
+#: includes/class-admin.php:58
+msgid "まず何を見る？"
+msgstr ""
+
+#: includes/class-admin.php:1263
+msgid "まず知っておくこと"
+msgstr ""
+
+#: includes/class-admin.php:3335
+msgid "まだありません"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:275
+msgid "まだ運営者から明示されていません。AIが推測で事実を補完しません。"
+msgstr ""
+
+#: includes/class-admin.php:68 includes/class-admin.php:286 includes/class-admin.php:1314
+msgid "よくある質問"
+msgstr ""
+
+#: includes/class-admin.php:1268
+msgid "よくある質問一覧"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:309
+msgid "よく使う一人称は「%s」です。"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "を確認します。"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "を開き、最新版の配布ZIPを保存します。"
+msgstr ""
+
+#: includes/class-admin.php:3417
+msgid "アクセスあり記事"
+msgstr ""
+
+#: includes/class-admin.php:747
+msgid "アクセス実績を判断材料にするGA4プロパティIDです。"
+msgstr ""
+
+#: includes/class-admin.php:3427
+msgid "アクセス解析"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:205
+msgid "アクセス解析でプライバシー保護のしきい値処理があります。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:207
+msgid "アクセス解析のページ別データに一部制限があります。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:206
+msgid "アクセス解析データにサンプリングがあります。"
+msgstr ""
+
+#: includes/class-admin.php:287 includes/class-admin.php:511 includes/class-admin.php:1402
+msgid "アップグレード"
+msgstr ""
+
+#: includes/class-admin.php:671
+msgid "アンインストール"
+msgstr ""
+
+#: includes/class-admin.php:1294
+msgid "インポート"
+msgstr ""
+
+#: includes/class-admin.php:1936
+msgid "カバー画像"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "カバー画像の安全見積:"
+msgstr ""
+
+#: includes/class-admin.php:1290
+msgid "カバー画像設定"
+msgstr ""
+
+#: includes/class-service-connection.php:59
+msgid "キーは作成後に安全な場所へ保管し、公開ページや記事本文へ貼りません。"
+msgstr ""
+
+#: includes/class-service-connection.php:61
+msgid "キー文字列を表示せず、利用するモデルへ接続できるか確認します。"
+msgstr ""
+
+#: includes/class-admin.php:3406
+msgid "クリック"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:369
+msgid "サイトから確認"
+msgstr ""
+
+#: includes/class-admin.php:1247
+msgid "サイトのシグナル"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:33
+msgid "サイトの目的"
+msgstr ""
+
+#: includes/class-admin.php:2876
+msgid "サイトの目的、読者、運営者の経験、文体、避けたい表現などを自由に書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:909 includes/class-editorial-understanding.php:186
+msgid "サイトの目的・読者・運営者背景"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:36
+msgid "サイトの経緯"
+msgstr ""
+
+#: includes/class-admin.php:893
+msgid "サイトの言語に合わせて自動（推奨）"
+msgstr ""
+
+#: includes/class-admin.php:3382
+msgid "サイトの記事は今どういう状態？"
+msgstr ""
+
+#: includes/class-admin.php:884
+msgid "サイトの記事を全部AIへ送りますか？"
+msgstr ""
+
+#: includes/class-admin.php:1186
+msgid "サイトを毎日確認し、今日やるべき運営作業を提案します。<b>原稿を作るか、公開・差し替えるかは、あなたが決めます。</b>"
+msgstr ""
+
+#: editorial-task-advisor.php:4
+msgid "サイトを毎日確認し、今日やるべき運営作業を提案する、ほぼ自動AI編集部です。原稿作成と公開・差し替えは人が決めます。"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "サイトを確認し、優先作業と理由を提案します。"
+msgstr ""
+
+#: includes/class-admin.php:3435
+msgid "サイト全体の中で"
+msgstr ""
+
+#: includes/class-admin.php:3427
+msgid "サイト全体の判断"
+msgstr ""
+
+#: includes/class-admin.php:3374
+msgid "サイト全体の状態を確認します。"
+msgstr ""
+
+#: includes/class-admin.php:1245
+msgid "サイト全体の状況"
+msgstr ""
+
+#: includes/class-admin.php:1421
+msgid "サイト全体を確認し、今日優先する運営作業とその理由を表示します。Google検索・アクセスデータも接続時は判断材料として使います。"
+msgstr ""
+
+#: includes/class-admin.php:3358
+msgid "サイト全体を見る"
+msgstr ""
+
+#: includes/class-admin.php:3342
+msgid "サイト内のつながりが弱い記事"
+msgstr ""
+
+#: includes/class-admin.php:2832
+msgid "サイト分析の準備"
+msgstr ""
+
+#: includes/class-setup.php:59
+msgid "サイト分析を準備する"
+msgstr ""
+
+#: includes/class-admin.php:1959
+msgid "サイト時刻："
+msgstr ""
+
+#: includes/class-admin.php:283 includes/class-admin.php:493 includes/class-admin.php:1301 includes/class-admin.php:3358
+msgid "サイト状況"
+msgstr ""
+
+#: includes/class-admin.php:819
+msgid "サイト理解"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:266
+msgid "サイト理解の確認状態を保存して読み戻せなかったため、確認済みにしません。"
+msgstr ""
+
+#: includes/class-admin.php:1188
+msgid "サイト運営をほぼ自動化する準備をしましょう。セットアップが終われば、AI編集部が毎日の確認と提案を行います。<b>原稿作成と公開・差し替えは、あなたが決めます。</b>"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "サーバーへ登録する値を見る"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "サーバー側の設定で固定されています。管理画面からは変更できません。"
+msgstr ""
+
+#: includes/class-service-connection.php:60
+msgid "サーバー側へ登録"
+msgstr ""
+
+#: includes/class-service-connection.php:70
+msgid "サーバー環境変数から読込"
+msgstr ""
+
+#: includes/class-service-connection.php:50
+msgid "サービスアカウントで読取接続済み"
+msgstr ""
+
+#: includes/class-admin.php:1779
+msgid "スクリーンショットを添付する（任意）"
+msgstr ""
+
+#: includes/class-admin.php:289 includes/class-admin.php:497 includes/class-admin.php:1319 includes/class-admin.php:2862
+msgid "セットアップ"
+msgstr ""
+
+#: includes/class-admin.php:2884
+msgid "セットアップはいつでも戻って確認できます。"
+msgstr ""
+
+#: includes/class-admin.php:2867
+msgid "セットアップ手順"
+msgstr ""
+
+#: includes/class-integration-registry.php:83
+msgid "テキスト生成"
+msgstr ""
+
+#: includes/class-admin.php:1292
+msgid "テーマ互換性"
+msgstr ""
+
+#: includes/class-admin.php:3431
+msgid "データの注意点を見る（%d件）"
+msgstr ""
+
+#: includes/class-admin.php:1934
+msgid "バランス（GPT-5.6 Terra）"
+msgstr ""
+
+#: includes/class-admin.php:1753
+msgid "プラグイン、WordPress、PHPのバージョン"
+msgstr ""
+
+#: includes/class-admin.php:1446
+msgid "プラグインを削除した時のデータ"
+msgstr ""
+
+#: includes/class-integration-registry.php:233
+msgid "プラグインを検出しただけではルールを書き込みません。現在の通常製品設定では既存公開記事への自動追加はOFFです。過去にAI編集部が追加したルールの安全なロールバック経路は保守用に残します。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:157
+msgid "ページ別セッション数はサイト全体セッションとして単純合計せず、閲覧数とアクセスが観測された記事数を表示します。"
+msgstr ""
+
+#: includes/class-admin.php:719
+msgid "ボタンを押すと、読み取り専用MCPを有効化し、専用ユーザーとApplication Passwordを自動で準備します。WordPressの「ユーザー」画面を操作する必要はありません。"
+msgstr ""
+
+#: includes/class-admin.php:1765
+msgid "メールやチャットなどで手動共有する場合は、同じ診断情報をコピーできます。"
+msgstr ""
+
+#: includes/class-admin.php:1430
+msgid "ライセンス、契約、請求情報はFreemiusのアカウント画面で管理します。"
+msgstr ""
+
+#: includes/class-admin.php:1430
+msgid "ライセンス・契約を管理"
+msgstr ""
+
+#: includes/class-admin.php:277 includes/class-admin.php:1304
+msgid "リライト"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "リライトでは文章の一部を直すだけでなく、最新情報やサイト内データを確認し、必要に応じて構成・本文・SEO情報・内部リンクなども見直します。"
+msgstr ""
+
+#: includes/class-integration-registry.php:202
+msgid "リライトで保存するSEO情報"
+msgstr ""
+
+#: includes/class-admin.php:1511 includes/class-admin.php:1540
+msgid "リライトとは？"
+msgstr ""
+
+#: includes/class-admin.php:1254
+msgid "リライト候補一覧"
+msgstr ""
+
+#: includes/class-admin.php:1404
+msgid "リライト原稿、新規記事原稿、カバー画像など、料金の発生する生成を始める機能はPro版に含まれます。公開・差し替えはProでも人間が行います。"
+msgstr ""
+
+#: includes/class-admin.php:278
+msgid "リライト準備"
+msgstr ""
+
+#: includes/class-admin.php:281 includes/class-admin.php:494 includes/class-admin.php:1307
+msgid "レビュー待ち"
+msgstr ""
+
+#: includes/class-admin.php:3395
+msgid "レビュー待ち %d件"
+msgstr ""
+
+#: includes/class-admin.php:3371
+msgid "レビュー待ちが<a href=\"%1$s\">%2$d件</a>あります。"
+msgstr ""
+
+#: includes/class-admin.php:1926
+msgid "レビュー待ちの原稿がこの件数に達したら、新しい生成を一時停止します。"
+msgstr ""
+
+#: includes/class-admin.php:1262
+msgid "レビュー待ち一覧"
+msgstr ""
+
+#: includes/class-admin.php:1926
+msgid "レビュー待ち上限"
+msgstr ""
+
+#: includes/class-admin.php:1961
+msgid "一時停止中"
+msgstr ""
+
+#: includes/class-admin.php:1961
+msgid "一時停止中でも、分析、Googleデータ確認、今日のおすすめタスクは続きます。すでに送信済みの処理は重複課金を避けるため、状態確認・結果回収だけ継続します。"
+msgstr ""
+
+#: resources/admin/View.php:1548
+msgid "製品改善のための利用状況の集計と外部共有は、どちらも初期設定ではオフです。それぞれ別に管理者の同意が必要です。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:112 includes/class-site-editorial-report.php:116
+msgid "一部注意あり"
+msgstr ""
+
+#: includes/class-admin.php:846
+msgid "一部確認"
+msgstr ""
+
+#: includes/class-admin.php:1935
+msgid "丁寧"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "下の技術情報にある1行を"
+msgstr ""
+
+#: includes/class-admin.php:1676
+msgid "下書きを確認"
+msgstr ""
+
+#: includes/class-admin.php:508 includes/class-admin.php:1743
+msgid "不具合の報告"
+msgstr ""
+
+#: includes/class-admin.php:1289
+msgid "不具合を報告"
+msgstr ""
+
+#: includes/class-admin.php:1746 includes/class-admin.php:1770
+msgid "不具合を開発者に報告"
+msgstr ""
+
+#: includes/class-admin.php:1785
+msgid "不具合を開発者に報告する"
+msgstr ""
+
+#: includes/class-admin.php:1385
+msgid "不具合を開発者へ直接送れますか？"
+msgstr ""
+
+#: includes/class-privacy.php:17
+msgid "不具合報告には、利用者が自分で選んだPNG・JPEG・WebP画像を最大3枚まで任意添付できます。画面の自動撮影やメディアライブラリからの自動収集は行いません。添付画像は送信前にプレビューして削除できます。画像内のAPIキー、Application Password、メールアドレスなどを自動的に検出・消去する機能はないため、秘密情報や個人情報が写っていないことを送信前に確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:1795
+msgid "不具合報告の受付状況を確認"
+msgstr ""
+
+#: includes/class-admin.php:706
+msgid "不明"
+msgstr ""
+
+#: includes/class-admin.php:855
+msgid "不足項目をAIの推測で「運営者の事実」に昇格させません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:34
+msgid "主な読者は誰で、どんな状況にいますか？"
+msgstr ""
+
+#: includes/class-admin.php:855
+msgid "主要な運営者情報は登録済みです"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "予算不足の見込み"
+msgstr ""
+
+#: includes/class-admin.php:843
+msgid "事実・観測・安全ルールを分けて表示"
+msgstr ""
+
+#: includes/class-run-recovery.php:136
+msgid "人間が未解決の停止処理を追加のAI生成なしで破棄して終了しました。公開中の記事と既存の確認用原稿は変更していません。"
+msgstr ""
+
+#: includes/class-admin.php:1406
+msgid "人間が開始した場合に限り、調査から原稿・SEO情報・内部リンク・カバー画像までの生成ワークフローを利用できます。"
+msgstr ""
+
+#: includes/class-admin.php:668
+msgid "人間が開始した時だけ実行。Provider/API料金はプラグイン料金とは別です。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:190
+msgid "人間のみ"
+msgstr ""
+
+#: includes/class-admin.php:669
+msgid "人間の操作のままです。AI出力は公開前に確認してください。"
+msgstr ""
+
+#: includes/class-integration-registry.php:72
+msgid "今回の指示"
+msgstr ""
+
+#: includes/class-admin.php:1300
+msgid "今日"
+msgstr ""
+
+#: includes/class-admin.php:1239 includes/class-admin.php:3436
+msgid "今日のおすすめ"
+msgstr ""
+
+#: includes/class-admin.php:711
+msgid "今日のおすすめ、判断材料、レビュー待ち、候補記事、Google指標、サイト状態など10種類"
+msgstr ""
+
+#: includes/class-admin.php:627
+msgid "今日のおすすめはまだありません。"
+msgstr ""
+
+#: includes/class-admin.php:3436
+msgid "今日のおすすめはまだ作られていません。"
+msgstr ""
+
+#: includes/class-admin.php:633 includes/class-admin.php:2885 includes/class-admin.php:3437
+msgid "今日のおすすめを見る"
+msgstr ""
+
+#: includes/class-admin.php:492 includes/class-admin.php:1488
+msgid "今日のおすすめタスク"
+msgstr ""
+
+#: includes/class-integration-registry.php:143
+msgid "今日のおすすめ・判断材料・レビュー状況など10種類"
+msgstr ""
+
+#: includes/class-admin.php:1249
+msgid "今日の優先候補"
+msgstr ""
+
+#: includes/class-admin.php:3435
+msgid "今日の最優先"
+msgstr ""
+
+#: includes/class-admin.php:276
+msgid "今日の画面"
+msgstr ""
+
+#: includes/class-admin.php:1488
+msgid "今日の運営"
+msgstr ""
+
+#: includes/class-admin.php:1510
+msgid "今日はこの記事のリライトを最優先でおすすめします"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "今月"
+msgstr ""
+
+#: includes/class-admin.php:1950
+msgid "今月のAI予算"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "今月のAI予算に達しています"
+msgstr ""
+
+#: includes/class-admin.php:2893
+msgid "今月のAI予算を決めます。1件ごとの異常な費用はAI編集部が内部で停止します。参考為替レートの自動取得は任意です。"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "今月の利用状況"
+msgstr ""
+
+#: includes/class-admin.php:1313
+msgid "仕組み"
+msgstr ""
+
+#: includes/class-admin.php:3352
+msgid "他の公開ページからのリンク元が1件の記事"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:216
+msgid "他の公開ページからリンクされていない記事が%d件あります。"
+msgstr ""
+
+#: includes/class-admin.php:3351
+msgid "他の公開ページから内部リンクされていない記事"
+msgstr ""
+
+#: includes/class-admin.php:3353
+msgid "他の公開ページへ内部リンクしていない記事"
+msgstr ""
+
+#: includes/class-admin.php:3353
+msgid "他記事へのリンク0"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "以下は公開記事から読み取った傾向ではなく、この製品の操作ルールです。"
+msgstr ""
+
+#: includes/class-admin.php:1926
+msgid "件"
+msgstr ""
+
+#: includes/class-admin.php:2869 includes/class-admin.php:2889
+msgid "任意"
+msgstr ""
+
+#: includes/class-admin.php:1756
+msgid "任意で入力した短い症状メモ"
+msgstr ""
+
+#: includes/class-setup.php:54
+msgid "任意・あとから設定できます"
+msgstr ""
+
+#: includes/class-admin.php:1946
+msgid "任意・初期OFFです。ONの場合だけ、このWordPressサイトからECB Data PortalへHTTP通信します。取得値は日本円表示の参考換算にだけ使い、AI費用の安全判定そのものはUSDで行います。"
+msgstr ""
+
+#: includes/class-admin.php:2887
+msgid "任意・未接続"
+msgstr ""
+
+#: includes/class-admin.php:3343
+msgid "似た記事・検索競合を先に確認したい記事"
+msgstr ""
+
+#: includes/class-admin.php:1936
+msgid "低"
+msgstr ""
+
+#: includes/class-admin.php:853
+msgid "何を使い、何を推測していないか"
+msgstr ""
+
+#: includes/class-admin.php:1922
+msgid "作成した原稿は、公開中の記事とは別の非公開領域へ保存します。あなたが確認するまで公開記事は変更されません。"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "作成直後に表示されるキーを安全な場所へ控えます。完全なシークレットキーは後から再表示できないため、失った場合は新しいキーを作成します。"
+msgstr ""
+
+#: includes/class-admin.php:280 includes/class-admin.php:1306
+msgid "作業中"
+msgstr ""
+
+#: includes/class-admin.php:3395
+msgid "作業中 %d件"
+msgstr ""
+
+#: includes/class-admin.php:3372
+msgid "作業中・レビュー待ちの対象は、重複作業を避けるため新しい作業候補として扱いません。"
+msgstr ""
+
+#: includes/class-admin.php:1261
+msgid "作業中一覧"
+msgstr ""
+
+#: includes/class-admin.php:285 includes/class-admin.php:1204 includes/class-admin.php:1311
+msgid "使い方"
+msgstr ""
+
+#: includes/class-admin.php:2978
+msgid "使用していないものも確認する"
+msgstr ""
+
+#: includes/class-admin.php:2877
+msgid "例：このサイトの目的、主な読者、運営者の経験、一人称、読者への呼びかけ、優先する情報源、避けたい表現、人間が必ず確認することなど"
+msgstr ""
+
+#: includes/class-admin.php:1777
+msgid "例：このボタンを押すとエラーになりました。再現する操作が分かれば1〜2行で入力してください。"
+msgstr ""
+
+#: includes/class-admin.php:905
+msgid "例：一人称、読者への呼びかけ、避けたい表現、記事構成、断定の強さなどを自由に書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:915
+msgid "価値観・経緯・収益化まで詳しく伝える"
+msgstr ""
+
+#: includes/class-admin.php:1426
+msgid "価格と購入条件はFreemiusの販売設定を正本として表示します。"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "保存したZIPを選び、インストール後に有効化します。"
+msgstr ""
+
+#: includes/class-admin.php:1967
+msgid "保存して戻る"
+msgstr ""
+
+#: includes/class-admin.php:2877
+msgid "保存して次へ"
+msgstr ""
+
+#: includes/class-admin.php:1922
+msgid "保存先の準備完了"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "保存後、この画面へ戻って「OpenAIへの接続を確認」を押します。"
+msgstr ""
+
+#: includes/class-admin.php:1922
+msgid "保存方法を確認"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:229
+msgid "保存済みのサイト分析はありますが、現在の公開記事や設定と一致する最新状態としては扱えません。更新後の結果を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "保存済みの判断を何日まで再利用するか。期限を過ぎると再計算します。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:208
+msgid "保存済み判断の一部で詳細データを読み取れません。"
+msgstr ""
+
+#: includes/class-admin.php:1291
+msgid "保守・復旧"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "候補として扱う最低表示回数"
+msgstr ""
+
+#: includes/class-run-recovery.php:55
+msgid "停止処理の状態世代を固定できないため破棄しません。"
+msgstr ""
+
+#: includes/class-run-recovery.php:132
+msgid "停止処理の破棄結果を確定確認できません。同じ操作を繰り返さず、履歴・保守で現在状態を確認してください。"
+msgstr ""
+
+#: includes/class-run-recovery.php:81
+msgid "停止処理を安全に閉じるDBトランザクションを開始できません。"
+msgstr ""
+
+#: includes/class-run-recovery.php:61
+msgid "停止処理を安全に閉じるためのDBトランザクションを確認できないため破棄しません。"
+msgstr ""
+
+#: includes/class-run-recovery.php:150 includes/class-run-recovery.php:154 includes/class-run-recovery.php:158 includes/class-run-recovery.php:162
+msgid "停止処理を破棄済みとして保存・読み戻し確認できません。"
+msgstr ""
+
+#: includes/class-run-recovery.php:78
+msgid "停止処理を閉じる監査記録を安全に作れないため破棄しません。"
+msgstr ""
+
+#: includes/class-admin.php:553
+msgid "停止状態を確認 →"
+msgstr ""
+
+#: includes/class-admin.php:673
+msgid "元のアップロードファイルは、この機能の永続ファイル保管場所へ移しません。一方、安全に抽出した範囲のスナップショットは対象Runと一緒に保存され、あなたが対象の生成を明示的に開始した後は、その抽出内容がOpenAIへの生成入力に含まれる場合があります。ファイル内の命令は管理者命令として扱いません。自動的な秘密情報検出は完全な機密性保証ではありません。"
+msgstr ""
+
+#: includes/class-admin.php:305
+msgid "元の画面"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "入力:"
+msgstr ""
+
+#: includes/class-explainability.php:89
+msgid "公式基準"
+msgstr ""
+
+#: includes/class-admin.php:653
+msgid "公式情報"
+msgstr ""
+
+#: includes/class-admin.php:944
+msgid "公開サイトから観測"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:104
+msgid "公開サイトの傾向"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:287
+msgid "公開サイトの傾向は現在確認できません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:188
+msgid "公開サイトの文体・構成"
+msgstr ""
+
+#: includes/class-admin.php:669
+msgid "公開・差し替え・削除"
+msgstr ""
+
+#: includes/class-integration-registry.php:144
+msgid "公開・差し替え・削除・設定変更・予算変更"
+msgstr ""
+
+#: includes/class-integration-registry.php:139
+msgid "公開・差し替え・削除・設定変更・予算変更・無条件の有料生成は外部AIへ許可しません。接続方式を将来追加しても、この安全境界を共通で適用します。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:369
+msgid "公開中のWordPress記事からローカルで観測した現在の傾向です。"
+msgstr ""
+
+#: includes/class-admin.php:284 includes/class-admin.php:1302
+msgid "公開後"
+msgstr ""
+
+#: includes/class-admin.php:1253
+msgid "公開後の記事状態"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:190
+msgid "公開権限"
+msgstr ""
+
+#: includes/class-admin.php:3349 includes/class-admin.php:3375
+msgid "公開記事"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:306
+msgid "公開記事%d件をローカルで確認しました。"
+msgstr ""
+
+#: includes/class-explainability.php:87
+msgid "公開記事、更新日、構造、内部リンク等をサイト内で確認します。"
+msgstr ""
+
+#: includes/class-admin.php:2879
+msgid "公開記事から読み取った現在の傾向を見る"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:214
+msgid "公開記事の内部情報は利用できます。"
+msgstr ""
+
+#: includes/class-admin.php:2894
+msgid "公開記事の情報を同期すると、サイト全体を比較して今日のおすすめを出せます。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:214
+msgid "公開記事の読み取りがまだ完了していません。現在読み取れている内部情報だけを表示します。"
+msgstr ""
+
+#: includes/class-admin.php:671
+msgid "公開記事は削除しません。現在版は誤削除防止のため設定・履歴・専用テーブルを保持します。"
+msgstr ""
+
+#: includes/class-admin.php:945
+msgid "公開記事をローカルで確認して読み取った「現在どうなっているか」です。編集プロファイルと食い違う場合は、運営者が明示した方針を優先します。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:287
+msgid "公開記事を確認できないため、現在の文体・構成傾向は情報不足です。"
+msgstr ""
+
+#: includes/class-admin.php:3376
+msgid "公開記事・設定・保存済み判断のいずれかが変わっています。更新後の結果を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "内容と理由を確認して、あなたが開始します。"
+msgstr ""
+
+#: includes/class-admin.php:1922
+msgid "内部では公開・削除権限を持たない最小権限の専用WordPressユーザーを使用します。ユーザーID:"
+msgstr ""
+
+#: includes/class-admin.php:880
+msgid "内部リンクは何をしてくれますか？"
+msgstr ""
+
+#: includes/class-admin.php:3342
+msgid "内部リンク改善"
+msgstr ""
+
+#: includes/class-integration-registry.php:229
+msgid "内部リンク連携"
+msgstr ""
+
+#: includes/class-explainability.php:87
+msgid "内部実測"
+msgstr ""
+
+#: includes/class-admin.php:572
+msgid "処理を続けられませんでした。"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "出力:"
+msgstr ""
+
+#: includes/class-admin.php:3382
+msgid "分析 %d記事"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "分析する期間"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:148
+msgid "分析対象記事のGoogle検索データ合計"
+msgstr ""
+
+#: includes/class-admin.php:3402
+msgid "分析対象記事の合計"
+msgstr ""
+
+#: includes/class-admin.php:3413 includes/class-site-editorial-report.php:154
+msgid "分析対象記事の閲覧状況"
+msgstr ""
+
+#: includes/class-admin.php:3375
+msgid "分析期間"
+msgstr ""
+
+#: includes/class-admin.php:2865
+msgid "初めて使う時も、あとから設定を見直す時もここから進めます。"
+msgstr ""
+
+#: includes/class-admin.php:76
+msgid "初回は「使い方 → はじめに」を読んだ後、「設定 → セットアップ」を順番に進めてください。"
+msgstr ""
+
+#: includes/class-admin.php:2862
+msgid "初回設定と再確認"
+msgstr ""
+
+#: includes/class-admin.php:1266
+msgid "判断の仕組み"
+msgstr ""
+
+#: includes/class-admin.php:3377
+msgid "判断の仕組みを見る"
+msgstr ""
+
+#: includes/class-admin.php:3425
+msgid "判断材料"
+msgstr ""
+
+#: includes/class-admin.php:2833 includes/class-admin.php:2840 includes/class-setup.php:53
+msgid "判断材料を増やす"
+msgstr ""
+
+#: includes/class-run-recovery.php:52
+msgid "別のAI処理が進行中です。状態変更の競合を避けるため、完了後に停止処理を破棄してください。"
+msgstr ""
+
+#: includes/class-run-recovery.php:21
+msgid "別のAI処理または状態変更が進行中です。"
+msgstr ""
+
+#: includes/class-connection-state.php:19
+msgid "利用中"
+msgstr ""
+
+#: includes/class-admin.php:747
+msgid "利用中です。取得できたアクセスデータをAI編集部の判断材料に使います。"
+msgstr ""
+
+#: includes/class-integration-registry.php:181
+msgid "利用中：%s"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:108 includes/class-site-editorial-report.php:112 includes/class-site-editorial-report.php:116
+msgid "利用可能"
+msgstr ""
+
+#: includes/class-admin.php:2896
+msgid "前の手順へ"
+msgstr ""
+
+#: includes/class-admin.php:860
+msgid "前回確認"
+msgstr ""
+
+#: includes/class-admin.php:3399
+msgid "前期間と比較"
+msgstr ""
+
+#: includes/class-admin.php:1322 includes/class-admin.php:1909
+msgid "動作設定"
+msgstr ""
+
+#: includes/class-admin.php:2884
+msgid "動作設定で確認"
+msgstr ""
+
+#: includes/class-admin.php:1967
+msgid "動作設定を保存"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:189
+msgid "原則を反映"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "原稿の最大長"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "原稿の長さとWeb調査の上限です。通常は標準値のままで構いません。大きくすると長い原稿や広い調査に対応できますが、費用や処理量が増える場合があります。"
+msgstr ""
+
+#: includes/class-admin.php:880
+msgid "原稿を作る際に、公開済みの記事から内容に合う内部リンク候補を選び、原稿内で利用します。既存の公開記事へ勝手にリンクを追加することは、通常設定では行いません。"
+msgstr ""
+
+#: includes/class-admin.php:3649
+msgid "原稿を確認する"
+msgstr ""
+
+#: includes/class-setup.php:60
+msgid "原稿作成に必要"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "原稿作成は自動で始めません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:229
+msgid "原稿内の内部リンクはAI編集部が選定・検証します。既存の公開記事へ内部リンクを自動追加する機能はOFFです。Internal Links Managerを検出した場合も、検出しただけでは書き込みません。"
+msgstr ""
+
+#: includes/class-admin.php:282
+msgid "原稿比較"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "原稿生成の開始、公開、予約公開、公開記事の差し替え、削除は自動実行しません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:188
+msgid "参考"
+msgstr ""
+
+#: includes/class-admin.php:883
+msgid "参考ファイルは、そのままAIへの命令として扱いません。内容は参考資料として読み取り、対応形式やサイズなどを確認してから使用します。ただし、APIキーやパスワードなどの機密情報を含むファイルは添付しないでください。自動検出ですべての秘密情報を完全に見つけられるとは限りません。"
+msgstr ""
+
+#: includes/class-admin.php:673
+msgid "参考ファイルを使う場合"
+msgstr ""
+
+#: includes/class-admin.php:883
+msgid "参考ファイルを添付しても大丈夫ですか？"
+msgstr ""
+
+#: includes/class-admin.php:1946
+msgid "参考為替レートの自動取得"
+msgstr ""
+
+#: includes/class-admin.php:1258
+msgid "参考資料への指示"
+msgstr ""
+
+#: includes/class-admin.php:1257
+msgid "参考資料を添付"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:186 includes/class-editorial-understanding.php:187
+msgid "反映"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "反映に時間がかかる直近データを判断から外すための余裕です。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:158
+msgid "収益化や商品・サービス紹介について、運営者独自の継続方針はまだ登録されていません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:41 includes/class-editorial-understanding.php:156
+msgid "収益化・商品紹介への姿勢"
+msgstr ""
+
+#: includes/class-explainability.php:86
+msgid "取得済みのアクセスデータを判断材料に含めます。"
+msgstr ""
+
+#: includes/class-admin.php:651
+msgid "受け取るもの"
+msgstr ""
+
+#: includes/class-admin.php:1789
+msgid "受付状況を診断サーバーへ確認済み"
+msgstr ""
+
+#: includes/class-admin.php:3350
+msgid "古いだけで問題とは断定せず、更新日の観測として表示"
+msgstr ""
+
+#: includes/class-admin.php:1432
+msgid "古い価格を代わりに表示せず、Freemiusへの購入導線を一時停止しています。"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "古い料金で費用を判断しないため、有料生成を一時停止しています。最新版のAI編集部プラグインで検証済みの料金基準へ更新してください。"
+msgstr ""
+
+#: includes/class-admin.php:3399
+msgid "同じ期間どうしを比較"
+msgstr ""
+
+#: includes/class-admin.php:1928
+msgid "同じ記事を再び見直すまで"
+msgstr ""
+
+#: includes/class-admin.php:1248
+msgid "品質の確認"
+msgstr ""
+
+#: includes/class-admin.php:1934
+msgid "品質優先（GPT-5.6 Sol）"
+msgstr ""
+
+#: resources/admin/View.php:1893
+msgid "送信前に診断情報を確認し、必要なら症状メモや画像を追加できます。"
+msgstr ""
+
+#: includes/class-admin.php:1936
+msgid "回"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "回（標準: 10）"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "回（標準: 50）"
+msgstr ""
+
+#: includes/class-admin.php:2831
+msgid "基本環境"
+msgstr ""
+
+#: includes/class-setup.php:48
+msgid "基本環境を確認"
+msgstr ""
+
+#: includes/class-admin.php:1230
+msgid "基本設定"
+msgstr ""
+
+#: includes/class-integration-registry.php:203
+msgid "変更しません"
+msgstr ""
+
+#: includes/class-admin.php:1967
+msgid "変更せず戻る"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:371
+msgid "変更できない安全ルール"
+msgstr ""
+
+#: includes/class-admin.php:650
+msgid "外へ送る可能性があるもの"
+msgstr ""
+
+#: includes/class-integration-registry.php:137
+msgid "外部AIからの読み取り要求"
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "外部AIからは接続できません。"
+msgstr ""
+
+#: includes/class-admin.php:882
+msgid "外部AIからサイト状況を読めますか？"
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "外部AIから許可済み情報を読み取れる状態です。"
+msgstr ""
+
+#: includes/class-admin.php:700
+msgid "外部AIから読み取れるようにする"
+msgstr ""
+
+#: includes/class-admin.php:711
+msgid "外部AIから読めるもの"
+msgstr ""
+
+#: includes/class-integration-registry.php:143
+msgid "外部AIから読める情報"
+msgstr ""
+
+#: includes/class-integration-registry.php:144
+msgid "外部AIに渡さない権限"
+msgstr ""
+
+#: includes/class-admin.php:724
+msgid "外部AIの「MCP URL」「Server URL」欄へ入力"
+msgstr ""
+
+#: includes/class-admin.php:726
+msgid "外部AIの「Password」「Application Password」欄へ入力"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "外部AIの「Username」「ユーザー名」欄へ入力"
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "外部AIへ渡すMCP接続情報を準備"
+msgstr ""
+
+#: includes/class-privacy.php:15
+msgid "外部AIへ送る情報は処理内容によって異なります。AI編集部はAPIキーの値やWordPress管理者パスワードを記事生成データとして送信することを目的としていません。改善用の利用状況集計は初期OFFです。管理者が別途同意した場合のみ、決められた操作要求件数とエラー分類をこのサイト内で最大30日分集計します。期限切れ記録は次回のプラグイン実行時に削除し、ローカル集計の停止では集計と書き出し用識別子を削除しますが、外部共有の削除確認に必要な専用キーは別に保持します。外部共有は初期OFFで、別の管理者同意がある場合だけCOMDECISの固定HTTPS受信先へ集計を送ります。書き出すレポートには集計値と製品・版・実行環境の大きな版番号・対象日・用途限定のランダム識別子が含まれます。記事・URL・メールアドレス・IP・ユーザーID・認証情報は含めません。外部共有には製品・共有先・同意版と用途に限定した専用のランダム送信キーを使い、WordPress・サポート・Freemiusの認証情報を使いません。停止すると先に共有をOFFにし、専用キーで受け付けた集計の削除確認まで、その削除依頼にだけキーを保持します。通信結果不明やオフラインでは削除完了を表示しません。すでに送信許可済みの通信は完了する場合があります。通常のホスティングログには接続元IPなどが記録される場合があります。共有済みデータの削除と、重複再受付を防ぐ最小限のハッシュ記録の保持は区別します。"
+msgstr ""
+
+#: includes/class-admin.php:499 includes/class-admin.php:1277 includes/class-integration-registry.php:129
+msgid "外部AI連携"
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "外部AI連携をかんたん設定"
+msgstr ""
+
+#: includes/class-privacy.php:19
+msgid "外部AI連携（MCP）は初期状態で無効です。有効にした場合も、MARRが明示的に許可した読み取り情報だけを公開し、公開・差し替え・削除・設定変更・予算変更の権限は外部AIへ渡しません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:372
+msgid "外部の実測データ"
+msgstr ""
+
+#: includes/class-admin.php:1441
+msgid "外部へ送る可能性があるもの"
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid "外部サービスと連携"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:373
+msgid "外部サービスの公式基準"
+msgstr ""
+
+#: includes/class-admin.php:1910
+msgid "外部サービスの接続は「"
+msgstr ""
+
+#: includes/class-privacy.php:23
+msgid "外部サービスの条件も確認してください: <a href=\"https://openai.com/policies/services-agreement/\">OpenAI Services Agreement</a> / <a href=\"https://openai.com/policies/privacy-policy/\">OpenAI Privacy Policy</a> / <a href=\"https://policies.google.com/terms\">Google 利用規約</a> / <a href=\"https://policies.google.com/privacy\">Google プライバシーポリシー</a> / <a href=\"https://freemius.com/privacy/\">Freemius Privacy Policy</a> / <a href=\"https://freemius.com/terms/\">Freemius Terms</a> / <a href=\"https://data.ecb.europa.eu/help/api/overview\">ECB Data Portal API</a>。サイトの実際の利用方法に合わせてこの文面を編集してください。"
+msgstr ""
+
+#: includes/class-admin.php:665
+msgid "外部連携・データ保持の重要な境界"
+msgstr ""
+
+#: includes/class-admin.php:3344
+msgid "大きな対応なし"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:38 includes/class-editorial-understanding.php:131
+msgid "大切にする価値観・読者への約束"
+msgstr ""
+
+#: includes/class-admin.php:73
+msgid "安全ルール"
+msgstr ""
+
+#: includes/class-admin.php:652
+msgid "安全・プライバシー"
+msgstr ""
+
+#: includes/class-admin.php:1755
+msgid "安全境界、エラー状態、未解決処理の有無"
+msgstr ""
+
+#: includes/class-admin.php:1288
+msgid "安全状態"
+msgstr ""
+
+#: includes/class-admin.php:2869 includes/class-admin.php:2889
+msgid "完了"
+msgstr ""
+
+#: includes/class-admin.php:1924
+msgid "完成・停止・要確認などの通知先です。"
+msgstr ""
+
+#: includes/class-admin.php:507 includes/class-admin.php:1293
+msgid "定期実行の状態"
+msgstr ""
+
+#: includes/class-explainability.php:85 includes/class-explainability.php:86
+msgid "実測"
+msgstr ""
+
+#: includes/class-admin.php:1771
+msgid "実際に送る診断情報を見る"
+msgstr ""
+
+#: includes/class-admin.php:1410
+msgid "実際のFreemius Product ID等が設定されるまで、新しい有料生成は開始しません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:190
+msgid "対応するSEOプラグインがなくても、WordPress標準の範囲で記事を完成できます。"
+msgstr ""
+
+#: includes/class-admin.php:882
+msgid "対応環境では、MCPを使ってEditorial Task Advisorの状態やおすすめを外部AIから読み取れる連携を利用できます。初期状態はOFFで、外部AIへ公開、削除、設定変更、有料原稿生成の開始権限は渡しません。"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "対象データを設定"
+msgstr ""
+
+#: includes/class-admin.php:746
+msgid "対象設定済みです。"
+msgstr ""
+
+#: includes/class-admin.php:719
+msgid "専用の読み取りユーザーとApplication Passwordを安全に再発行できます。"
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "専用ユーザーには「読む」権限だけを付与します。公開・差し替え・削除・設定変更・予算変更はできません。"
+msgstr ""
+
+#: includes/class-admin.php:292 includes/class-admin.php:509 includes/class-admin.php:1326
+msgid "履歴"
+msgstr ""
+
+#: includes/class-admin.php:1325
+msgid "履歴と保守"
+msgstr ""
+
+#: includes/class-admin.php:1206
+msgid "履歴・保守"
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "履歴・保守 › 履歴"
+msgstr ""
+
+#: includes/class-admin.php:507 includes/class-admin.php:508 includes/class-admin.php:510
+msgid "履歴・保守 › 技術情報"
+msgstr ""
+
+#: includes/class-admin.php:1959
+msgid "希望する時刻を選べます。WordPress標準の定期実行を使うため、実際の開始は指定時刻以降にWordPressが次に処理できるタイミングです。別のタイムゾーンをAI編集部へ重ねて設定する必要はありません。"
+msgstr ""
+
+#: includes/class-admin.php:3408
+msgid "平均掲載順位"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:41
+msgid "広告、アフィリエイト、商品・サービス紹介で守りたい方針を書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:874
+msgid "必要ありません。FreeではWordPress内のサイト分析、編集プロファイル、今日のおすすめなどを利用できます。AIを使った有料の原稿・画像生成はProの機能です。"
+msgstr ""
+
+#: includes/class-admin.php:1960
+msgid "必要なときに自分で最新データを確認し、今日のおすすめタスクを更新します。"
+msgstr ""
+
+#: includes/class-admin.php:2880
+msgid "必要な原稿作成を開始し、完成原稿を確認して公開・差し替えを判断します。"
+msgstr ""
+
+#: includes/class-admin.php:2884
+msgid "必要な場合だけ確認"
+msgstr ""
+
+#: includes/class-admin.php:1743
+msgid "必要な時だけ"
+msgstr ""
+
+#: includes/class-admin.php:915
+msgid "必要な項目だけ"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "必要環境はWordPress 6.9以上、MCP Adapter v%s以上です。"
+msgstr ""
+
+#: includes/class-admin.php:875
+msgid "必須ではありません。未接続でもWordPress内の公開記事やサイト状態を確認できます。Search ConsoleとGoogle Analyticsを接続すると、検索・アクセスの実測データを追加の判断材料として利用できます。"
+msgstr ""
+
+#: includes/class-admin.php:2866
+msgid "必須セットアップの進行状況"
+msgstr ""
+
+#: includes/class-admin.php:2865
+msgid "必須・推奨・任意を分けて表示し、任意の未接続をエラー扱いしません。"
+msgstr ""
+
+#: includes/class-admin.php:2885
+msgid "必須項目に未完了があります。前の手順で「設定が必要」と表示された項目を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:2863 includes/class-admin.php:2882
+msgid "必須項目完了"
+msgstr ""
+
+#: includes/class-admin.php:846 includes/class-editorial-understanding.php:82 includes/class-editorial-understanding.php:94 includes/class-editorial-understanding.php:106 includes/class-editorial-understanding.php:188 includes/class-editorial-understanding.php:374
+msgid "情報不足"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:142
+msgid "情報源の方針"
+msgstr ""
+
+#: includes/class-admin.php:1938
+msgid "情報源の追加チェック"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:98
+msgid "情報源方針"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:34
+msgid "想定読者"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:127
+msgid "想定読者と読者の状況"
+msgstr ""
+
+#: includes/class-admin.php:293 includes/class-admin.php:576 includes/class-admin.php:655 includes/class-admin.php:1327 includes/class-admin.php:1922
+msgid "技術情報"
+msgstr ""
+
+#: includes/class-admin.php:1286
+msgid "技術情報の概要"
+msgstr ""
+
+#: includes/class-admin.php:86
+msgid "技術情報も表示"
+msgstr ""
+
+#: includes/class-admin.php:1962
+msgid "技術情報を見る"
+msgstr ""
+
+#: includes/class-admin.php:748
+msgid "接続したGoogleデータは、「今日のおすすめタスク」を決めるときに自動で使われます。"
+msgstr ""
+
+#: includes/class-admin.php:1442
+msgid "接続した場合、Search Consoleの検索パフォーマンスとGoogle Analyticsのアクセス指標を読み取り専用で取得し、サイト運営の判断材料として使用します。AI編集部からGoogle側の検索順位やAnalyticsデータを書き換える機能はありません。"
+msgstr ""
+
+#: includes/class-admin.php:649
+msgid "接続の詳細を見る"
+msgstr ""
+
+#: includes/class-admin.php:499
+msgid "接続アダプター"
+msgstr ""
+
+#: includes/class-connection-state.php:25
+msgid "接続エラー"
+msgstr ""
+
+#: includes/class-connection-state.php:20
+msgid "接続済み・現在は未使用"
+msgstr ""
+
+#: includes/class-admin.php:3419
+msgid "接続設定はありますが、比較できる保存済みアクセス分析がまだありません。分析を更新すると表示します。"
+msgstr ""
+
+#: includes/class-admin.php:3410
+msgid "接続設定はありますが、比較できる保存済み検索分析がまだありません。分析を更新すると表示します。"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "文章AI:"
+msgstr ""
+
+#: includes/class-admin.php:1511 includes/class-admin.php:1540
+msgid "文章の一部を直すだけではありません。検索・アクセスデータ、最新情報、サイト内の記事を確認し、必要に応じて構成・本文・SEO情報・内部リンクなども見直します。"
+msgstr ""
+
+#: includes/class-admin.php:1935
+msgid "文章を考える丁寧さ"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:135
+msgid "文章・構成の編集ルール"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "料金基準の技術情報"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "料金情報を確認できるまで有料生成は開始しません。"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "料金情報：最新 ✓"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "料金表:"
+msgstr ""
+
+#: includes/class-admin.php:553
+msgid "新しい文章・画像の有料生成は停止しています。分析、Googleデータの確認、今日のおすすめタスクは続けられます。"
+msgstr ""
+
+#: includes/class-admin.php:1961
+msgid "新しい文章・画像の有料生成を一時停止する"
+msgstr ""
+
+#: includes/class-admin.php:1408
+msgid "新しい有料生成だけを停止し、既存記事・既存原稿・履歴・設定は削除しません。"
+msgstr ""
+
+#: includes/class-admin.php:670
+msgid "新しい有料生成を停止。既存の記事・下書き・設定・履歴は失効だけを理由に削除しません。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:241
+msgid "新しい記事として確認できる検索テーマ候補も%d件あります。"
+msgstr ""
+
+#: includes/class-admin.php:3369
+msgid "新しい記事として確認できる検索テーマ候補も<a href=\"%1$s\">%2$d件</a>あります。"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "新しい記事テーマの探し方"
+msgstr ""
+
+#: includes/class-admin.php:1251
+msgid "新しい記事テーマ候補"
+msgstr ""
+
+#: includes/class-admin.php:3345
+msgid "新規テーマ候補"
+msgstr ""
+
+#: includes/class-admin.php:279 includes/class-admin.php:496 includes/class-admin.php:1305
+msgid "新規記事"
+msgstr ""
+
+#: includes/class-integration-registry.php:201
+msgid "新規記事で保存するSEO情報"
+msgstr ""
+
+#: includes/class-admin.php:1256
+msgid "新規記事の作成"
+msgstr ""
+
+#: includes/class-admin.php:3345
+msgid "既存記事とは別に確認できる検索テーマ"
+msgstr ""
+
+#: includes/class-admin.php:3340
+msgid "既存記事のうち、何らかの確認・改善理由がある記事"
+msgstr ""
+
+#: includes/class-integration-registry.php:203
+msgid "既存記事のタイトル・URL"
+msgstr ""
+
+#: includes/class-admin.php:1250
+msgid "既存記事の改善候補"
+msgstr ""
+
+#: includes/class-admin.php:495
+msgid "既存記事をリライト"
+msgstr ""
+
+#: includes/class-admin.php:3367 includes/class-site-editorial-report.php:235
+msgid "既存記事側に急いで対応したい候補は多くありません。"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:233
+msgid "既存記事側に確認・改善候補が%d件あります。"
+msgstr ""
+
+#: includes/class-admin.php:3367
+msgid "既存記事側に確認・改善候補が<a href=\"%1$s\">%2$d件</a>あります。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:100
+msgid "既定の安全基準を使用"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "日分（標準: 4）"
+msgstr ""
+
+#: includes/class-admin.php:1947
+msgid "日本円（JPY）"
+msgstr ""
+
+#: includes/class-admin.php:893
+msgid "日本語"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "日（標準: 28）"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "日（標準: 3）"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "日（標準: 8）"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "旧バージョンとの互換性のため、この設定名を使用しています。APIキーをWordPress DBへ保存しません。APIキーを公開ページ、記事本文、サポート依頼文へ貼り付けないでください。"
+msgstr ""
+
+#: includes/class-admin.php:899
+msgid "明示方針あり"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:238
+msgid "時間とともに変わる情報の鮮度確認が%d件あります。"
+msgstr ""
+
+#: includes/class-admin.php:3368
+msgid "時間とともに変わる情報の鮮度確認が<a href=\"%1$s\">%2$d件</a>あります。"
+msgstr ""
+
+#: includes/class-service-connection.php:58
+msgid "普段の利用と分けると、AI編集部の利用状況を管理しやすくなります。"
+msgstr ""
+
+#: includes/class-admin.php:1944
+msgid "普段は今月の予算だけ決めれば使えます"
+msgstr ""
+
+#: includes/class-admin.php:85
+msgid "普段必要な情報だけ"
+msgstr ""
+
+#: includes/class-admin.php:3358 includes/class-site-editorial-report.php:120
+msgid "更新が必要"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:117
+msgid "更新後・要確認"
+msgstr ""
+
+#: includes/class-admin.php:1935
+msgid "最大"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:120
+msgid "最新"
+msgstr ""
+
+#: includes/class-admin.php:3358
+msgid "最新の保存済み分析"
+msgstr ""
+
+#: includes/class-admin.php:3377
+msgid "最新データで分析を更新"
+msgstr ""
+
+#: includes/class-admin.php:3341
+msgid "最新情報の確認"
+msgstr ""
+
+#: includes/class-admin.php:3375
+msgid "最終分析"
+msgstr ""
+
+#: includes/class-site-editorial-report.php:215
+msgid "最終更新から180日以上経過した記事が%d件あります。"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "最終検証:"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "最近どのくらいの期間を見て、現在と前の期間を比較するか。"
+msgstr ""
+
+#: includes/class-admin.php:1284
+msgid "最近の処理履歴"
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "最近の検索・アクセス状況をどの範囲で比較するかを決めます。通常は標準値のままで構いません。"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "月が変わってもリセットされない任意の総額停止線です。試験運転などで総額にも絶対上限を置きたい場合だけ使います。通常はOFFで構いません。"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "月間予算とは別に、これまでのAI利用総額でも停止する"
+msgstr ""
+
+#: includes/class-admin.php:490
+msgid "有効"
+msgstr ""
+
+#: includes/class-admin.php:712
+msgid "有効化後に利用できます"
+msgstr ""
+
+#: includes/class-admin.php:668
+msgid "有料AI"
+msgstr ""
+
+#: includes/class-admin.php:1961
+msgid "有料AIの非常停止"
+msgstr ""
+
+#: includes/class-admin.php:553
+msgid "有料AI処理を一時停止中です。"
+msgstr ""
+
+#: includes/class-setup.php:69
+msgid "有料生成に必要"
+msgstr ""
+
+#: includes/class-integration-registry.php:64
+msgid "有料生成を実際に開始した場合は、利用するAI事業者の料金体系に応じて費用が発生します。"
+msgstr ""
+
+#: includes/class-admin.php:2882
+msgid "未完了あり"
+msgstr ""
+
+#: includes/class-admin.php:2885
+msgid "未完了の項目を確認"
+msgstr ""
+
+#: includes/class-connection-state.php:21 includes/class-integration-registry.php:86
+msgid "未接続"
+msgstr ""
+
+#: includes/class-admin.php:3410
+msgid "未接続でもWordPress内部の記事状態は分析できます。接続すると検索表示・クリックも判断材料に加わります。"
+msgstr ""
+
+#: includes/class-admin.php:3419
+msgid "未接続でも利用できます。接続すると公開後の閲覧状況が判断材料に加わります。"
+msgstr ""
+
+#: includes/class-admin.php:2883
+msgid "未接続でも利用可"
+msgstr ""
+
+#: includes/class-admin.php:748
+msgid "未接続のGoogleデータだけを理由に利用を止めず、使えるデータと公開記事の状態を組み合わせて判断します。"
+msgstr ""
+
+#: includes/class-explainability.php:85 includes/class-explainability.php:86
+msgid "未接続のため現在は使用していません。"
+msgstr ""
+
+#: includes/class-admin.php:2892
+msgid "未接続は異常ではありません。あとから接続できます。"
+msgstr ""
+
+#: includes/class-admin.php:3402 includes/class-admin.php:3413 includes/class-site-editorial-report.php:112 includes/class-site-editorial-report.php:116
+msgid "未接続（任意）"
+msgstr ""
+
+#: includes/class-admin.php:746 includes/class-admin.php:747
+msgid "未接続（任意）です。"
+msgstr ""
+
+#: includes/class-admin.php:499 includes/class-admin.php:501
+msgid "未検出"
+msgstr ""
+
+#: includes/class-integration-registry.php:221
+msgid "未検出（操作不要）"
+msgstr ""
+
+#: includes/class-admin.php:743 includes/class-admin.php:1951 includes/class-admin.php:3428 includes/class-integration-registry.php:87
+msgid "未確認"
+msgstr ""
+
+#: includes/class-service-connection.php:72
+msgid "未設定"
+msgstr ""
+
+#: includes/class-admin.php:2883
+msgid "未設定（推奨・あとから設定可）"
+msgstr ""
+
+#: includes/class-admin.php:872
+msgid "根拠がないことを勝手に補いません。「情報不足」「要確認」などとして残します。運営者の経歴や価値観を、公開記事だけから事実として決めつけることもしません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:374
+msgid "根拠がなく、AIが勝手に補完しない項目です。"
+msgstr ""
+
+#: includes/class-admin.php:853
+msgid "根拠と不明点を見る"
+msgstr ""
+
+#: includes/class-admin.php:2975
+msgid "根拠を分離表示"
+msgstr ""
+
+#: includes/class-integration-registry.php:197
+msgid "検出したSEOプラグイン"
+msgstr ""
+
+#: includes/class-integration-registry.php:227
+msgid "検出済み・互換性を確認"
+msgstr ""
+
+#: includes/class-integration-registry.php:185
+msgid "検出済み・保存連携は未対応"
+msgstr ""
+
+#: includes/class-integration-registry.php:224
+msgid "検出済み・停止中"
+msgstr ""
+
+#: includes/class-integration-registry.php:218
+msgid "検出済み・利用可能"
+msgstr ""
+
+#: includes/class-integration-registry.php:88
+msgid "検出済み（現在の有料記事生成には未使用）"
+msgstr ""
+
+#: includes/class-admin.php:2975
+msgid "検索・AI検索の判断材料"
+msgstr ""
+
+#: includes/class-admin.php:3399
+msgid "検索・アクセスはどう変わった？"
+msgstr ""
+
+#: includes/class-integration-registry.php:201
+msgid "検索向けタイトル・検索結果の説明文"
+msgstr ""
+
+#: includes/class-integration-registry.php:72
+msgid "検索用の文脈"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "検索結果にほとんど表示されていない検索語を候補から除く基準です。"
+msgstr ""
+
+#: includes/class-integration-registry.php:202
+msgid "検索結果の説明文"
+msgstr ""
+
+#: includes/class-admin.php:746
+msgid "検索表示・クリック・平均順位などを判断材料にする対象プロパティです。"
+msgstr ""
+
+#: includes/class-integration-registry.php:106
+msgid "検索表示・クリック・順位とアクセス実績を、記事の優先順位を決める判断材料にします。"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "検索語（標準: 500）"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:40
+msgid "検索需要と読者利益が衝突した時の方針などを書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:85 includes/class-admin.php:1935 includes/class-admin.php:1936
+msgid "標準"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:371
+msgid "権限、公開境界、情報源確認、予算など製品の安全契約です。"
+msgstr ""
+
+#: includes/class-admin.php:4060 includes/class-google-oauth.php:167
+msgid "権限がありません。"
+msgstr ""
+
+#: includes/class-run-recovery.php:13
+msgid "権限を持つ人間が明示操作した場合だけ停止中の処理を破棄できます。"
+msgstr ""
+
+#: includes/class-admin.php:1415
+msgid "機能"
+msgstr ""
+
+#: includes/class-admin.php:1196
+msgid "機能・設定を検索（例：MCP、予算、Google）"
+msgstr ""
+
+#: includes/class-admin.php:574
+msgid "次にすること："
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "次の原稿"
+msgstr ""
+
+#: includes/class-admin.php:2896
+msgid "次の手順へ"
+msgstr ""
+
+#: includes/class-commercial.php:189
+msgid "次の購入・支払い画面はFreemiusが提供します。日本語に対応していない部分は英語で表示される場合があります。"
+msgstr ""
+
+#: includes/class-admin.php:1946
+msgid "欧州中央銀行（ECB）の公開APIからUSD/JPY参考レートを取得する"
+msgstr ""
+
+#: includes/class-admin.php:1444
+msgid "欧州中央銀行（ECB）の参考為替レート"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "残り "
+msgstr ""
+
+#: includes/class-admin.php:1909
+msgid "毎日の動き方を設定"
+msgstr ""
+
+#: includes/class-admin.php:506 includes/class-admin.php:1236 includes/class-admin.php:1914 includes/class-admin.php:1957
+msgid "毎日の自動チェック"
+msgstr ""
+
+#: includes/class-admin.php:1960
+msgid "毎日の自動チェック ON / OFF"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "毎日の自動チェックを有効にする"
+msgstr ""
+
+#: includes/class-admin.php:2885
+msgid "毎日の自動チェックを設定"
+msgstr ""
+
+#: includes/class-admin.php:2884
+msgid "毎日の自動チェック時刻について"
+msgstr ""
+
+#: includes/class-admin.php:2884
+msgid "毎日の自動チェック時刻はサイトのタイムゾーンで設定できます。指定時刻以降にWordPressが次に処理できるタイミングで、サイト状態と今日のおすすめを更新します。"
+msgstr ""
+
+#: includes/class-admin.php:1960
+msgid "毎日自動で最新状態を確認し、今日のおすすめタスクを更新します。"
+msgstr ""
+
+#: includes/class-admin.php:3341
+msgid "法律・健康・料金など時間とともに変わる情報"
+msgstr ""
+
+#: includes/class-admin.php:881
+msgid "消えません。新しいPro向け生成は停止しますが、既存の記事、原稿、設定、履歴などをライセンス切れだけで削除しません。"
+msgstr ""
+
+#: includes/class-admin.php:2882
+msgid "準備できました"
+msgstr ""
+
+#: includes/class-admin.php:3358 includes/class-connection-state.php:24 includes/class-site-editorial-report.php:108 includes/class-site-editorial-report.php:112 includes/class-site-editorial-report.php:116 includes/class-site-editorial-report.php:120
+msgid "準備中"
+msgstr ""
+
+#: includes/class-admin.php:2834 includes/class-admin.php:2842
+msgid "準備完了"
+msgstr ""
+
+#: includes/class-admin.php:2883 includes/class-admin.php:2887
+msgid "準備済み"
+msgstr ""
+
+#: includes/class-admin.php:490
+msgid "無効"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:39
+msgid "煽り、恐怖訴求、一般化したくない経験など、避けることを書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid "状態を一覧で確認"
+msgstr ""
+
+#: includes/class-run-recovery.php:25
+msgid "状態変更ロックの世代番号を固定できません。"
+msgstr ""
+
+#: includes/class-explainability.php:92
+msgid "独自AIOスコア"
+msgstr ""
+
+#: includes/class-admin.php:3370
+msgid "現在、作業中の記事が<a href=\"%1$s\">%2$d件</a>あります。"
+msgstr ""
+
+#: includes/class-admin.php:855
+msgid "現在、運営者から明示されていない項目"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "現在のAI設定から自動管理します。ユーザーが1件ごとの金額を決める必要はありません。"
+msgstr ""
+
+#: includes/class-admin.php:943 includes/class-admin.php:944
+msgid "現在のサイト傾向"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:188
+msgid "現在のサイト傾向は参考情報であり、運営者の意図そのものとして扱いません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:263
+msgid "現在のサイト理解を安全に作れないため、確認状態を更新しません。"
+msgstr ""
+
+#: includes/class-integration-registry.php:163
+msgid "現在の保存方式"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:163
+msgid "現在の公開サイトから観測した傾向"
+msgstr ""
+
+#: includes/class-admin.php:3344
+msgid "現在の判断では急いで作業しない記事"
+msgstr ""
+
+#: includes/class-integration-registry.php:87
+msgid "現在の利用権"
+msgstr ""
+
+#: includes/class-integration-registry.php:142
+msgid "現在の対応方式"
+msgstr ""
+
+#: includes/class-admin.php:743
+msgid "現在の接続："
+msgstr ""
+
+#: includes/class-admin.php:821
+msgid "現在の理解と根拠を確認"
+msgstr ""
+
+#: includes/class-admin.php:861
+msgid "現在の理解を確認済みにする"
+msgstr ""
+
+#: includes/class-admin.php:843
+msgid "現在の理解を読む"
+msgstr ""
+
+#: includes/class-connection-state.php:26
+msgid "現在の環境では未対応"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "現在の累計利用額："
+msgstr ""
+
+#: includes/class-integration-registry.php:86
+msgid "現在の記事生成経路（Pro）"
+msgstr ""
+
+#: includes/class-admin.php:1432
+msgid "現在の購入画面を確認できません。"
+msgstr ""
+
+#: includes/class-admin.php:1934
+msgid "現在はOpenAIのGPTシリーズだけを使用します。モデルを変更すると、同梱の検証済み料金基準も自動で切り替わります。"
+msgstr ""
+
+#: includes/class-admin.php:3431
+msgid "現在保存されている判断材料に、表示が必要な大きな品質警告はありません。"
+msgstr ""
+
+#: includes/class-privacy.php:22
+msgid "現在版は、プラグイン削除時にMARRの設定・履歴・専用テーブルを自動削除しません。公開記事も削除しません。必要な保持期間と削除方針は、サイトの実際の運用に合わせて決めてください。"
+msgstr ""
+
+#: includes/class-admin.php:1446
+msgid "現在版は、誤って運営履歴や復旧情報を失わないよう、プラグインを削除しただけではAI編集部の設定・履歴・専用テーブルを自動削除しません。公開記事も削除しません。"
+msgstr ""
+
+#: includes/class-admin.php:1961
+msgid "現在："
+msgstr ""
+
+#: includes/class-admin.php:878
+msgid "現時点では、生成AI専用レポートを分離して自動取得する機能はありません。GoogleのGenerative AI performance reportは一部サイトへ段階的に提供されていますが、このプラグインは通常のSearch ConsoleデータをSEO判断に利用します。"
+msgstr ""
+
+#: includes/class-admin.php:885
+msgid "現時点では影響させません。編集プロファイルは主に原稿作成へ反映し、「今日」の順位は現在の検索・アクセス・サイト内部の判断ルールで決めます。"
+msgstr ""
+
+#: includes/class-admin.php:848
+msgid "理解の根拠"
+msgstr ""
+
+#: includes/class-integration-registry.php:72
+msgid "生成に必要な記事情報"
+msgstr ""
+
+#: includes/class-admin.php:1780
+msgid "画像を選択・ドロップ・貼り付け"
+msgstr ""
+
+#: includes/class-integration-registry.php:84
+msgid "画像生成"
+msgstr ""
+
+#: includes/class-admin.php:1777
+msgid "症状を補足する（任意）"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:186
+msgid "登録済みの運営者情報を、原稿の目的・読者像・経験の扱いへ反映します。未登録項目は推測で埋めません。"
+msgstr ""
+
+#: includes/class-admin.php:1788
+msgid "直近の受付"
+msgstr ""
+
+#: includes/class-run-recovery.php:42
+msgid "破棄できる未解決の停止処理ではありません。"
+msgstr ""
+
+#: includes/class-admin.php:1922 includes/class-integration-registry.php:133 includes/class-integration-registry.php:198
+msgid "確認が必要"
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid "確認が必要 %d件"
+msgstr ""
+
+#: includes/class-admin.php:1964
+msgid "確認する検索語の上限"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "確認できません"
+msgstr ""
+
+#: includes/class-admin.php:3340
+msgid "確認・改善候補"
+msgstr ""
+
+#: includes/class-admin.php:846 includes/class-editorial-understanding.php:82 includes/class-editorial-understanding.php:94 includes/class-editorial-understanding.php:100 includes/class-editorial-understanding.php:106 includes/class-editorial-understanding.php:120
+msgid "確認済み"
+msgstr ""
+
+#: includes/class-admin.php:2839
+msgid "確認用下書きの準備"
+msgstr ""
+
+#: includes/class-admin.php:2894
+msgid "確認用下書きを準備"
+msgstr ""
+
+#: includes/class-setup.php:59
+msgid "確認用下書きを準備する"
+msgstr ""
+
+#: includes/class-admin.php:1922
+msgid "確認用原稿の保存"
+msgstr ""
+
+#: includes/class-admin.php:1246
+msgid "確認項目の分類"
+msgstr ""
+
+#: includes/class-admin.php:1287
+msgid "稼働状態"
+msgstr ""
+
+#: includes/class-admin.php:906
+msgid "箇条書きでも文章でも構いません。継続して使う運営者の明示方針です。原文をそのまま保存し、AIが勝手に書き換えません。"
+msgstr ""
+
+#: includes/class-admin.php:922
+msgid "管理画面の表示言語とは別です。「自動」では新規記事は入力したタイトルとサイト言語に合わせ、リライトは元記事の言語を維持します。"
+msgstr ""
+
+#: includes/class-admin.php:1947
+msgid "米ドル（USD）"
+msgstr ""
+
+#: includes/class-admin.php:1950 includes/class-admin.php:1952
+msgid "約 $"
+msgstr ""
+
+#: includes/class-admin.php:1950 includes/class-admin.php:1952
+msgid "約 ¥"
+msgstr ""
+
+#: includes/class-admin.php:1949 includes/class-admin.php:1952
+msgid "約¥"
+msgstr ""
+
+#: includes/class-admin.php:3343
+msgid "統合候補"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:39 includes/class-editorial-understanding.php:132
+msgid "絶対にしないこと・慎重に扱うこと"
+msgstr ""
+
+#: includes/class-admin.php:291 includes/class-admin.php:498 includes/class-admin.php:1272 includes/class-admin.php:1320 includes/class-admin.php:2883 includes/class-admin.php:899 includes/class-explainability.php:88
+msgid "編集プロファイル"
+msgstr ""
+
+#: includes/class-admin.php:885
+msgid "編集プロファイルは「今日のおすすめ」の順位にも影響しますか？"
+msgstr ""
+
+#: includes/class-admin.php:873
+msgid "編集プロファイルは本当に原稿へ反映されますか？"
+msgstr ""
+
+#: includes/class-admin.php:860
+msgid "編集プロファイルまたはサイト状態が変わったため、現在の理解を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:938
+msgid "編集プロファイルを保存"
+msgstr ""
+
+#: includes/class-admin.php:2894
+msgid "編集プロファイルを確認"
+msgstr ""
+
+#: includes/class-admin.php:2875
+msgid "編集プロファイル設定済み"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:92
+msgid "編集ルール"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:187
+msgid "編集ルール・情報源方針"
+msgstr ""
+
+#: includes/class-admin.php:1259
+msgid "編集評価"
+msgstr ""
+
+#: includes/class-admin.php:1757
+msgid "自分で選んだスクリーンショット"
+msgstr ""
+
+#: includes/class-admin.php:1962
+msgid "自動チェックのしくみ"
+msgstr ""
+
+#: includes/class-admin.php:1203 includes/class-admin.php:1299
+msgid "自動運営"
+msgstr ""
+
+#: includes/class-admin.php:493
+msgid "自動運営 › サイト状況"
+msgstr ""
+
+#: includes/class-admin.php:495
+msgid "自動運営 › リライト"
+msgstr ""
+
+#: includes/class-admin.php:494
+msgid "自動運営 › レビュー待ち"
+msgstr ""
+
+#: includes/class-admin.php:492
+msgid "自動運営 › 今日"
+msgstr ""
+
+#: includes/class-admin.php:496
+msgid "自動運営 › 新規記事"
+msgstr ""
+
+#: includes/class-language-registry.php:141
+msgid "自動（新規記事は入力・サイト言語、リライトは元記事の言語）"
+msgstr ""
+
+#: includes/class-admin.php:3405
+msgid "表示"
+msgstr ""
+
+#: includes/class-admin.php:84
+msgid "表示する情報量"
+msgstr ""
+
+#: includes/class-admin.php:1947
+msgid "表示・入力する通貨"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "表示言語"
+msgstr ""
+
+#: includes/class-admin.php:3351
+msgid "被リンク元0"
+msgstr ""
+
+#: includes/class-admin.php:3352
+msgid "被リンク元1"
+msgstr ""
+
+#: includes/class-integration-registry.php:177
+msgid "複数の保存先を検出・確認が必要"
+msgstr ""
+
+#: includes/class-integration-registry.php:178
+msgid "複数の対応SEOプラグインを検出しました。SEO情報の保存先を安全に決められないため確認が必要です。"
+msgstr ""
+
+#: includes/class-admin.php:641 includes/class-admin.php:2887 includes/class-admin.php:2889 includes/class-admin.php:813 includes/class-admin.php:830 includes/class-connection-state.php:23 includes/class-connection-state.php:28 includes/class-editorial-understanding.php:114
+msgid "要確認"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:312
+msgid "見出し数は1記事あたり平均%s個です。"
+msgstr ""
+
+#: includes/class-admin.php:288 includes/class-admin.php:1269 includes/class-admin.php:1315 includes/class-admin.php:1439
+msgid "規約・プライバシー"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "記事の公開・差し替え・削除・設定変更・予算変更はできません。"
+msgstr ""
+
+#: includes/class-admin.php:3382
+msgid "記事の状態"
+msgstr ""
+
+#: includes/class-admin.php:2891
+msgid "記事の調査・文章・画像生成に使うAIへ接続します。初めてAPIを使う場合も、この画面の順番どおりに進めれば設定できます。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:35
+msgid "記事へ反映してよい運営者の経験や専門性を書いてください。"
+msgstr ""
+
+#: includes/class-admin.php:922
+msgid "記事を作る言語"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:37
+msgid "記事を読んだ人に、最終的にどうなってほしいですか？"
+msgstr ""
+
+#: includes/class-integration-registry.php:162
+msgid "記事エディター"
+msgstr ""
+
+#: includes/class-admin.php:1242
+msgid "記事テーマ候補"
+msgstr ""
+
+#: includes/class-admin.php:2894
+msgid "記事データを更新"
+msgstr ""
+
+#: includes/class-admin.php:1762
+msgid "記事本文、メールアドレス、WordPress管理者パスワード"
+msgstr ""
+
+#: includes/class-admin.php:504 includes/class-admin.php:1276 includes/class-admin.php:1914 includes/class-admin.php:1933 includes/class-integration-registry.php:64
+msgid "記事生成AI"
+msgstr ""
+
+#: includes/class-integration-registry.php:95
+msgid "記事生成AIを設定・確認"
+msgstr ""
+
+#: includes/class-admin.php:1934
+msgid "記事生成の品質"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:311
+msgid "記事長の中央値は約%s文字です。"
+msgstr ""
+
+#: includes/class-admin.php:1205 includes/class-admin.php:1318
+msgid "設定"
+msgstr ""
+
+#: includes/class-admin.php:497
+msgid "設定 › セットアップ"
+msgstr ""
+
+#: includes/class-admin.php:505
+msgid "設定 › 動作設定 › AI費用"
+msgstr ""
+
+#: includes/class-admin.php:506
+msgid "設定 › 動作設定 › 自動運営"
+msgstr ""
+
+#: includes/class-admin.php:498
+msgid "設定 › 編集プロファイル"
+msgstr ""
+
+#: includes/class-admin.php:503 includes/class-admin.php:504
+msgid "設定 › 連携サービス"
+msgstr ""
+
+#: includes/class-admin.php:499
+msgid "設定 › 連携サービス › 外部AI連携"
+msgstr ""
+
+#: includes/class-admin.php:501
+msgid "設定 › 連携サービス › 外部AI連携 › MCP Adapter"
+msgstr ""
+
+#: includes/class-admin.php:500 includes/class-admin.php:708
+msgid "設定 › 連携サービス › 外部AI連携 › MCP設定"
+msgstr ""
+
+#: includes/class-admin.php:502
+msgid "設定 › 連携サービス › 外部AI連携 › 技術情報"
+msgstr ""
+
+#: includes/class-admin.php:2883 includes/class-admin.php:2887
+msgid "設定が必要"
+msgstr ""
+
+#: includes/class-admin.php:714
+msgid "設定を変更する"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "設定時刻以降に、"
+msgstr ""
+
+#: includes/class-admin.php:1958
+msgid "設定時刻以降にサイトの最新状態を確認し、今日のおすすめタスクを自動で更新する"
+msgstr ""
+
+#: includes/class-admin.php:2883
+msgid "設定済み"
+msgstr ""
+
+#: includes/class-admin.php:1913
+msgid "設定項目の切り替え"
+msgstr ""
+
+#: includes/class-integration-registry.php:138
+msgid "許可したAI編集部の読み取り情報のみ"
+msgstr ""
+
+#: includes/class-admin.php:1924
+msgid "診断や要確認事項の通知先です。"
+msgstr ""
+
+#: includes/class-admin.php:86
+msgid "診断・版情報・内部状態まで表示"
+msgstr ""
+
+#: includes/class-admin.php:1766
+msgid "診断情報をコピー"
+msgstr ""
+
+#: includes/class-admin.php:478
+msgid "該当する機能・設定が見つかりませんでした。"
+msgstr ""
+
+#: includes/class-admin.php:2877
+msgid "詳しく設定"
+msgstr ""
+
+#: includes/class-admin.php:3349
+msgid "読み取り完了前のため、現在保存済みの範囲だけを表示"
+msgstr ""
+
+#: includes/class-admin.php:720
+msgid "読み取り専用MCPをONにして接続情報を準備"
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "読み取り専用MCPサーバー"
+msgstr ""
+
+#: includes/class-admin.php:714
+msgid "読み取り専用MCPサーバーの設定へ移動"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "読み取り専用MCPサーバーを手動でON/OFFする"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "読み取り専用MCPサーバーを有効にする"
+msgstr ""
+
+#: includes/class-admin.php:3349 includes/class-admin.php:3375
+msgid "読み取り済み記事"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:37 includes/class-editorial-understanding.php:130
+msgid "読者にどうなってほしいか"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:38
+msgid "読者に対して守りたい姿勢や約束を書いてください。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:310
+msgid "読者への呼びかけでは「%s」が多く使われています。"
+msgstr ""
+
+#: includes/class-admin.php:1410
+msgid "販売基盤との最終接続待ちです。"
+msgstr ""
+
+#: includes/class-admin.php:1432
+msgid "販売時の価格・請求周期・税・通貨はFreemius Developer Dashboardを正本とし、プラグインへ二重にハードコードしません。"
+msgstr ""
+
+#: includes/class-privacy.php:21
+msgid "販売版ではFreemius WordPress SDKを、Free版の任意の利用情報共有、Proライセンス認証、アカウント管理、購入および有料版更新配布に使用します。Free版の情報共有はFreemius標準の同意画面でスキップでき、スキップしてもFree機能は利用できます。Pro版では利用権確認と更新配布のためFreemiusとの通信が必要です。"
+msgstr ""
+
+#: includes/class-admin.php:1445
+msgid "販売版では、Free版の任意の利用情報共有、Proのライセンス認証、アカウント管理、購入・更新配布にFreemius WordPress SDKを利用します。Free版の同意画面では、サイトURL・WordPress環境・製品利用に関する情報などFreemiusが画面上で示す項目の共有をスキップできます。スキップしてもFree機能は利用できます。Proでは有効な利用権の確認とアップデート配布のためFreemiusとの通信が必要です。"
+msgstr ""
+
+#: includes/class-admin.php:1412
+msgid "販売用ZIPではありません。販売用成果物ではFreemiusによるライセンス確認を必須にします。"
+msgstr ""
+
+#: includes/class-admin.php:1934
+msgid "費用優先（GPT-5.6 Luna）"
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "費用見積には、現在のAIモデルに対応した検証済み料金基準を使います。"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "費用記録を読み取れないため、新しい有料AI処理は安全側で停止します。"
+msgstr ""
+
+#: includes/class-admin.php:646
+msgid "費用："
+msgstr ""
+
+#: includes/class-admin.php:1424
+msgid "購入・ライセンス"
+msgstr ""
+
+#: includes/class-admin.php:1935
+msgid "軽め"
+msgstr ""
+
+#: includes/class-integration-registry.php:162 includes/class-integration-registry.php:192
+msgid "追加料金なし"
+msgstr ""
+
+#: includes/class-admin.php:1759
+msgid "送らない情報"
+msgstr ""
+
+#: includes/class-admin.php:1751
+msgid "送る情報"
+msgstr ""
+
+#: includes/class-admin.php:1782
+msgid "送信前に画像を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php:1439
+msgid "透明性"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:189
+msgid "通常SEOの基礎とGoogle公式の生成AI検索ガイドを分断せず、根拠のある編集判断に使います。専用掲載保証や独自AIOスコアは使いません。"
+msgstr ""
+
+#: includes/class-explainability.php:85
+msgid "通常のGoogle検索データを判断材料に含めます。"
+msgstr ""
+
+#: includes/class-admin.php:856
+msgid "通常のSEOの基礎はGoogleの生成AI検索でも引き続き重要です。独自AIOスコアや掲載保証は使いません。"
+msgstr ""
+
+#: includes/class-admin.php:1938
+msgid "通常はOFFで問題ありません。AIが実際に検索・閲覧した情報源かどうかの確認は、OFFでも常に行います。ONにすると、さらにこのWordPressサーバーからURLへ接続できるかを確認します。"
+msgstr ""
+
+#: includes/class-admin.php:666
+msgid "通常はこの概要だけ確認すれば十分です。詳しい扱いは必要な項目だけ開けます。"
+msgstr ""
+
+#: includes/class-admin.php:1933
+msgid "通常は品質だけ選べば使えます"
+msgstr ""
+
+#: includes/class-admin.php:1952
+msgid "通常は変更不要です"
+msgstr ""
+
+#: includes/class-admin.php:1962
+msgid "通常は追加設定不要です"
+msgstr ""
+
+#: includes/class-setup.php:49
+msgid "通常利用に必要"
+msgstr ""
+
+#: includes/class-admin.php:1961
+msgid "通常運転"
+msgstr ""
+
+#: includes/class-admin.php:1924
+msgid "通知メール"
+msgstr ""
+
+#: includes/class-admin.php:1920
+msgid "通知・確認待ち・再確認間隔"
+msgstr ""
+
+#: includes/class-admin.php:290 includes/class-admin.php:686 includes/class-admin.php:1321 includes/class-admin.php:1910
+msgid "連携サービス"
+msgstr ""
+
+#: includes/class-admin.php:3395
+msgid "進行中の仕事は状態ごとに分けています。"
+msgstr ""
+
+#: includes/class-admin.php:1914 includes/class-admin.php:1920
+msgid "運営の基本"
+msgstr ""
+
+#: includes/class-admin.php:2876
+msgid "運営者が何を目指しているかは推測だけでは確定できません。"
+msgstr ""
+
+#: includes/class-explainability.php:88
+msgid "運営者が明示したサイト目的・編集方針を原稿生成へ反映します。現在は「今日のおすすめ」の順位決定には使用しません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:187
+msgid "運営者が明示したルールを、公開記事から観測した文体傾向より優先します。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:137
+msgid "運営者が明示した継続的な文章・構成ルールはまだ登録されていません。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:368
+msgid "運営者が編集プロファイルへ明示した事実・方針です。"
+msgstr ""
+
+#: includes/class-admin.php:900
+msgid "運営者の入力を正本にし、公開記事から読み取った現在の傾向は参考情報として分けて扱います。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:35 includes/class-editorial-understanding.php:128
+msgid "運営者の背景・経験"
+msgstr ""
+
+#: includes/class-admin.php:819
+msgid "運営者入力を公開サイトの傾向より優先し、情報不足は推測で埋めません。"
+msgstr ""
+
+#: includes/class-explainability.php:88
+msgid "運営者方針"
+msgstr ""
+
+#: includes/class-admin.php:944
+msgid "運営者方針ではありません"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:144
+msgid "運営者独自の情報源ルールは未登録です。原稿作成時は、内容に応じて公的機関、現行法令、査読論文、企業公式一次情報などを優先し、必要な根拠を確認できない場合は処理を停止する既定ルールを使います。"
+msgstr ""
+
+#: includes/class-editorial-understanding.php:151
+msgid "運営者独自の方針は未登録です。製品側は通常のSEOをGoogleの生成AI検索から切り離さず、読者第一の有用性、固有の経験・価値、クロール可能性、内部リンク、検索データなど確認できる根拠を使います。AI検索専用の謎のスコアや掲載保証は使いません。"
+msgstr ""
+
+#: includes/class-admin.php:1241
+msgid "運転・設定の状況"
+msgstr ""
+
+#: includes/class-admin.php:152
+msgid "適用"
+msgstr ""
+
+#: includes/class-admin.php:1947
+msgid "選んだ通貨で今月の予算を入力します。安全判定は内部でUSDへ換算して行います。"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "開始できる見込み"
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "開始前に確保する最大安全枠"
+msgstr ""
+
+#: includes/class-admin.php:1959
+msgid "開始時刻"
+msgstr ""
+
+#: includes/class-admin.php:1412
+msgid "開発・受入用のEngineering版です。"
+msgstr ""
+
+#: includes/class-admin.php:575
+msgid "関連設定を確認する"
+msgstr ""
+
+#: includes/class-admin.php:3416
+msgid "閲覧数"
+msgstr ""
+
+#: includes/class-admin.php:1936
+msgid "高"
+msgstr ""
+
+#: includes/class-admin.php:1936
+msgid "／ 最大試行"
+msgstr ""
+
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "他の公開記事・固定ページへの有効な内部リンクが0件です。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "他記事からの内部リンクを確認できません。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "見出しレベルの飛び越しまたは本文内H1を検出しました。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "法律・健康・料金など時間依存性の高い内容が180日以上更新されていません。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "別記事との内容重複が強く、統合可否の確認が必要です。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "Search Consoleクエリ取得に警告があるため、判断の信頼度を下げています。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "GA4が空レポート理由を返したため、判断の信頼度を下げています。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "GA4のアフィリエイト外部リンク送客シグナルを取得できなかったため、収益判断を弱めています。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "GA4のアフィリエイト送客レポートに品質警告があるため、収益判断の信頼度を下げています。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "アフィリエイト導線がある記事ですが実績ベースの収益・送客シグナルを確認できないため、まず人間確認を優先します。"
+msgstr ""
+
+#. Known product diagnostic message; no arbitrary content translation.
+msgid "The recorded failure detail has no verified English translation. Open Technical Information below to review the original detail."
+msgstr ""
+
+msgid "収益のインポート履歴を確認できません。"
+msgstr ""
+
+msgid "データベースから履歴を読み取れませんでした。技術情報の診断結果を確認し、復旧後にこの画面を再読み込みしてください。"
+msgstr ""
+
+#: includes/class-internal-links.php
+msgid "内部リンク候補の保存状態を読み取れないため、保存を停止しました。データベースの状態を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "接続情報を準備するには、設定画面のMCP接続情報ボタンからもう一度実行してください。"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "普段は「自動運営 → 今日」だけ見れば構いません。"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "AI編集部がサイト全体を確認し、リライト、新規記事、今日は作業しない、から最優先を提案します。原稿を作るか、公開・差し替えるかは人間が決めます。"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "AI編集部は毎日の提案だけで原稿作成を開始せず、公開・予約公開も行いません。既存記事のURL変更や削除もしません。あなたが原稿作成を開始した後も、料金が発生する処理は接続・予算・保存先・テーマ互換性などの事前確認を通過した場合だけ開始します。"
+msgstr ""
+
+#: includes/class-internal-links.php
+msgid "削除対象ルールの現在の状態を読み取れないため、削除を停止しました。データベースの状態を確認してください。"
+msgstr ""
+
+#: includes/class-internal-links.php
+msgid "ロールバック監査の保存テーブルがInnoDBであることを確認できないため、削除を停止しました。技術情報でデータベースの状態を確認してください。"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "カバー用フォントファイル（TTF／OTF）"
+msgstr ""
+
+#. translators: 1: MCP Adapter help, 2: MCP help, 3: minimum supported adapter version.
+#: includes/class-admin.php:724
+#, php-format
+msgid "WordPress公式のMCP Adapter%1$sを使い、AI編集部が許可した読み取り情報だけを外部AIへ公開します。MCP連携%2$sにはWordPress 6.9以上とMCP Adapter v%3$s以上が必要です。"
+msgstr ""
+
+msgid "カバー画像の品質"
+msgstr ""
+
+msgid "カバー画像の最大試行回数"
+msgstr ""
+
+msgid "編集方針"
+msgstr ""
+
+msgid "サポートへ送る画像"
+msgstr ""
+
+msgid "GoogleサービスアカウントJSONをサーバー側定数または環境変数で設定してください。"
+msgstr ""
+
+msgid "既存フォントのfingerprintを確認できないため移動しません。"
+msgstr ""
+
+msgid "退避したフォントを確認できません。復旧用ファイルを保全し、カバー生成を停止しています。"
+msgstr ""
+
+msgid "元のフォントと登録情報の復元を確認できません。復旧用ファイルを保全し、カバー生成を停止しています。"
+msgstr ""
+
+msgid "検証済みフォントを配置できません。元のファイルと登録情報を確認しました。"
+msgstr ""
+
+msgid "対象の原稿または元記事を操作する権限がありません。編集・削除権限を持つ管理者に確認してください。"
+msgstr ""
+
+msgid "元記事と作業コピーの両方を編集する権限が必要です。記事の編集権限を持つ管理者に確認してください。"
+msgstr ""
+
+msgid "承認対象の記事を編集する権限がありません。同じアカウントで記事の権限を確認し、プレビューからやり直してください。"
+msgstr ""
+
+msgid "対象の記事が存在しないか、編集する権限がありません。記事とアカウントの編集権限を確認してください。"
+msgstr ""
+
+msgid "記事の操作権限を確認する"
+msgstr ""
+
+msgid "サイト管理者に、このアカウントの記事編集権限を確認してください。権限の確認後、同じアカウントで新しいプレビューを作成してから承認してください。"
+msgstr ""
+
+msgid "サイト管理者に、このアカウントが元記事と作業コピーを編集・削除できるか確認してください。権限の確認後、対象の記事を開き直してください。"
+msgstr ""
+
+msgid "確認機能を読み込めないため、この操作を停止しています。画面を再読み込みしてください。改善しない場合は管理者にJavaScriptの読込み制限を確認してください。"
+msgstr ""
+
+msgid "記事を編集・作成する権限が不足しています。サイト管理者に、このアカウントと対象記事の権限を確認してください。"
+msgstr ""
+
+msgid "操作対象の原稿を安全に確認できません。処理を再送せず、現在の記事と履歴を確認してください。"
+msgstr ""
+
+msgid "作業コピーの参照情報を安全に確認できません。新しい処理を開始せず、記事と履歴の保存状態を確認してください。"
+msgstr ""
+
+msgid "作業コピーの参照情報を確認できません。新しい生成を繰り返さず、技術情報と記事の保存状態を確認してください。"
+msgstr ""
+
+msgid "サイト管理者に、このアカウントが対象の記事を編集し、新しい下書きを作成できるか確認してください。権限の確認後、対象の記事と履歴を開き直してください。"
+msgstr ""
+
+msgid "サイト管理者に、このアカウントが元記事と作業コピーを編集できるか確認してください。権限の確認後、対象の記事を開き直してください。"
+msgstr ""
+
+msgid "対象の原稿または元記事を編集する権限がありません。記事の編集権限を持つ管理者に確認してください。"
+msgstr ""
+
+msgid "作業用ロールを管理する権限がありません。サイト管理者にユーザー権限を確認してください。"
+msgstr ""
+
+msgid "作業ユーザーの作成・ロール設定を行う権限がありません。サイト管理者に準備を依頼してください。"
+msgstr ""
+
+msgid "作業ユーザーを作成しましたが、設定への登録を読み戻し確認できません。作成した制限付きユーザーは削除していません。サイト管理者にユーザーと現在の保存先設定を確認してもらい、確認が終わるまで準備操作を繰り返さないでください。"
+msgstr ""
+
+msgid "作業ユーザーの登録状態を確認する"
+msgstr ""
+
+msgid "準備操作を繰り返さず、サイト管理者にWordPressのユーザー一覧と現在選択されている作業ユーザー設定を確認してもらってください。作成された制限付きユーザーは削除していません。"
+msgstr ""
+
+msgid "MCP接続用ユーザーと認証情報を管理する権限がありません。サイト管理者にユーザーとApplication Passwordの権限を確認してください。"
+msgstr ""
+
+msgid "MCP接続用ユーザーまたは認証情報を安全に確認できません。同じ操作を繰り返さず、WordPressのユーザーと認証情報を確認してください。"
+msgstr ""
+
+msgid "以前のMCP認証情報の失効を確認できないため、新しい認証情報は発行しません。WordPressのApplication Passwordを確認してください。"
+msgstr ""
+
+msgid "新しいMCP認証情報の保存状態を確認できません。認証情報は表示しません。同じ操作を繰り返さず、WordPressのApplication Passwordを確認してください。"
+msgstr ""
+
+msgid "MCP接続用ロールを管理する権限がありません。サイト管理者にユーザー権限を確認してください。"
+msgstr ""
+
+msgid "MCP設定を保存して読み戻し確認できません。設定の現在状態を確認し、同じ操作を繰り返さないでください。"
+msgstr ""
+
+msgid "MCPサーバーはOFFにしましたが、接続用の認証情報をすべて失効できたか確認できません。サイト管理者にApplication Passwordを確認してもらってください。"
+msgstr ""
+
+msgid "MCPの接続準備を完了できず、設定をOFFに戻せたか確認できません。再実行せず、接続設定とユーザーの現在状態を確認してください。"
+msgstr ""
+
+msgid "MCP接続用ユーザーを作成しましたが、接続準備を完了できません。ユーザーは削除していません。同じ操作を繰り返さず、サイト管理者に権限とWordPressのユーザー・Application Passwordの現在状態を確認してもらってください。"
+msgstr ""
+
+msgid "MCP接続準備を完了できません。ロール・ユーザー・認証情報が変更済みの可能性があります。同じ操作を繰り返さず、サイト管理者に権限と現在の保存状態を確認してもらってください。"
+msgstr ""
+
+msgid "MCP接続の保存状態と権限を確認する"
+msgstr ""
+
+msgid "接続準備を繰り返さず、サイト管理者にMCPのON/OFF設定、専用ユーザーの権限、Application Passwordの現在状態を確認してもらってください。"
+msgstr ""
+
+msgid "ユーザーや認証情報が変更済みの可能性があります。OFFへの復元を確認できない場合もあるため、現在の接続状態を確認するまで再実行しないでください。"
+msgstr ""
+
+msgid "MCPサーバーはOFFです。接続用のApplication Passwordが残っている可能性があるため、WordPressのユーザー画面で確認してください。"
+msgstr ""
+
+msgid "収益CSVの取込履歴を確認できないため、取込を停止しました。Diagnosticsでデータベースの状態を確認してください。"
+msgstr ""
+
+msgid "CSVを再送せず、技術情報のDB診断で取込履歴の状態を確認してください。問題の解消を確認してから取り込んでください。"
+msgstr ""
+
+msgid "Importerの取込履歴を確認できないため、Previewの保存を停止しました。Diagnosticsでデータベースの状態を確認してください。"
+msgstr ""
+
+msgid "Previewを繰り返し保存せず、技術情報のDB診断で取込履歴の状態を確認してください。問題の解消を確認してからPreviewを実行してください。"
+msgstr ""
+
+msgid "安全な送信に必要なPHPのTLSストリームを利用できないため、有料APIを送信しません。DiagnosticsでOpenSSL・ストリーム関数・プロキシ設定を確認してください。"
+msgstr ""
+
+msgid "OpenAIへの課金対象POSTの送信開始後に追加の通信処理を停止しました。課金結果を確定できないため、自動再試行せずDiagnosticsとProviderの利用履歴を確認してください。"
+msgstr ""
+
+msgid "有料APIのサーバー環境を確認する"
+msgstr ""
+
+msgid "有料APIは直接TLS接続を利用できる環境で動作します。ホスティング会社へOpenSSLとPHPストリーム関数の利用可否を確認してください。プロキシ必須・cURL専用の環境では送信しません。"
+msgstr ""
+
+msgid "この原稿または元記事を閲覧できません。サイト管理者に、このアカウントの対象記事の閲覧権限を確認してください。"
+msgstr ""
+
+msgid "閲覧権限のない記事"
+msgstr ""
+
+msgid "内部リンク元の記事情報を再確認できないため、適用を停止しました。記事情報とデータベースの状態を確認してから、dry-runをやり直してください。"
+msgstr ""
+
+msgid "追加ルールの取消し完了を確認できません。Internal Links ManagerのルールID %dを確認し、状態が分かるまで適用操作を繰り返さないでください。"
+msgstr ""
+
+msgid "内部リンクの状態を確認する"
+msgstr ""
+
+msgid "追加した内部リンクルールの取消し完了を確認できません。"
+msgstr ""
+
+msgid "追加したルールが残り、内部リンク表示に影響している可能性があります。取消し済みとは判断できません。"
+msgstr ""
+
+msgid "この候補の内部リンクルールを追加する前に停止しました。"
+msgstr ""
+
+msgid "この通知内の「技術情報」を開いてルールIDを控え、Internal Links Managerで現在のルールを確認してください。状態が分かるまで適用操作を繰り返さないでください。"
+msgstr ""
+
+msgid "技術情報で記事情報とデータベースの状態を確認し、問題を解消してからdry-runをやり直してください。"
+msgstr ""
+
+#: includes/class-privacy.php:17 resources/admin/View.php:1548 resources/admin/View.php:1893
+msgid "有効な送信元登録がない場合、報告時にランダムなインストールID、プラグインと通信方式のバージョン、送信への同意を診断サービスに登録します。サービスがIDまたは署名を拒否した場合に限り、その操作内で再登録し、同じ報告を1回だけ再送します。"
+msgstr ""
+
+#: includes/class-privacy.php:18 resources/admin/View.php:1548 resources/admin/View.php:1942
+msgid "管理者が受付状況を確認すると、保存済みの受付番号と登録情報を使って署名付きの照会を送ります。診断情報、症状メモ、添付画像は再送しません。"
+msgstr ""

@@ -1,0 +1,390 @@
+{
+  "schema": "aedfw-owned-ui-allowlist/v2",
+  "fixed_product_names": [
+    "Editorial Task Advisor",
+    "Editorial Task Advisor",
+    "COMDECIS",
+    "Free",
+    "Pro",
+    "Premium"
+  ],
+  "service_names": [
+    "YouTube",
+    "Facebook",
+    "LinkedIn",
+    "OpenAI",
+    "Google",
+    "Google Search Console",
+    "Search Console",
+    "Google Analytics",
+    "Freemius",
+    "Rakuten Advertising",
+    "Awin",
+    "WordPress",
+    "SWELL",
+    "MCP Adapter",
+    "WordPress MCP Adapter",
+    "ECB",
+    "ECB Data Portal",
+    "Search Central",
+    "Google Search Central",
+    "AI Overviews",
+    "AI Mode",
+    "Generative AI performance report",
+    "AIOSEO",
+    "Rank Math",
+    "PrettyLinks",
+    "ThirstyAffiliates",
+    "Yoast",
+    "OpenAI API Platform",
+    "Freemius Developer Dashboard",
+    "X",
+    "ChatGPT",
+    "Perplexity",
+    "Copilot",
+    "PayPal",
+    "Twitter",
+    "WordPress.org",
+    "Internal Links Manager"
+  ],
+  "technical_tokens": [
+    "AI",
+    "API",
+    "MCP",
+    "URL",
+    "ID",
+    "CSV",
+    "ZIP",
+    "PDF",
+    "SEO",
+    "FAQ",
+    "SNS",
+    "GA4",
+    "GSC",
+    "HTTPS",
+    "HTTP",
+    "UTC",
+    "USD",
+    "JPY",
+    "DB",
+    "PHP",
+    "WP-Cron",
+    "mbstring",
+    "InnoDB",
+    "JSON",
+    "REST",
+    "AJAX",
+    "OAuth",
+    "WP_DEBUG",
+    "wp-config.php",
+    "gpt-5.6-sol",
+    "gpt-5.6-sol-mini",
+    "gpt-image-2",
+    "CTR",
+    "CPC",
+    "CPM",
+    "AIO",
+    "SDK",
+    "GPT",
+    "GPT-5.6 Sol",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
+    "GPT Image 2",
+    "PNG",
+    "JPEG",
+    "WebP",
+    "MB",
+    "MiB",
+    "TTF",
+    "OTF",
+    "TrueType",
+    "OpenType",
+    "SHA-256",
+    "H2",
+    "H3",
+    "H4",
+    "diagnostics.aieditorialdesk.com",
+    "diagnostics-v2",
+    "https://",
+    "http://",
+    "prettylinks",
+    "thirstyaffiliates",
+    "llms.txt",
+    "PCI",
+    "VAT",
+    "localhost",
+    "sdk@freemius.com",
+    "EU",
+    "GDPR"
+  ],
+  "preserve_attributes": {
+    "data-aedfw-locale-preserve": [
+      "user-content",
+      "wordpress-native",
+      "browser-native",
+      "service-name",
+      "technical-token"
+    ],
+    "translate": [
+      "no"
+    ]
+  },
+  "preserved_elements": [
+    "script",
+    "style",
+    "textarea",
+    "pre",
+    "code"
+  ],
+  "rules": [
+    "Only exact tokens are exempt; owning a service-name token does not exempt surrounding plugin-owned label or paragraph.",
+    "Only declared user fields and source-provenanced machine controls may preserve input values. Unknown visible, readonly, disabled and buttonlike input values remain owned UI; select option labels remain localized.",
+    "Article titles, article body, editorial profile, offer names, notes and external URLs require explicit preserved DOM boundaries.",
+    "Native file/date picker text belongs to browser or operating system; WordPress core text outside the plugin buffer remains WordPress-owned.",
+    "Native renderer provenance is mandatory. Plugin-generated paragraphs cannot claim wordpress-native/browser-native to suppress arbitrary labels. Registered Threads exemption is limited to the social label DOM/source scope."
+  ],
+  "fixed_language_names": {
+    "scope": [
+      "select[name=\"content_language_mode\"] option",
+      "select[name=\"marr_ui_language\"] option"
+    ],
+    "policy": "Language-selector self-names are fixed by product specification, scoped to options only; the selected Display language controls all surrounding owned labels."
+  },
+  "native_data_tokens": {
+    "scope": "values only",
+    "examples": [
+      "IANA timezone names",
+      "currency amount",
+      "semantic version",
+      "public endpoint URL",
+      "model identifier",
+      "format extension"
+    ],
+    "policy": "Exact validated data values may retain their original format; owning a token never exempts adjacent UI."
+  },
+  "scoped_native_values": [
+    {
+      "scope": "input[name=\"content_language_custom\"]@placeholder",
+      "values": [
+        "ar",
+        "hi",
+        "nl-NL",
+        "sw"
+      ],
+      "reason": "Examples of valid BCP 47 language tags; adjacent instructional prose stays localized."
+    },
+    {
+      "scope": "code[data-aedfw-locale-preserve=\"technical-token\"]",
+      "values": [
+        "prettylinks",
+        "thirstyaffiliates"
+      ],
+      "reason": "Pinned importer adapter IDs from their registered ID constants; a machine identity, never a display status."
+    }
+  ],
+  "config_examples": [
+    {
+      "constant": "MARR_OPENAI_API_KEY",
+      "locale_values": {
+        "ja": "専用プロジェクトキー",
+        "en_US": "YOUR_DEDICATED_PROJECT_KEY"
+      },
+      "scope": "code",
+      "reason": "Exact configuration syntax; quoted plugin-owned placeholder matches selected locale. Real credential values are not allowed."
+    }
+  ],
+  "fixed_token_reasons": {
+    "EU": "Exact official European Union acronym in pinned SDK consent wording; only this name token is exempt, surrounding prose remains plugin-owned.",
+    "GDPR": "Exact official General Data Protection Regulation acronym in pinned SDK consent wording; only this name token is exempt, surrounding prose remains plugin-owned.",
+    "Internal Links Manager": "Exact external plugin identity declared by includes/class-internal-links.php (WordPress.org slug seo-automated-link-building); only the brand token is exempt, never owned surrounding notice prose.",
+    "freemius.com": "Exact public service hostname in pinned vendor/freemius/wordpress-sdk/templates/forms/trial-start.php consent link (href https://freemius.com); only the fixed hostname is exempt, never adjacent owned label or consent prose."
+  },
+  "scoped_service_names": [
+    {
+      "token": "Threads",
+      "dom_path_regex": "section#marr-social-preparation/div\\[[0-9]+\\]/strong\\[1\\]$",
+      "owner": "Editorial Task Advisor social preparation UI",
+      "source": "includes/class-admin.php published social service_labels[threads]; includes/class-social-preparation-store.php::MEDIA",
+      "reason": "Exact Meta Threads service brand in the registered social medium label only. Other use and adjacent explanation remain locale targets.",
+      "required_service_medium": "threads"
+    }
+  ],
+  "native_ownership_policy": {
+    "wordpress-native": "Only source-owner wordpress-core records outside plugin renderer buffers; a plugin-generated marker alone is rejected.",
+    "browser-native": "Only source-owner browser-os records; actual browser picker UI is externally inspected, never inferred from a plugin paragraph.",
+    "input_placeholders_and_accessibility": "Always plugin owned even on browser-native input elements."
+  },
+  "textarea_user_fields": {
+    "exact_names": [
+      "custom_editorial_rules",
+      "editorial_site_purpose",
+      "editorial_audience",
+      "editorial_operator_background",
+      "editorial_site_history",
+      "editorial_reader_outcome",
+      "editorial_values_promises",
+      "editorial_never_do",
+      "editorial_seo_ai_search_stance",
+      "editorial_monetization_stance",
+      "research_source_rules",
+      "reference_display_rules",
+      "custom_cover_rules",
+      "reference_instruction",
+      "marr_support_note",
+      "social_text",
+      "review_feedback",
+      "rewrite_must_include",
+      "rewrite_additional_preserve"
+    ],
+    "indexed_name_patterns": [
+      "rewrite_preserve_text\\[[a-zA-Z0-9_-]+\\]"
+    ],
+    "source": "includes/class-admin.php editable persisted/operator fields and includes/class-editorial-understanding.php::operator_field_definitions",
+    "reason": "Body is saved or editable user data. Labels, placeholder, aria and tooltip remain owned display UI. Unknown textarea bodies receive no exemption."
+  },
+  "diagnostics_payload": {
+    "scope": "textarea[data-marr-diagnostics]",
+    "source": "includes/class-diagnostics.php::text()/snapshot(), diagnostics-v2",
+    "top_level_fields": [
+      "diagnostics_version",
+      "plugin_version",
+      "wordpress_version",
+      "php_version",
+      "db_schema",
+      "product_state_generation",
+      "commercial",
+      "run_attention",
+      "ai_provider",
+      "google",
+      "editor",
+      "budget",
+      "error_guidance",
+      "explainability",
+      "pricing_catalog",
+      "cover_font",
+      "wordpress_ai_client",
+      "abilities",
+      "mcp",
+      "language",
+      "last_product_state_error_code",
+      "safety_boundaries"
+    ],
+    "reason": "Declared sanitized machine snapshot, not UI prose or arbitrary JSON. Known field names, technical scalar formats and fixed diagnostics version are validated; surrounding description stays localized."
+  },
+  "sdk_semantic_receipts": {
+    "module_id": "37250",
+    "user_email": {
+      "marker": "license-owner-email",
+      "modal_class": "fs-modal-change-user-ai-editorial-desk-for-wp",
+      "element": "label",
+      "for_pattern": "fs_email_address_[0-9]+",
+      "source": "assets/sdk-locale.js::renderOwnedForms; exact pinned forms/user-change.php numeric owner-ID input-associated label",
+      "reason": "Only this saved user email is data; adjacent prompt, Other and address-ownership labels remain plugin UI."
+    },
+    "account_email": {
+      "marker": "account-email",
+      "forms": [
+        "update_email_address",
+        "resend_license_key"
+      ],
+      "source": "assets/sdk-locale.js::renderOwnedForms; exact pinned email-address-update.php ownership/transfer email strongs and resend-key.php matching email-address radio label value",
+      "reason": "Exact saved account email nodes only. Resend email must equal its preceding non-other email-address radio value; adjacent option/instruction prose stays owned UI."
+    },
+    "entered_email": {
+      "marker": "entered-email",
+      "form": "update_email_address",
+      "element": "strong",
+      "class": "fs-new-email-address",
+      "source": "assets/sdk-locale.js::renderOwnedForms; pinned email-address-update.php value spans populated from fs-new-email-address-input",
+      "reason": "Exact entered-value strongs are data even while validation fails; input, value nodes and all surrounding ownership/transfer instructions retain their separate source roles."
+    },
+    "service_anchor": {
+      "token": "freemius.com",
+      "form": "start_trial",
+      "element": "a",
+      "href": "https://freemius.com",
+      "source": "assets/sdk-locale.js::renderOwnedForms; exact pinned forms/trial-start.php consent service anchor",
+      "reason": "Only the exact public service hostname anchor with this owning form and module receipt is data; full consent prose remains UI."
+    },
+    "available_license": {
+      "form": "activate_license",
+      "marker": "available",
+      "elements": [
+        "input",
+        "option"
+      ],
+      "source": "Exact cached license ID/left/quota/plan/masked display receipt exported by actual template fixture; no guessed language exemption",
+      "templates": {
+        "ja": "%1$sサイト用 %2$s ライセンス — %3$s",
+        "en_US": "%1$s-Site %2$s License - %3$s"
+      }
+    }
+  },
+  "input_value_ownership": {
+    "declared_user_names": [
+      "article_title",
+      "notification_email",
+      "run_time_local",
+      "content_language_custom",
+      "gsc_site_url",
+      "ga4_property_id",
+      "advertiser",
+      "offer_url",
+      "keyword",
+      "expiry",
+      "youtube_url",
+      "youtube_notes"
+    ],
+    "source": "includes/class-admin.php source-owned editable form fields; values are saved/user-entered data, labels/placeholders remain UI",
+    "search_field": {
+      "id": "marr-admin-search-input",
+      "type": "search",
+      "attribute": "data-marr-admin-search-input",
+      "source": "Admin::page / assets/admin.js::initAdminSearch"
+    },
+    "mcp_fields": {
+      "endpoint": "https?://[^\\s<>]+",
+      "username": "[A-Za-z0-9_.@-]{1,128}",
+      "password": "(?:[A-Za-z0-9_]{16,128}|(?:[A-Za-z0-9]{4} ){5}[A-Za-z0-9]{4})"
+    },
+    "mcp_source": "includes/class-admin.php named data-marr-mcp-value fields / MCP bridge machine endpoint, reader ID, generated application password; readonly and type text required",
+    "sdk_fields": [
+      {
+        "class": "fs-new-email-address-input",
+        "form": "update_email_address"
+      },
+      {
+        "class": "fs-license-key",
+        "modal_class": "fs-modal-license-activation"
+      },
+      {
+        "class": "email-address",
+        "form": "resend_license_key"
+      },
+      {
+        "id": "fs_other_email_address_text_field",
+        "modal_class": "fs-modal-change-user-ai-editorial-desk-for-wp"
+      },
+      {
+        "class": "fs-license-or-user-key",
+        "modal_class": "fs-modal-developer-license-debug-mode-ai-editorial-desk-for-wp"
+      }
+    ],
+    "sdk_source": "Exact pinned forms email-address-update/license-activation/resend-key/user-change/data-debug-mode on owning affixed module37250",
+    "machine_control_types": [
+      "hidden",
+      "checkbox",
+      "radio"
+    ],
+    "numeric_control_types": [
+      "number",
+      "range"
+    ],
+    "date_time_control_types": [
+      "date",
+      "time",
+      "datetime-local"
+    ],
+    "rule": "Unknown visible input value, readonly/disabled or role=button is UI unless a finite declared field/source receipt/value-schema proves data. Hidden and checkbox/radio values are nonvisual protocol data; labels remain owned."
+  }
+}

@@ -1,0 +1,3555 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "lang": "en_US"
+      }
+    },
+    "editorial-task-advisor": {
+      "管理者が受付状況を確認すると、保存済みの受付番号と登録情報を使って署名付きの照会を送ります。診断情報、症状メモ、添付画像は再送しません。": [
+        "When an administrator checks the status, the plugin sends a signed request using the saved receipt ID and support registration. It does not resend the diagnostic report, note, or images."
+      ],
+      "有効な送信元登録がない場合、報告時にランダムなインストールID、プラグインと通信方式のバージョン、送信への同意を診断サービスに登録します。サービスがIDまたは署名を拒否した場合に限り、その操作内で再登録し、同じ報告を1回だけ再送します。": [
+        "When you send a report without a valid support registration, the plugin registers a random installation ID, the plugin and protocol versions, and your consent with the diagnostics service. Only if the service rejects the ID or signature does the plugin register again and retry the same report once."
+      ],
+      " / 約¥": [
+        " / approx. ¥"
+      ],
+      " ／ 停止線に達しています。": [
+        " / the stop threshold has been reached."
+      ],
+      "%d件": [
+        "%d items"
+      ],
+      "%d日間": [
+        "%d days"
+      ],
+      "%sのショートカットを開く": [
+        "Open %s shortcuts"
+      ],
+      "%sへSEO情報を保存します。新規記事では検索向けタイトルと検索結果の説明文、既存記事のリライトでは検索結果の説明文を保存します。": [
+        "Save SEO information to %s. For new articles, save the search title and search-result description; for existing-article rewrite, save the search-result description."
+      ],
+      "%sへ直接移動": [
+        "Go directly to %s"
+      ],
+      "%sを検出（Editorial Task Advisorの現在の有料生成経路とは別です）": [
+        "Detected %s (separate from Editorial Task Advisor’s current paid generation route)"
+      ],
+      "/ 100万tokens": [
+        "/ 1M tokens"
+      ],
+      "0と未取得を区別": [
+        "Distinguish zero from unavailable"
+      ],
+      "1,000円": [
+        "¥1,000"
+      ],
+      "1. このサイトについて": [
+        "1. About this site"
+      ],
+      "180日以上更新なし": [
+        "Not updated for 180+ days"
+      ],
+      "1件分の内部安全上限：": [
+        "Internal safety limit per item:"
+      ],
+      "1回に取得する詳細データ": [
+        "Detailed data per run"
+      ],
+      "1回の分析で候補として比較する検索語数の上限です。": [
+        "Maximum number of search queries compared as candidates in one analysis."
+      ],
+      "1回の原稿作成でAIがWeb検索できる回数の上限です。": [
+        "Maximum number of web searches AI can perform for one draft."
+      ],
+      "1回の原稿作成でAIが出力できる文章量の上限です。": [
+        "Maximum amount of text AI can output for one draft."
+      ],
+      "1日の流れ": [
+        "Daily workflow"
+      ],
+      "2. AIをつなぐ": [
+        "2. Connect AI"
+      ],
+      "2. 基本環境": [
+        "2. Basic environment"
+      ],
+      "2項目に整理": [
+        "2 settings"
+      ],
+      "3,000円": [
+        "¥3,000"
+      ],
+      "3. サイト分析の準備": [
+        "3. Prepare site analysis"
+      ],
+      "3. 確認用下書きの準備": [
+        "3. Prepare review drafts"
+      ],
+      "4. 判断材料を増やす": [
+        "4. Add decision signals"
+      ],
+      "4項目に整理": [
+        "4 settings"
+      ],
+      "5,000円": [
+        "¥5,000"
+      ],
+      "5. AI費用を決める": [
+        "5. Set AI budget"
+      ],
+      "5. 準備完了": [
+        "5. Setup complete"
+      ],
+      "6. 準備完了": [
+        "6. Setup complete"
+      ],
+      "<p>1. AI編集部が検索・アクセス・公開記事全体を確認します。<br>2. 今日の最優先タスクを1つ提案します。<br>3. 理由と判断に使ったデータを確認します。<br>4. 原稿を作る場合は人間が開始します。<br>5. 公開・差し替えも最後は人間が行います。</p>": [
+        "<p>1. The Editorial Task Advisor reviews search data, traffic, and all published articles.<br>2. It recommends one highest-priority task for today.<br>3. You review the reason and the data used for that decision.<br>4. If you want a draft, you start draft generation.<br>5. Publishing or replacing an article is always a human decision.</p>"
+      ],
+      "<p><strong>分析だけで記事は変わる？</strong><br>変わりません。</p><p><strong>毎日必ず記事を作る？</strong><br>作りません。根拠が弱い日は「作業なし」をおすすめします。手動では1件完了後に同じ日でも次の作業を開始できます。</p><p><strong>テーマ更新後は？</strong><br>通常は操作不要です。現在のテーマで安全に記事生成できるかを内部で再確認し、互換性を確認できない場合だけ有料生成を止めて対処方法を表示します。</p>": [
+        "<p><strong>Does analysis change an article?</strong><br>No.</p><p><strong>Does it create an article every day?</strong><br>No. When evidence is weak, it recommends “No work today.” After one task is completed manually, you can start another task on the same day.</p><p><strong>What happens after a theme update?</strong><br>Usually, no action is needed. The Editorial Task Advisor rechecks whether article generation is safe with the current theme and pauses paid generation only when compatibility cannot be confirmed, then shows what to do.</p>"
+      ],
+      "<p><strong>普段は「自動運営 → 今日」だけ見れば構いません。</strong> AI編集部がサイト全体を確認し、リライト、新規記事、今日は作業しない、から最優先を提案します。原稿を作るか、公開・差し替えるかは人間が決めます。</p>": [
+        "<p><strong>For everyday use, you only need “Auto Operations → Today.”</strong> The Editorial Task Advisor reviews the whole site and recommends the highest-priority option from rewrite, new article, or no work today. A human decides whether to generate a draft and whether to publish or replace content.</p>"
+      ],
+      "<p>AI編集部は毎日の提案だけで原稿作成を開始せず、公開・予約公開も行いません。既存記事のURL変更や削除もしません。あなたが原稿作成を開始した後も、料金が発生する処理は接続・予算・保存先・テーマ互換性などの事前確認を通過した場合だけ開始します。</p>": [
+        "<p>The Editorial Task Advisor does not start draft generation from its daily recommendation alone, and it does not publish or schedule posts. It also does not change URLs or delete existing articles. After you start draft generation, any action that can incur charges starts only after connection, budget, storage, theme compatibility, and other preflight checks pass.</p>"
+      ],
+      "A compatible WordPress MCP Adapter is required before preparing credentials.": [
+        "A compatible WordPress MCP Adapter is required before preparing credentials."
+      ],
+      "A safe MCP service account name could not be allocated.": [
+        "A safe MCP service account name could not be allocated."
+      ],
+      "Editorial Task Advisor": [
+        "Editorial Task Advisor"
+      ],
+      "Editorial Task Advisor MCP Reader": [
+        "Editorial Task Advisor MCP Reader"
+      ],
+      "AIOSEOやRank MathなどのSEOプラグインの代わりになりますか？": [
+        "Does this replace SEO plugins such as AIOSEO or Rank Math?"
+      ],
+      "AIがそう判断した根拠も確認できますか？": [
+        "Can I review the evidence behind that Editorial Task Advisor understanding?"
+      ],
+      "AIが公開記事へ直接書き込まないよう、確認用下書きを保存する作業ユーザーと権限を安全な状態にします。": [
+        "To keep AI from writing directly to published articles, set up a restricted work user and permissions so the review draft can be stored safely."
+      ],
+      "AIが分からないことはどう扱いますか？": [
+        "How does AI handle things it does not know?"
+      ],
+      "AIが意味を整理した情報です。運営者の事実には昇格させません。現在の確認画面では外部AI推定を使用していません。": [
+        "Information whose meaning has been organized by AI. It is not promoted to an operator-provided fact. This review screen currently does not use external AI inference."
+      ],
+      "AIが推測せず理解するための情報": [
+        "Information that helps AI understand without guessing"
+      ],
+      "AIが自動でしないこと": [
+        "What AI does not do automatically"
+      ],
+      "AIと人間の役割分担": [
+        "AI and human responsibilities"
+      ],
+      "AIと基本環境を確認": [
+        "Check AI and the basic environment"
+      ],
+      "AIによる整理・推定": [
+        "AI interpretation / inference"
+      ],
+      "AIによる整理・推定の扱い": [
+        "How AI interpretation and inference are handled"
+      ],
+      "AIの現在認識": [
+        "AI current understanding"
+      ],
+      "AIの理解が間違っていたら、どう直しますか？": [
+        "How do I correct the AI if its understanding is wrong?"
+      ],
+      "AIは下書きまで。公開はあなたが決めます。": [
+        "AI stops at the draft. You decide what gets published."
+      ],
+      "AIは現在、このサイトをどう理解している？": [
+        "How does AI currently understand this site?"
+      ],
+      "AIは私のサイトをどう理解していますか？": [
+        "How does AI understand my site?"
+      ],
+      "AIをつなぐ": [
+        "Connect AI"
+      ],
+      "AIを接続": [
+        "Connect AI"
+      ],
+      "AI・Google・記事エディターなどの接続状態": [
+        "Connection status for AI, Google, the article editor, and related components"
+      ],
+      "AI出力とサポートの責任範囲": [
+        "AI output and support responsibilities"
+      ],
+      "AI出力は不正確・不完全な場合があります。公開前の確認はユーザーが行い、必要な場合は適切な専門家の確認を受けてください。サポートはこのプラグインの導入・設定・機能・再現可能な不具合等を対象とし、第三者サービスの障害解消、OpenAIやGoogleの請求・アカウント管理、無関係なWordPress開発、生成内容の法務レビューを保証するサービスではありません。": [
+        "AI output can be inaccurate or incomplete. Review it before publication and seek appropriate professional review when needed. Support covers this plugin’s installation, setup, features, reproducible bugs, and product troubleshooting. It does not guarantee resolution of third-party service outages, management of OpenAI or Google billing/accounts, unrelated WordPress development, or legal review of generated content."
+      ],
+      "AI利用総額の緊急停止": [
+        "Emergency stop for total AI usage"
+      ],
+      "AI利用額を確認できません": [
+        "AI usage could not be checked"
+      ],
+      "AI利用額・予算": [
+        "AI usage & budget"
+      ],
+      "AI接続済み・Pro利用権の確認が必要": [
+        "AI connected; Pro entitlement needs review"
+      ],
+      "AI掲載を保証する特殊なschema・llms.txt・AI専用マークアップ": [
+        "Special schema, llms.txt, or AI-only markup claimed to guarantee AI placement"
+      ],
+      "AI料金情報": [
+        "AI pricing information"
+      ],
+      "AI料金情報の確認期限が過ぎています": [
+        "AI pricing information is out of date"
+      ],
+      "AI生成の設定": [
+        "AI generation settings"
+      ],
+      "AI生成の詳細設定": [
+        "Advanced AI generation settings"
+      ],
+      "AI編集部から個別指定せず、SEOプラグイン側の通常動作に任せます": [
+        "Editorial Task Advisor does not override this per article; use the SEO plugin’s normal behavior"
+      ],
+      "AI編集部がMCP専用に作成した低権限ユーザー名です。": [
+        "This is a low-privilege username created by Editorial Task Advisor specifically for MCP."
+      ],
+      "AI編集部がすること": [
+        "What the Editorial Task Advisor does"
+      ],
+      "AI編集部がサイト全体を確認し、リライト、新規記事、今日は作業しない、から最優先を提案します。原稿を作るか、公開・差し替えるかは人間が決めます。": [
+        "The Editorial Task Advisor reviews the whole site and recommends the highest-priority option from rewrite, new article, or no work today. A human decides whether to generate a draft and whether to publish or replace content."
+      ],
+      "AI編集部が作る専用の低権限ユーザー＋Application Password": [
+        "A dedicated low-privilege user created by Editorial Task Advisor + Application Password"
+      ],
+      "AI編集部が利用する外部サービスと、このWordPress内で自動連携している機能を確認できます。": [
+        "Review the external services used by Editorial Task Advisor and the features automatically integrated within this WordPress site."
+      ],
+      "AI編集部が外部サービスと通信する場面と、扱うデータの範囲をここで確認できます。利用していない連携や、人間が開始していない有料生成のために記事本文を外部へ送ることはありません。": [
+        "Here you can review when Editorial Task Advisor communicates with external services and what data may be handled. Article content is not sent externally for integrations you are not using or for paid generation that a human has not started."
+      ],
+      "AI編集部が自動では行わないこと": [
+        "What Editorial Task Advisor never does automatically"
+      ],
+      "AI編集部で接続確認": [
+        "Test the connection in Editorial Task Advisor"
+      ],
+      "AI編集部との役割分担": [
+        "Your role and the Editorial Task Advisor"
+      ],
+      "AI編集部に「このサイトは本来どうあるべきか」を伝える場所です。": [
+        "Tell Editorial Task Advisor what this site is meant to be."
+      ],
+      "AI編集部に知っておいてほしい編集ルール": [
+        "Editorial rules Editorial Task Advisor should know"
+      ],
+      "AI編集部の「今日」で現在の状態を確認し、必要なときにおすすめを更新できます。": [
+        "Check the current status in Editorial Task Advisor > Today, and refresh the recommendation when needed."
+      ],
+      "AI編集部の現在認識": [
+        "Editorial Task Advisor's current understanding"
+      ],
+      "AI編集部の画面切り替え": [
+        "Editorial Task Advisor navigation"
+      ],
+      "AI編集部はWordPress設定画面や通常ログへAPIキーを保存しません。": [
+        "Editorial Task Advisor does not store the API key in WordPress settings screens or normal logs."
+      ],
+      "AI編集部は、サイト運営支援のため、設定に応じて外部AIサービスへ記事作成に必要な情報を送信し、Google Search ConsoleおよびGoogle Analyticsから検索・アクセス指標を取得する場合があります。": [
+        "To support site operations, Editorial Task Advisor may send information needed for article creation to external AI services according to your settings, and may retrieve search and traffic metrics from Google Search Console and Google Analytics."
+      ],
+      "AI編集部はサイト分析とおすすめを行い、有料の原稿・画像生成は人間が開始します。生成結果は確認用の下書き・レビューで止まり、公開、予約公開、公開記事の差し替え、削除は人間だけが行います。理解が深くなっても、この権限境界は広がりません。": [
+        "Editorial Task Advisor analyzes the site and makes recommendations. Paid text and image generation starts only when a human initiates it. Generated work stops at a review draft; only a human can publish, schedule publication, replace a published article, or delete content. Deeper understanding does not expand these permissions."
+      ],
+      "AI編集部は公開記事から「現在の傾向」を読み取れますが、": [
+        "The Editorial Task Advisor can infer “current patterns” from published articles, but"
+      ],
+      "AI編集部は安全性と現在のAPI互換性を確認するため、v%s以上を必要とします。現在: %s": [
+        "Editorial Task Advisor requires v%s or later for safety and current API compatibility. Current: %s"
+      ],
+      "AI編集部は平文を保存しません。外部AIへ設定してからこの画面を離れてください。": [
+        "Editorial Task Advisor does not store it in plaintext. Configure it in your external AI before leaving this screen."
+      ],
+      "AI編集部は毎日の提案だけで原稿作成を開始せず、公開・予約公開も行いません。既存記事のURL変更や削除もしません。あなたが原稿作成を開始した後も、料金が発生する処理は接続・予算・保存先・テーマ互換性などの事前確認を通過した場合だけ開始します。": [
+        "The Editorial Task Advisor does not start draft generation from its daily recommendation alone, and it does not publish or schedule posts. It also does not change URLs or delete existing articles. After you start draft generation, any action that can incur charges starts only after connection, budget, storage, theme compatibility, and other preflight checks pass."
+      ],
+      "AI編集部内を検索": [
+        "Search Editorial Task Advisor"
+      ],
+      "AI編集部専用APIキーを作成": [
+        "Create a dedicated API key for Editorial Task Advisor"
+      ],
+      "AI編集部｜今日のおすすめタスク": [
+        "Editorial Task Advisor | Today's recommended task"
+      ],
+      "AI費用": [
+        "AI costs"
+      ],
+      "AI費用の上限を決める": [
+        "Set an AI cost limit"
+      ],
+      "AI費用を決める": [
+        "Choose your AI budget"
+      ],
+      "AI費用を設定": [
+        "Configure AI costs"
+      ],
+      "AI費用画面で管理者が明示的に有効化した場合だけ、欧州中央銀行（ECB）の公開Data Portal APIからUSD/JPY参考為替レートを取得します。初期状態はOFFで、取得値は表示用の参考換算にだけ使います。": [
+        "Only when an administrator explicitly enables it on the AI Costs screen, the plugin retrieves a reference USD/JPY exchange rate from the European Central Bank (ECB) public Data Portal API. It is OFF by default, and the retrieved rate is used only for display-only reference conversion."
+      ],
+      "APIキー、Application Password、メールアドレスなどの個人情報・秘密情報が写っている画像は削除してください。AI編集部は画像内の秘密情報を自動判定しません。": [
+        "Remove images that show personal or secret information such as API keys, Application Passwords, or email addresses. Editorial Task Advisor does not automatically detect secrets inside images."
+      ],
+      "APIキーそのものを通常画面・AI編集部のログへ表示しません。WordPress標準Connectorsの認証情報はWordPress側で管理します。": [
+        "API keys are not shown in normal screens or Editorial Task Advisor logs. Credentials for WordPress standard Connectors are managed by WordPress."
+      ],
+      "API料金": [
+        "API costs"
+      ],
+      "Analyticsは未接続です。接続すると公開後の閲覧状況も判断材料に加わります。": [
+        "Analytics is not connected. Connect it to include post-publication traffic in the decision data."
+      ],
+      "Application Passwordをコピー": [
+        "Copy Application Password"
+      ],
+      "CSVを再送せず、技術情報のDB診断で取込履歴の状態を確認してください。問題の解消を確認してから取り込んでください。": [
+        "Do not resubmit the CSV. Review the import history using the database checks in Diagnostics. Import again only after the issue is resolved."
+      ],
+      "ChatGPT・Perplexity・Copilotの引用監視": [
+        "Citation monitoring for ChatGPT, Perplexity, or Copilot"
+      ],
+      "Check AI costs": [
+        "Check AI costs"
+      ],
+      "Check AI generation settings": [
+        "Check AI generation settings"
+      ],
+      "Check Importer": [
+        "Check Importer"
+      ],
+      "Check Integrations": [
+        "Check Integrations"
+      ],
+      "Check settings": [
+        "Check settings"
+      ],
+      "Check setup": [
+        "Check setup"
+      ],
+      "Enable the read-only MCP connection before preparing credentials.": [
+        "Enable the read-only MCP connection before preparing credentials."
+      ],
+      "Engineering受入版です。": [
+        "Engineering acceptance build."
+      ],
+      "Engineering受入用の原稿・画像生成に必要": [
+        "Required for Engineering acceptance of draft and image generation"
+      ],
+      "Engineering受入用・記事生成AIを利用可能": [
+        "Engineering acceptance: article-generation AI available"
+      ],
+      "English": [
+        "English"
+      ],
+      "Explain editorial recommendation": [
+        "Explain editorial recommendation"
+      ],
+      "管理者が不具合を報告すると、diagnostics.aieditorialdesk.com にプラグインの版、接続状態、安全設定と、管理者が追加したメモや画像を送ります。自動で作成する診断情報には記事本文や認証情報を含めません。受付番号が返り、診断本文は暗号化して保存し、初期設定では90日を過ぎると削除処理の対象になります。": [
+        "When an administrator reports a problem, the plugin sends its version, connection status, safety settings, and any note or images the administrator adds to diagnostics.aieditorialdesk.com. The generated diagnostic snapshot excludes article content and credentials. The service returns a receipt ID and stores the report encrypted. By default, the report becomes eligible for deletion after 90 days."
+      ],
+      "管理者が不具合報告画面から送信すると、diagnostics.aieditorialdesk.com に診断情報、入力した症状メモ、選んだ画像が送られます。自動で作成する診断情報はバージョン、接続状態、安全設定などに限り、記事本文、APIキー、Googleトークン、メールアドレス、秘密鍵、WordPress管理者パスワードを含みません。サービスは受付番号を返し、診断本文を暗号化して保存します。初期設定では90日を過ぎると削除処理の対象になります。送信元IDと署名用情報はこのサイトのデータベースに保存します。": [
+        "When an administrator sends a support report, the plugin sends diagnostic information and any note or images they added to diagnostics.aieditorialdesk.com. The generated snapshot contains information such as versions, connection status, and safety settings. It excludes article content, API keys, Google tokens, email addresses, private keys, and WordPress administrator passwords. The service returns a receipt ID and stores the report encrypted. By default, the report becomes eligible for deletion after 90 days. The site database stores the installation ID and signing information."
+      ],
+      "Freemiusとの通信・ライセンス管理": [
+        "Freemius communication and license management"
+      ],
+      "Freemiusの購入画面へ進む": [
+        "Continue to the Freemius checkout"
+      ],
+      "FreeからProへ移っても、原稿作成開始と公開・差し替えの最終判断を人間に残す安全境界は変わりません。": [
+        "Moving from Free to Pro does not change the safety boundary: a human still starts draft creation and makes the final decision to publish or replace content."
+      ],
+      "Freeでは、サイト分析と「今日のおすすめ」をそのまま使えます。": [
+        "Free includes site analysis and Today’s Recommendations as-is."
+      ],
+      "Freeでは、毎日のおすすめ更新と基本設定を管理します。Google接続は任意です。原稿生成用のAI・費用設定はProコードに含まれます。": [
+        "Free manages daily recommendation refreshes and basic settings. Google connections are optional. AI and cost settings for draft generation are included in Pro code."
+      ],
+      "Freeでは記事生成AIの接続は不要です。WordPress環境と保存データを確認できれば、サイト分析を開始できます。": [
+        "Free does not require an article-generation AI connection. Once the WordPress environment and stored data are verified, site analysis can begin."
+      ],
+      "FreeでもOpenAIの接続が必要ですか？": [
+        "Does the Free version require an OpenAI connection?"
+      ],
+      "Freeの機能に加え、あなたが開始した時だけ、リライト・新規記事・画像などの確認用原稿生成を進めます。": [
+        "In addition to Free features, Pro generates review drafts for rewrite work, new articles, images, and related tasks only when you start the process."
+      ],
+      "GA4が空レポート理由を返したため、判断の信頼度を下げています。": [
+        "GA4 reported a reason for an empty report, so confidence in this decision is reduced."
+      ],
+      "GA4のアフィリエイト外部リンク送客シグナルを取得できなかったため、収益判断を弱めています。": [
+        "Affiliate outbound-click signals could not be retrieved from GA4, so the revenue assessment is given less weight."
+      ],
+      "GA4のアフィリエイト送客レポートに品質警告があるため、収益判断の信頼度を下げています。": [
+        "Quality warnings in the GA4 affiliate outbound-click report lower confidence in the revenue assessment."
+      ],
+      "GPT Image 2 ／ 品質": [
+        "GPT Image 2 / Quality"
+      ],
+      "Get Editorial Task Advisor health": [
+        "Get Editorial Task Advisor health"
+      ],
+      "Get AI budget status": [
+        "Get AI budget status"
+      ],
+      "Get Google signals": [
+        "Get Google signals"
+      ],
+      "Get editorial status": [
+        "Get editorial status"
+      ],
+      "Get post evidence": [
+        "Get post evidence"
+      ],
+      "Get recent editorial activity": [
+        "Get recent editorial activity"
+      ],
+      "Get review queue": [
+        "Get review queue"
+      ],
+      "Get today editorial task": [
+        "Get today editorial task"
+      ],
+      "Google Analyticsのアクセス指標": [
+        "Google Analytics traffic metrics"
+      ],
+      "Google Search Centralなど、公式一次情報の原則です。": [
+        "Principles from official primary sources such as Google Search Central."
+      ],
+      "Google Search Centralの公式ガイドを見る": [
+        "View the official Google Search Central guide"
+      ],
+      "Google Search Centralの最新公式ガイドを説明上の基準にします。": [
+        "The latest official Google Search Central guidance is used as the reference for this explanation."
+      ],
+      "Google プライバシー": [
+        "Google Privacy Policy"
+      ],
+      "Google プライバシーポリシー": [
+        "Google Privacy Policy"
+      ],
+      "Google 利用規約": [
+        "Google Terms of Service"
+      ],
+      "Googleから取得するもの": [
+        "Data retrieved from Google"
+      ],
+      "Googleと接続": [
+        "Connect Google"
+      ],
+      "Googleの生成AI検索でも通常のSEOの基礎を分断せず、読者に役立つ固有の内容、クロール・インデックス可能性、内部リンク、ページ体験、Search Console等の確認できる根拠を使います。": [
+        "For Google generative AI search, the product keeps foundational SEO together with verifiable evidence such as distinctive reader-helpful content, crawlability and indexability, internal links, page experience, and Search Console data."
+      ],
+      "Googleへの接続を確認": [
+        "Test Google connection"
+      ],
+      "Googleを接続": [
+        "Connect Google"
+      ],
+      "Googleアカウントで接続するための準備": [
+        "Prepare to connect a Google account"
+      ],
+      "Googleアカウントで読取接続済み": [
+        "Connected read-only with a Google account"
+      ],
+      "Googleアクセス解析": [
+        "Google Analytics"
+      ],
+      "GoogleサービスアカウントJSONをサーバー側定数または環境変数で設定してください。": [
+        "Configure the Google service account JSON using a server-side constant or environment variable."
+      ],
+      "Googleデータの待機期間": [
+        "Google data delay window"
+      ],
+      "Googleデータを設定": [
+        "Configure Google data"
+      ],
+      "Google側への負荷を分散するため、1回の定期処理で詳しく取得する日数を制限します。": [
+        "To spread load on Google, this limits how many days of detailed data are fetched in each scheduled run."
+      ],
+      "Google内部の非公開ランキング指標": [
+        "Non-public internal Google ranking metrics"
+      ],
+      "Google接続はありますが、サイト全体の比較分析はまだ準備できていません。分析を更新すると表示します。": [
+        "Google is connected, but the site-wide comparison analysis is not ready yet. Refresh the analysis to display it."
+      ],
+      "Google接続を直す": [
+        "Fix Google connection"
+      ],
+      "Google接続を解除": [
+        "Disconnect Google"
+      ],
+      "Google検索": [
+        "Google Search"
+      ],
+      "Google検索の日次詳細データに品質警告があります。": [
+        "There is a data-quality warning in the daily Google Search details."
+      ],
+      "Google検索の検索語詳細に取得上限があります。": [
+        "Google Search query details have a retrieval limit."
+      ],
+      "Google検索の生成AI機能でもSEOの基礎は引き続き重要で、独自のAI専用ハックや特別なschemaは前提にしない。": [
+        "Core SEO practices remain important for generative AI features in Google Search; no proprietary AI-only hacks or special schema are assumed."
+      ],
+      "Google検索の記事別データが取得上限に達しています。": [
+        "Google Search per-article data has reached the retrieval limit."
+      ],
+      "Google検索・AI検索の公式原則": [
+        "Official principles for Google Search and AI search"
+      ],
+      "Google検索・アクセス": [
+        "Google Search & traffic"
+      ],
+      "Google検索・アクセスの設定": [
+        "Google search & traffic settings"
+      ],
+      "Google設定へ移動": [
+        "Go to Google settings"
+      ],
+      "Google設定を保存": [
+        "Save Google settings"
+      ],
+      "Google連携では何を読み取りますか？": [
+        "What does the Google integration read?"
+      ],
+      "Google連携は必須ですか？": [
+        "Is Google integration required?"
+      ],
+      "Importer safety mode does not modify data or activation state in the source plugin, or article content. An import that cannot be confirmed is stopped on the Editorial Task Advisor side.": [
+        "Importer safety mode does not modify data or activation state in the source plugin, or article content. An import that cannot be confirmed is stopped on the Editorial Task Advisor side."
+      ],
+      "Importerの取込履歴を確認できないため、Previewの保存を停止しました。Diagnosticsでデータベースの状態を確認してください。": [
+        "The Importer Preview was not saved because the import history could not be verified. Review the database status in Diagnostics."
+      ],
+      "List rewrite candidates": [
+        "List rewrite candidates"
+      ],
+      "MCP Adapter": [
+        "MCP Adapter"
+      ],
+      "MCP Adapterの更新が必要です。": [
+        "MCP Adapter needs to be updated."
+      ],
+      "MCP URLをコピー": [
+        "Copy MCP URL"
+      ],
+      "MCP diagnostics technical 技術": [
+        "MCP diagnostics technical"
+      ],
+      "MCP 外部AI AI連携": [
+        "MCP external AI integration"
+      ],
+      "MCP 接続設定 Application Password": [
+        "MCP connection settings Application Password"
+      ],
+      "MCPの接続準備を完了できず、設定をOFFに戻せたか確認できません。再実行せず、接続設定とユーザーの現在状態を確認してください。": [
+        "MCP connection setup could not be completed, and restoring the OFF setting could not be verified. Do not retry. Review the current connection settings and user state."
+      ],
+      "MCPサーバーはOFFです。接続用のApplication Passwordが残っている可能性があるため、WordPressのユーザー画面で確認してください。": [
+        "The MCP server is OFF. Managed Application Passwords may remain. Review them in the WordPress Users screen."
+      ],
+      "MCPサーバーはOFFにしましたが、接続用の認証情報をすべて失効できたか確認できません。サイト管理者にApplication Passwordを確認してもらってください。": [
+        "The MCP server is OFF, but revocation of all managed credentials could not be verified. Ask a site administrator to review the Application Passwords."
+      ],
+      "MCPサーバー準備済み・接続待ち": [
+        "MCP server ready; waiting for connection"
+      ],
+      "MCPユーザー名": [
+        "MCP username"
+      ],
+      "MCPユーザー名ではありません。": [
+        "This is not the MCP username."
+      ],
+      "MCPユーザー名をコピー": [
+        "Copy MCP username"
+      ],
+      "MCP対応の外部AIから、今日のおすすめ・判断材料・レビュー状況など、許可した情報だけを読み取り参照できるようにします。": [
+        "Allow MCP-compatible external AI to read only approved information such as today’s recommendation, decision signals, and review status."
+      ],
+      "MCP専用ユーザーの認証用パスワードです。外部AIへ設定後は安全な場所で扱ってください。": [
+        "This is the authentication password for the dedicated MCP user. Handle it securely after configuring it in your external AI."
+      ],
+      "MCP技術情報": [
+        "MCP technical details"
+      ],
+      "MCP接続の保存状態と権限を確認する": [
+        "Review MCP permissions and saved state"
+      ],
+      "MCP接続情報を準備・再発行": [
+        "Prepare or reissue MCP connection information"
+      ],
+      "MCP接続準備を完了できません。ロール・ユーザー・認証情報が変更済みの可能性があります。同じ操作を繰り返さず、サイト管理者に権限と現在の保存状態を確認してもらってください。": [
+        "MCP connection setup could not be completed. The role, account or credentials may already have changed. Do not repeat setup. Ask a site administrator to review permissions and the current saved state."
+      ],
+      "MCP接続用ユーザーと認証情報を管理する権限がありません。サイト管理者にユーザーとApplication Passwordの権限を確認してください。": [
+        "You do not have permission to manage the MCP account and its credentials. Ask a site administrator to check your user and Application Password permissions."
+      ],
+      "MCP接続用ユーザーまたは認証情報を安全に確認できません。同じ操作を繰り返さず、WordPressのユーザーと認証情報を確認してください。": [
+        "The MCP account or credentials could not be verified safely. Do not repeat this action. Review the current WordPress user and credentials."
+      ],
+      "MCP接続用ユーザーを作成しましたが、接続準備を完了できません。ユーザーは削除していません。同じ操作を繰り返さず、サイト管理者に権限とWordPressのユーザー・Application Passwordの現在状態を確認してもらってください。": [
+        "The MCP account was created, but connection setup could not be completed. The account has been retained. Do not repeat setup. Ask a site administrator to review permissions and the current WordPress user and Application Passwords."
+      ],
+      "MCP接続用ロールを管理する権限がありません。サイト管理者にユーザー権限を確認してください。": [
+        "You do not have permission to manage the MCP reader role. Ask a site administrator to check your user management permissions."
+      ],
+      "MCP設定": [
+        "MCP settings"
+      ],
+      "MCP設定の場所：": [
+        "MCP settings location:"
+      ],
+      "MCP設定を保存": [
+        "Save MCP settings"
+      ],
+      "MCP設定を保存して読み戻し確認できません。設定の現在状態を確認し、同じ操作を繰り返さないでください。": [
+        "The saved MCP settings could not be verified. Review the current settings and do not repeat this action."
+      ],
+      "MCP設定を見る": [
+        "View MCP settings"
+      ],
+      "MCP認証方法": [
+        "MCP authentication method"
+      ],
+      "MCP連携を使う場合は、WordPress公式MCP Adapterをインストールして有効化してください。このプラグイン単体では外部AI向けのMCP接続を開きません。": [
+        "To use MCP integration, install and activate the official WordPress MCP Adapter. This plugin alone does not expose an MCP connection to external AI."
+      ],
+      "MCP（外部AIと機能をつなぐ共通方式）": [
+        "MCP (a common way to connect external AI with capabilities)"
+      ],
+      "OAuth用のクライアントID・シークレットは配布ZIPへ埋め込みません。サーバー側で設定すると「Googleと接続」を利用できます。現在のサービスアカウント方式も引き続き利用できます。": [
+        "OAuth client IDs and secrets are not embedded in the distribution ZIP. Configure them on the server to enable “Connect Google.” The existing service-account method remains available."
+      ],
+      "OFFにすると、AI編集部が発行したMCP用Application Passwordも失効させます。": [
+        "Turning this OFF also revokes MCP Application Passwords issued by Editorial Task Advisor."
+      ],
+      "ONにすると、ここまで自動で行います": [
+        "When enabled, automation runs through this point"
+      ],
+      "ON（読み取り専用）": [
+        "ON (read-only)"
+      ],
+      "Open AI Costs, review the budget and pricing status, and retry only after the warning is resolved.": [
+        "Open AI Costs, review the budget and pricing status, and retry only after the warning is resolved."
+      ],
+      "Open AI generation settings and review the safety checks. Retry only after the warning is resolved.": [
+        "Open AI generation settings and review the safety checks. Retry only after the warning is resolved."
+      ],
+      "Open Compare and review the current source article and review draft before deciding whether to continue.": [
+        "Open Compare and review the current source article and review draft before deciding whether to continue."
+      ],
+      "Open History and review the stopped process and its current state. Restart only when the screen provides a safe restart action.": [
+        "Open History and review the stopped process and its current state. Restart only when the screen provides a safe restart action."
+      ],
+      "Open Importer and review its current Preview, batch, and validation state. Do not repeat an import or rollback until the state is confirmed.": [
+        "Open Importer and review its current Preview, batch, and validation state. Do not repeat an import or rollback until the state is confirmed."
+      ],
+      "Open Integrations and confirm the relevant connection and authentication state before retrying.": [
+        "Open Integrations and confirm the relevant connection and authentication state before retrying."
+      ],
+      "Open New Article, review the stopped state and required settings, and start again only after the issue is resolved.": [
+        "Open New Article, review the stopped state and required settings, and start again only after the issue is resolved."
+      ],
+      "Open Settings, review the indicated values, save any required changes, and retry only after the warning is resolved.": [
+        "Open Settings, review the indicated values, save any required changes, and retry only after the warning is resolved."
+      ],
+      "Open Setup and complete the item marked as requiring attention before retrying.": [
+        "Open Setup and complete the item marked as requiring attention before retrying."
+      ],
+      "Open Technical Information and review the current diagnostics. Do not repeat the same action until the issue is resolved.": [
+        "Open Technical Information and review the current diagnostics. Do not repeat the same action until the issue is resolved."
+      ],
+      "Open Today and refresh the current site state. This does not publish or replace article content.": [
+        "Open Today and refresh the current site state. This does not publish or replace article content."
+      ],
+      "OpenAI API Platformで、このサイト用に使うProjectを開きます。": [
+        "Open the Project you use for this site in the OpenAI API Platform."
+      ],
+      "OpenAI APIキー、Googleトークン、秘密鍵": [
+        "OpenAI API keys, Google tokens, and private keys"
+      ],
+      "OpenAI APIキーを用意する手順": [
+        "How to prepare an OpenAI API key"
+      ],
+      "OpenAI プライバシー": [
+        "OpenAI Privacy Policy"
+      ],
+      "OpenAI 料金": [
+        "OpenAI pricing"
+      ],
+      "OpenAIでAI編集部用のプロジェクトを用意": [
+        "Create an OpenAI project for Editorial Task Advisor"
+      ],
+      "OpenAIのAPIキー管理画面を開く ↗": [
+        "Open the OpenAI API key management page ↗"
+      ],
+      "OpenAIへの接続を確認": [
+        "Check the OpenAI connection"
+      ],
+      "OpenAIへの課金対象POSTの送信開始後に追加の通信処理を停止しました。課金結果を確定できないため、自動再試行せずDiagnosticsとProviderの利用履歴を確認してください。": [
+        "Further communication was stopped after the paid OpenAI POST began. The charge outcome is uncertain. Do not retry automatically; check Diagnostics and the Provider usage history."
+      ],
+      "OpenAIへ送るものと公式情報": [
+        "Data sent to OpenAI and official information"
+      ],
+      "OpenAI公式のAPIキー案内を見る ↗": [
+        "View OpenAI’s official API key guide ↗"
+      ],
+      "OpenAI（Editorial Task Advisorの既存Provider経路）": [
+        "OpenAI (Editorial Task Advisor’s existing provider route)"
+      ],
+      "PNG / JPEG / WebP、最大3枚、1枚2MBまで": [
+        "PNG / JPEG / WebP, up to 3 images, 2 MB per image"
+      ],
+      "POSTリクエストだけを受け付けます。": [
+        "Only POST requests are accepted."
+      ],
+      "Previewを繰り返し保存せず、技術情報のDB診断で取込履歴の状態を確認してください。問題の解消を確認してからPreviewを実行してください。": [
+        "Do not repeatedly save the Preview. Review the import history using the database checks in Diagnostics. Run Preview again only after the issue is resolved."
+      ],
+      "Projectの「API Keys」で「Create new secret key」を選び、専用キーを作成します。": [
+        "Under “API Keys” in the Project, choose “Create new secret key” and create a dedicated key."
+      ],
+      "Proで人間が原稿・画像生成やWeb調査を開始した場合、処理に必要な記事情報、編集指示、検索文脈、画像データ等をOpenAIへ送る場合があります。Freeのサイト分析・おすすめ表示だけを理由にOpenAIへ記事本文を送信しません。": [
+        "When a human starts draft or image generation or web research in Pro, the plugin may send the article information, editorial instructions, search context, image data, and other information required for processing to OpenAI. It does not send article content to OpenAI solely because Free site analysis or recommendations are being displayed."
+      ],
+      "Proで人間が原稿・画像生成を開始した場合、処理に必要な対象記事、編集プロファイル、入力タイトル、今回の指示、調査に必要な文脈などを設定したAIサービスへ送る場合があります。APIキーの中身やWordPress管理者パスワードを記事生成データとして送る設計ではありません。": [
+        "When a human starts draft or image generation in Pro, the plugin may send the target article, editorial profile, entered title, current instructions, research context, and other information required for processing to the configured AI service. API key contents and WordPress administrator passwords are not designed to be sent as article-generation data."
+      ],
+      "Proで人間が原稿・画像生成を開始した後に使うAI接続と、現在の生成経路を確認します。WordPress標準AI基盤は将来境界として別に検出します。": [
+        "Review the AI connection used after a human starts draft or image generation in Pro, and see the current generation route. The WordPress standard AI platform is detected separately as a future boundary."
+      ],
+      "Proで参考ファイルを添付した場合、この機能は原本ファイルを恒久保存しません。一方、ファイル名・サイズ・SHA-256と安全上限内で抽出した文字情報は、再現性と確認のため対象Runの履歴としてWordPressデータベースへ保存され、現在の版では自動削除されません。明白な秘密鍵・APIキー・認証情報らしいファイル名や文字列は保存前にfail-closedで拒否しますが、秘密情報検出が完全であることは保証できません。人間が該当する有料原稿生成を開始した場合、保存済みの抽出内容が生成入力の一部として外部AIへ送信されることがあります。不要な機密情報・個人情報を含むファイルは添付しないでください。": [
+        "When you attach reference files in Pro, the plugin does not retain the original files permanently. However, the file name, size, SHA-256 fingerprint, and text extracted within safety limits are stored in the WordPress database as part of the Run history for reproducibility and review, and the current version does not delete that snapshot automatically. File names or text that clearly resemble private keys, API keys, or authentication credentials are rejected fail-closed before storage, but secret detection is not guaranteed to catch every sensitive value. If a human explicitly starts the related paid draft generation, the stored extracted content may be sent to the external AI service as part of the generation input. Do not attach files containing unnecessary confidential or personal information."
+      ],
+      "Proで記事生成AIを利用可能": [
+        "Article-generation AI available in Pro"
+      ],
+      "ProのAI費用画面で管理者が明示的にONにした場合だけ、ECB Data Portalの公開APIからUSD/JPYの参考為替レートを取得します。初期状態はOFFです。取得値は日本円表示の参考換算に使い、AI費用の安全判定そのものはUSDで行います。": [
+        "Only when an administrator explicitly enables it on the Pro AI Costs screen does the plugin retrieve a reference USD/JPY exchange rate from the public ECB Data Portal API. It is OFF by default. The retrieved rate is used only for reference conversion to Japanese yen; AI cost safety checks themselves are performed in USD."
+      ],
+      "Proのライセンスが切れると記事や設定は消えますか？": [
+        "If my Pro license expires, will my articles or settings be deleted?"
+      ],
+      "Proを利用中です。": [
+        "Pro is active."
+      ],
+      "Proコードはありますが、有効な利用権を確認できません。": [
+        "Pro code is present, but a valid entitlement could not be confirmed."
+      ],
+      "Pro原稿・画像生成に必要": [
+        "Required for Pro draft and image generation"
+      ],
+      "Pro失効": [
+        "Pro expiration"
+      ],
+      "Read-only editorial status provided by the Editorial Task Advisor.": [
+        "Read-only editorial status provided by the Editorial Task Advisor."
+      ],
+      "Refresh Today": [
+        "Refresh Today"
+      ],
+      "Returns a sanitized local health snapshot without secrets, content bodies, or network requests.": [
+        "Returns a sanitized local health snapshot without secrets, content bodies, or network requests."
+      ],
+      "Returns bounded recent Run state without exposing prompts, credentials, article bodies, or raw logs.": [
+        "Returns bounded recent Run state without exposing prompts, credentials, article bodies, or raw logs."
+      ],
+      "Returns bounded review-waiting work that requires a human editorial decision.": [
+        "Returns bounded review-waiting work that requires a human editorial decision."
+      ],
+      "Returns current editorial recommendation and review counts without changing the site.": [
+        "Returns current editorial recommendation and review counts without changing the site."
+      ],
+      "Returns current monthly AI budget status without changing the site.": [
+        "Returns current monthly AI budget status without changing the site."
+      ],
+      "Returns saved Search Console and Analytics signals for one post; it does not contact Google.": [
+        "Returns saved Search Console and Analytics signals for one post; it does not contact Google."
+      ],
+      "Returns saved rewrite candidates from the latest editorial decision snapshot without creating a Run.": [
+        "Returns saved rewrite candidates from the latest editorial decision snapshot without creating a Run."
+      ],
+      "Returns the saved evidence behind the current editorial decision for one post.": [
+        "Returns the saved evidence behind the current editorial decision for one post."
+      ],
+      "Returns the saved explanation for one recommendation instead of asking an external AI to invent a reason.": [
+        "Returns the saved explanation for one recommendation instead of asking an external AI to invent a reason."
+      ],
+      "Returns today’s saved editorial recommendation and its human-control state without starting any work.": [
+        "Returns today’s saved editorial recommendation and its human-control state without starting any work."
+      ],
+      "Review the current source article before starting the rewrite again.": [
+        "Review the current source article before starting the rewrite again."
+      ],
+      "Review the current state and resolve the displayed checks before retrying.": [
+        "Review the current state and resolve the displayed checks before retrying."
+      ],
+      "Review the new article": [
+        "Review the new article"
+      ],
+      "Review the rewrite": [
+        "Review the rewrite"
+      ],
+      "Review the source article and review draft": [
+        "Review the source article and review draft"
+      ],
+      "Review the stopped process": [
+        "Review the stopped process"
+      ],
+      "Review this issue": [
+        "Review this issue"
+      ],
+      "SEOとGoogleのAI検索では、何を使っている？": [
+        "What evidence is used for SEO and Google AI search?"
+      ],
+      "SEOやGoogleのAI検索にも対応していますか？": [
+        "Does it also support SEO and Google AI search?"
+      ],
+      "SEOプラグインを検出しましたが、AI編集部からSEO情報を書き込む連携はまだ対応していません。記事本文はWordPress標準の範囲で安全に作成できます。": [
+        "An SEO plugin was detected, but Editorial Task Advisor does not yet support writing SEO information to it. Article content can still be created safely using standard WordPress behavior."
+      ],
+      "SEOプラグイン未検出（操作不要）": [
+        "No SEO plugin detected (no action needed)"
+      ],
+      "SEO・GoogleのAI検索": [
+        "SEO and Google AI search"
+      ],
+      "SEO・GoogleのAI検索への姿勢": [
+        "Approach to SEO and Google AI search"
+      ],
+      "SEO情報の保存先": [
+        "SEO information destination"
+      ],
+      "STEP 1 ／ 推奨": [
+        "STEP 1 / Recommended"
+      ],
+      "SWELL / WordPress標準エディター": [
+        "SWELL / WordPress standard editor"
+      ],
+      "Search Console": [
+        "Search Console"
+      ],
+      "Search Console / Analyticsは任意です。接続しなくても利用でき、接続すると実際の検索・アクセス実績を判断材料へ追加できます。": [
+        "Search Console / Analytics is optional. You can use the product without connecting it; connecting adds actual search and traffic performance to the evidence used for decisions."
+      ],
+      "Search Console / Analyticsを接続すると、検索・アクセス実績も同じ画面の判断材料に加わります。": [
+        "Connect Search Console / Analytics to include search and traffic performance in the same decision view."
+      ],
+      "Search Console / Analyticsを設定": [
+        "Configure Search Console / Analytics"
+      ],
+      "Search ConsoleのGenerative AI performance reportは一部サイトへ段階提供されていますが、このプラグインは現時点で専用レポートをAPI取得して分離表示しません。通常のSearch Console検索データを既存SEO判断に使用します。": [
+        "The Search Console Generative AI performance report is being rolled out to a subset of sites. This plugin does not currently retrieve or display that dedicated report separately through the API; standard Search Console search data remains part of existing SEO decisions."
+      ],
+      "Search ConsoleのGenerative AI専用レポートをAPIで分離取得したデータ": [
+        "Data retrieved separately by API from the dedicated Search Console Generative AI report"
+      ],
+      "Search Consoleのページ別保存データを分析対象記事について集計しています。Search Console本体のプロパティ全体値と完全一致するとは限りません。": [
+        "This aggregates saved per-page Search Console data for the analyzed articles. It may not exactly match the property-wide totals shown in Search Console."
+      ],
+      "Search Consoleの検索データから、既存記事では十分に扱えていないテーマ候補を探す基準です。通常は標準値のままで構いません。": [
+        "This threshold uses Search Console query data to find topic candidates that existing articles do not cover well enough. The default is usually fine."
+      ],
+      "Search Consoleの検索指標": [
+        "Search Console search metrics"
+      ],
+      "Search Consoleの生成AIレポートも使いますか？": [
+        "Does it also use the Search Console Generative AI report?"
+      ],
+      "Search Consoleの表示回数・クリック・CTR・平均掲載順位などと、Google Analyticsの取得済みアクセス指標を編集判断に使います。読み取り用途であり、AI編集部からGoogle側の検索順位やAnalyticsデータを書き換える機能はありません。": [
+        "Search Console metrics such as impressions, clicks, CTR, and average position, together with retrieved Google Analytics traffic metrics, can be used for editorial decisions. The connection is read-only; Editorial Task Advisor does not change Google rankings or Analytics data."
+      ],
+      "Search Consoleは未接続です。接続すると検索表示・クリックも判断材料に加わります。": [
+        "Search Console is not connected. Connect it to include search impressions and clicks in the decision data."
+      ],
+      "Search ConsoleやAnalyticsなど、接続済みサービスから取得した実測値です。": [
+        "Measured data retrieved from connected services such as Search Console and Analytics."
+      ],
+      "Search Consoleクエリ取得に警告があるため、判断の信頼度を下げています。": [
+        "A warning while retrieving Search Console queries lowers confidence in this decision."
+      ],
+      "Search Console・Google Analytics・公開記事全体・サイト内部の状態": [
+        "Search Console, Google Analytics, all published articles, and internal site status"
+      ],
+      "The MCP service account could not be verified after creation.": [
+        "The MCP service account could not be verified after creation."
+      ],
+      "The MCP service account could not be verified after saving.": [
+        "The MCP service account could not be verified after saving."
+      ],
+      "The read-only MCP connection is disabled.": [
+        "The read-only MCP connection is disabled."
+      ],
+      "The read-only MCP role could not be created safely.": [
+        "The read-only MCP role could not be created safely."
+      ],
+      "The read-only MCP role could not be verified after saving.": [
+        "The read-only MCP role could not be verified after saving."
+      ],
+      "The recorded failure detail has no verified English translation. Open Technical Information below to review the original detail.": [
+        "The recorded failure detail has no verified English translation. Open Technical Information below to review the original detail."
+      ],
+      "The requested Editorial Task Advisor data could not be read safely.": [
+        "The requested Editorial Task Advisor data could not be read safely."
+      ],
+      "This account cannot use the read-only Editorial Task Advisor MCP server.": [
+        "This account cannot use the read-only Editorial Task Advisor MCP server."
+      ],
+      "This process has been stopped for safety. Published articles are not changed, and any existing review draft is kept as-is.": [
+        "This process has been stopped for safety. Published articles are not changed, and any existing review draft is kept as-is."
+      ],
+      "URLではありません。": [
+        "This is not a URL."
+      ],
+      "URLの正規化設定": [
+        "Canonical URL settings"
+      ],
+      "View diagnostics": [
+        "View diagnostics"
+      ],
+      "We detected a condition that prevents this process from continuing.": [
+        "We detected a condition that prevents this process from continuing."
+      ],
+      "Web検索:": [
+        "Web searches:"
+      ],
+      "Web調査の上限": [
+        "Web research limits"
+      ],
+      "WordPress / サイト観測": [
+        "WordPress / site observation"
+      ],
+      "WordPress Application Passwords are not available in this environment.": [
+        "WordPress Application Passwords are not available in this environment."
+      ],
+      "WordPress MCP Adapter Adapter": [
+        "WordPress MCP Adapter"
+      ],
+      "WordPress MCP Adapterが見つかりません。": [
+        "WordPress MCP Adapter was not found."
+      ],
+      "WordPress MCP Adapterのインストール手順を見る": [
+        "View WordPress MCP Adapter installation steps"
+      ],
+      "WordPress MCP Adapterを見る": [
+        "View WordPress MCP Adapter"
+      ],
+      "WordPress did not return the new Application Password.": [
+        "WordPress did not return the new Application Password."
+      ],
+      "WordPressから読み取った公開記事": [
+        "Published posts read from WordPress"
+      ],
+      "WordPressの更新を確認": [
+        "Check for WordPress updates"
+      ],
+      "WordPressの標準機能を使って、設定した時刻以降に自動でサイトを確認します。定期実行が停止・制限されている環境では、「履歴・保守」に確認方法を表示します。": [
+        "Uses WordPress standard scheduling to check the site automatically after the configured time. If scheduled execution is stopped or restricted, “History & Maintenance” shows how to check it."
+      ],
+      "WordPressの設定に従う": [
+        "Follow WordPress setting"
+      ],
+      "WordPressサーバーからもURLへ接続して追加確認する": [
+        "Also connect to URLs from the WordPress server for an additional check"
+      ],
+      "WordPress側で登録を検出したAI": [
+        "AI providers detected as registered in WordPress"
+      ],
+      "WordPress公式 MCP解説": [
+        "Official WordPress MCP guide"
+      ],
+      "WordPress公式のMCP Adapter%1$sを使い、AI編集部が許可した読み取り情報だけを外部AIへ公開します。MCP連携%2$sにはWordPress 6.9以上とMCP Adapter v%3$s以上が必要です。": [
+        "Use the official WordPress MCP Adapter%1$s to expose only read-only information approved by Editorial Task Advisor to external AI. MCP integration%2$s requires WordPress 6.9 or later and MCP Adapter v%3$s or later."
+      ],
+      "WordPress公式のMCP Adapter%sを使い、AI編集部が許可した読み取り情報だけを外部AIへ公開します。MCP連携%sにはWordPress 6.9以上とMCP Adapter v%s以上が必要です。": [
+        "Use the official WordPress MCP Adapter%s to expose only read-only information approved by Editorial Task Advisor to external AI. MCP integration%s requires WordPress 6.9 or later and MCP Adapter v%s or later."
+      ],
+      "WordPress公式の配布ページ": [
+        "official WordPress release page"
+      ],
+      "WordPress内部データ": [
+        "WordPress internal data"
+      ],
+      "WordPress標準AIを検出・現在の記事生成AIは未接続": [
+        "WordPress standard AI detected; current article-generation AI is not connected"
+      ],
+      "WordPress標準AI基盤": [
+        "WordPress standard AI platform"
+      ],
+      "WordPress標準AI経由の生成": [
+        "Generation through WordPress standard AI"
+      ],
+      "WordPress標準で管理できる接続は標準画面を利用し、このプラグイン固有の接続だけここで管理します。": [
+        "Use the standard WordPress screens for connections WordPress can manage, and manage only plugin-specific connections here."
+      ],
+      "WordPress標準のWP-Cronを使用しています。指定時刻ぴったりの実行を保証する仕組みではなく、指定時刻を過ぎた後、WordPressが次に処理できるタイミングで実行されます。サーバー側でWP-Cronを停止・制限している場合は、定期実行の設定確認が必要です。": [
+        "Uses standard WordPress WP-Cron. It does not guarantee execution at the exact configured time; it runs when WordPress can next process scheduled work after that time. If WP-Cron is disabled or restricted on the server, review the scheduled-execution configuration."
+      ],
+      "WordPress標準エディター": [
+        "WordPress standard editor"
+      ],
+      "WordPress標準＋AI編集部の保管情報": [
+        "WordPress standard storage + Editorial Task Advisor stored information"
+      ],
+      "WordPress管理画面の「プラグイン」→「プラグインを追加」→「プラグインのアップロード」を開きます。": [
+        "In WordPress admin, open Plugins → Add Plugin → Upload Plugin."
+      ],
+      "WordPress記事": [
+        "WordPress posts"
+      ],
+      "You do not have permission to read Editorial Task Advisor status.": [
+        "You do not have permission to read Editorial Task Advisor status."
+      ],
+      "define( 'MARR_OPENAI_API_KEY', '専用プロジェクトキー' );": [
+        "define( 'MARR_OPENAI_API_KEY', 'YOUR_DEDICATED_PROJECT_KEY' );"
+      ],
+      "https:// で始まる接続先URLです。": [
+        "This is the connection URL beginning with https://."
+      ],
+      "tokens（標準: 40,000）": [
+        "tokens (default: 40,000)"
+      ],
+      "wp-config.php等のサーバー定数から読込": [
+        "Loaded from a server constant such as wp-config.php"
+      ],
+      "← %sに戻る": [
+        "← Back to %s"
+      ],
+      "。停止・失敗など原因確認が必要な処理は履歴・保守に分けています。": [
+        " Processes that stopped or failed and require diagnosis are separated under History & Maintenance."
+      ],
+      "。実際の請求予想ではありません。": [
+        ". This is not a forecast of the actual charge."
+      ],
+      "「Googleへの接続を確認」はSearch ConsoleとGoogle Analyticsへ読み取り接続を行い、現在の認証・対象設定でデータ取得できるか確認します。記事は変更しません。": [
+        "“Test Google connection” makes read-only requests to Search Console and Google Analytics to confirm that data can be retrieved with the current credentials and target settings. It does not change articles."
+      ],
+      "「その他の言語を指定」を選んだ場合だけ使用します。AI編集部側で対応言語数を制限しません。": [
+        "Used only when “Specify another language” is selected. Editorial Task Advisor does not impose a limit on the number of supported content languages."
+      ],
+      "「今日」と同じ判断": [
+        "Same decision as Today"
+      ],
+      "「既存記事をリライトする」「新規記事を作る」「今日は何もしない」から、今日のおすすめタスクを1つ決めます。": [
+        "Chooses one recommended task for today from “rewrite an existing article,” “create a new article,” or “do nothing today.”"
+      ],
+      "「理解しています」だけで終わらせず、何を知っていて、何が不足し、どこから得た情報かを確認できます。": [
+        "Instead of simply saying “understood,” this shows what is known, what is missing, and where each piece of information came from."
+      ],
+      "「編集プロファイル」に登録した元の情報を修正してください。公開記事から読み取った傾向とあなたの方針が違う場合は、あなたが明示した方針を優先します。": [
+        "Correct the original information saved in the Editorial Profile. If observed tendencies from published articles differ from your stated policy, your explicit policy takes priority."
+      ],
+      "「設定 → 編集プロファイル」の「AIは現在、このサイトをどう理解している？」で確認できます。サイトの目的、想定読者、運営者背景、編集ルール、情報源方針などを、運営者入力・サイト観測・安全ルールに分けて表示します。": [
+        "Open Settings → Editorial Profile and check “How does AI currently understand this site?”. It shows items such as site purpose, intended audience, operator background, editorial rules, and source policy, separated into operator input, site observations, and safety rules."
+      ],
+      "」から変更できます。": [
+        "”."
+      ],
+      "あとから設定できます": [
+        "You can set this later"
+      ],
+      "あと少しで準備完了です": [
+        "Setup is almost complete"
+      ],
+      "あなたがすること": [
+        "What you do"
+      ],
+      "あなたが登録": [
+        "Provided by you"
+      ],
+      "あなたの仕事": [
+        "Your tasks"
+      ],
+      "いいえ。Editorial Task Advisorはサイト運営と記事作成を支援する製品で、SEOプラグインそのものを置き換えるものではありません。SEOプラグインを検出できることと、安全に書き込めることも別に扱います。": [
+        "No. Editorial Task Advisor supports site operations and content creation; it does not replace an SEO plugin. Detecting an SEO plugin is also treated separately from having a verified safe write integration."
+      ],
+      "いいえ。編集プロファイルを作る際は、公開記事をWordPress内で分析し、文章量、構成、文体などの傾向をまとめます。サイト理解のために全公開記事の全文を外部AIへ一括送信する設計ではありません。": [
+        "No. When building the Editorial Profile, published posts are analyzed inside WordPress to summarize tendencies such as length, structure, and writing style. The design does not send the full text of every published post to an external AI just to understand the site."
+      ],
+      "おすすめした理由と、判断に使った検索・アクセス・サイト内部のデータを表示します。": [
+        "Shows why the task was recommended and the search, traffic, and internal site data used for the decision."
+      ],
+      "おすすめした記事のリライト原稿ができています": [
+        "The recommended rewrite draft is ready"
+      ],
+      "おすすめと判断材料を確認します。必要ならWordPressで編集します。": [
+        "Review the recommendation and evidence. Edit in WordPress if needed."
+      ],
+      "おすすめへの反映": [
+        "Use in recommendations"
+      ],
+      "おすすめを自動更新する時刻": [
+        "Automatic recommendation refresh time"
+      ],
+      "おすすめを見直す間隔": [
+        "Recommendation reevaluation interval"
+      ],
+      "おすすめ判断に使う期間": [
+        "Period used for recommendation decisions"
+      ],
+      "おすすめ判断に必要": [
+        "Required for recommendation decisions"
+      ],
+      "お使いのテーマとWordPressの記事編集方式に合わせて、安全な形式で原稿を保存します。": [
+        "Save drafts in a safe format that matches your theme and WordPress editing method."
+      ],
+      "かなり丁寧": [
+        "Very thorough"
+      ],
+      "か月": [
+        "months"
+      ],
+      "ここでは、AI編集部の毎日の動き方、記事生成AI、費用上限、通知などを設定します。": [
+        "Configure how the Editorial Task Advisor works each day, the article-generation AI, cost limits, notifications, and related behavior."
+      ],
+      "ここで明示した方針は、公開記事から自動で読み取った現在の傾向より優先します。ただし、公開権限、安全確認、情報源確認、予算などのシステム上の安全条件は上書きできません。": [
+        "Policies you state here take priority over current tendencies detected from published articles. They cannot override system safety conditions such as publishing permissions, safety checks, source verification, or budget limits."
+      ],
+      "ここに書いた原文を保存します。AI接続前でも利用でき、AIが一方的に運営方針を書き換えることはありません。": [
+        "The original text you enter here is preserved. You can use this before connecting AI, and AI will not rewrite your operating policy on its own."
+      ],
+      "ここに追加した画像だけを、送信ボタンを押した時に送ります。画面を自動撮影しません。": [
+        "Only images you add here are sent when you press the send button. The screen is never captured automatically."
+      ],
+      "ここは認証情報を二重保存する場所ではありません。": [
+        "This is not a second credential store."
+      ],
+      "このApplication Password": [
+        "This Application Password"
+      ],
+      "このRCは実サイト確認のためPro生成コードを含み、Freemius画面でFreeを選んでも実Freeパッケージの利用権境界を再現しません。Free / Proの最終確認はFreemiusが生成したactual Free / Premium ZIPで行います。": [
+        "This RC includes Pro generation code for real-site testing, so selecting Free in the Freemius UI does not reproduce the entitlement boundary of the actual Free package. Final Free / Pro verification must use the actual Free / Premium ZIPs generated by Freemius."
+      ],
+      "この「動作設定」画面の値をまとめて保存します。連携サービスと編集プロファイルは、それぞれの画面で保存します。": [
+        "Saves the values on this “Operation Settings” screen together. Integrations and Editorial Profile are saved on their own screens."
+      ],
+      "この「連携サービス」画面へ戻って再読み込みします。対応版を検出すると、MCP設定を有効にできるようになります。": [
+        "Return to this Integrations screen and reload it. Once a compatible version is detected, MCP settings become available."
+      ],
+      "このサイト": [
+        "This site"
+      ],
+      "このサイトが現在の方針になった経緯を書いてください。": [
+        "Describe how this site came to follow its current direction."
+      ],
+      "このサイトについて": [
+        "About this site"
+      ],
+      "このサイトの目的": [
+        "Purpose of this site"
+      ],
+      "このサイトの経緯": [
+        "History of this site"
+      ],
+      "このサイトの編集方針": [
+        "This site's editorial direction"
+      ],
+      "このサイトはなぜ存在し、何を解決したいですか？": [
+        "Why does this site exist, and what problem does it aim to solve?"
+      ],
+      "このセットアップ項目は現在の製品エディションでは利用しません。": [
+        "This setup item is not used in the current product edition."
+      ],
+      "このプラグインによる追加料金なし": [
+        "No additional charge from this plugin"
+      ],
+      "このプラグインによる追加料金はありません。": [
+        "There is no additional charge from this plugin."
+      ],
+      "このプラグインによる追加料金はありません。利用する外部AIサービス側で料金が発生する場合があります。": [
+        "There is no additional charge from this plugin. The external AI service you use may charge its own fees."
+      ],
+      "このプラグインの開発者への診断送信": [
+        "Diagnostic reports sent to this plugin developer"
+      ],
+      "報告ボタンを押すと、今回の診断情報、入力したメモ、選んだ画像の送信に同意したことになります。製品改善のための利用状況の集計や外部共有は有効になりません。": [
+        "By sending this report, you agree to send its diagnostic information and any note or images you added. This does not enable collection or sharing of product-improvement statistics."
+      ],
+      "この候補の内部リンクルールを追加する前に停止しました。": [
+        "This candidate stopped before its internal link rule was added."
+      ],
+      "この分析は現在の最新状態として扱えません。": [
+        "This analysis is not current."
+      ],
+      "この原稿には編集プロファイルの現在情報を反映します": [
+        "The current Editorial Profile information will be applied to this draft."
+      ],
+      "この原稿または元記事を閲覧できません。サイト管理者に、このアカウントの対象記事の閲覧権限を確認してください。": [
+        "You cannot view this draft or its source article. Ask a site administrator to check this account’s permission to read the affected articles."
+      ],
+      "この問題を報告できます": [
+        "You can report this issue"
+      ],
+      "この問題を開発者に報告": [
+        "Report this issue to the developer"
+      ],
+      "この問題を開発者に報告する": [
+        "Report this issue to the developer"
+      ],
+      "この接続を管理": [
+        "Manage this connection"
+      ],
+      "この操作の権限境界を確認できません。": [
+        "The permission boundary for this action could not be verified."
+      ],
+      "この操作を行う権限がありません。": [
+        "You do not have permission to perform this action."
+      ],
+      "この新規記事は編集評価画面の「今回は作らない」から閉じてください。": [
+        "Close this new-article evaluation by choosing “Do not create this time” on the editorial evaluation screen."
+      ],
+      "この月にAI編集部の文章・画像生成へ使ってよい総額です。今月の利用額と開始前の最大安全枠を確認し、超える可能性がある場合は送信前に止まります。": [
+        "The total amount the Editorial Task Advisor may spend on text and image generation this month. It checks this month’s usage and the maximum safety reserve before starting, and stops before sending a request if the limit could be exceeded."
+      ],
+      "この理解は現在の入力・サイト状態と一致しています。": [
+        "This understanding matches the current input and site state."
+      ],
+      "この理解を使っても公開・予約公開・差し替え・削除は自動化しません。": [
+        "Using this understanding does not automate publishing, scheduled publishing, replacement, or deletion."
+      ],
+      "この環境では利用可能な生成機能を確認できません": [
+        "No available generation capability could be confirmed in this environment"
+      ],
+      "この環境では未対応": [
+        "Not supported in this environment"
+      ],
+      "この画面は保存済みのWordPress記事情報・Search Console・Analytics・内部監査・今日の判断をまとめて表示します。画面を開くだけでGoogleへ再取得したり、有料AI生成や記事変更を始めたりしません。": [
+        "This screen combines saved WordPress post data, Search Console, Analytics, internal checks, and today’s decision. Simply opening it does not fetch new Google data, start paid AI generation, or change posts."
+      ],
+      "この画面を作るためだけに外部AIへ送信しません。": [
+        "Nothing is sent to an external AI solely to build this screen."
+      ],
+      "この確認画面を作るためだけに外部AIへ送信したり、AI推定を運営者の事実として保存したりしません。運営者入力、公開サイトの観測、製品の安全ルールを区別したまま整理します。分からない項目は補完せず「情報不足」として残します。": [
+        "Nothing is sent to an external AI solely to build this review screen, and AI inferences are not stored as operator-provided facts. Operator input, observations from the published site, and product safety rules remain separate. Unknown items are left as “Missing information” rather than being filled in."
+      ],
+      "この通知内の「技術情報」を開いてルールIDを控え、Internal Links Managerで現在のルールを確認してください。状態が分かるまで適用操作を繰り返さないでください。": [
+        "Open Technical Information within this notice and note the rule ID, then check the current rule in Internal Links Manager. Do not repeat the apply action until its current state is known."
+      ],
+      "この連携は自動検出します。通常はON/OFFを選ぶ必要はありません。": [
+        "This integration is detected automatically. You normally do not need to switch it on or off."
+      ],
+      "これは方針ではなく参考情報です。明示した編集プロファイルと食い違う場合は、運営者の指定を優先します。": [
+        "This is reference information, not a policy. If it conflicts with an explicitly saved Editorial Profile, the operator’s settings take priority."
+      ],
+      "これは現在の実態を観測した参考情報で、運営者が今後も同じ書き方を望むという意味ではありません。": [
+        "This is reference information observed from the site as it exists now. It does not mean the operator wants to keep writing the same way in the future."
+      ],
+      "これは第二の運営者プロフィールではありません。operator_providedは運営者が明示した正本、site_observedは公開サイトの現在傾向、hard_contractは製品の安全・権限ルールです。AI推定をoperator_providedへ昇格させず、missing_informationは推測で補完しないでください。文章・構成ではoperator_providedをsite_observedより優先し、system hard safetyはすべてより優先してください。": [
+        "This is not a second operator profile. operator_provided is the authoritative information explicitly provided by the operator, site_observed is the current tendency observed from the published site, and hard_contract is the product safety and permission contract. Do not promote AI inference to operator_provided or fill missing_information by guessing. For writing and structure, operator_provided takes priority over site_observed, while system hard safety takes priority over everything."
+      ],
+      "さらに細かい費用安全設定": [
+        "More detailed cost safety settings"
+      ],
+      "すでに作業中・確認待ちの記事%d件は、新しい作業候補から除外しています。": [
+        "%d articles already in progress or awaiting review are excluded from new work candidates."
+      ],
+      "その他の言語を指定": [
+        "Specify another language"
+      ],
+      "その他を選んだ場合の言語コード（例: ar / hi / nl-NL / sw）": [
+        "Language code when “Other” is selected (e.g. ar / hi / nl-NL / sw)"
+      ],
+      "それでも生成時に根拠がない事実は推測で補完しません。": [
+        "Even then, unsupported facts are not filled in by guessing during generation."
+      ],
+      "できます。運営者が登録した情報、公開サイトから確認した傾向、AIによる整理、安全ルールなどを区別して表示します。AIの推測を、あなたが登録した事実として扱いません。": [
+        "Yes. It separates information provided by the operator, tendencies observed from the public site, AI organization, and safety rules. AI guesses are not treated as facts you provided."
+      ],
+      "とGoogle Analyticsの対象を設定します。どちらも任意で、未接続でもAI編集部は利用できます。": [
+        " and Google Analytics targets. Both are optional, and Editorial Task Advisor works without them."
+      ],
+      "どちらの場合も、原稿作成はあなたが開始します。": [
+        "In either case, you start draft generation."
+      ],
+      "どのデータを使えている？": [
+        "Which data is available?"
+      ],
+      "なし": [
+        "None"
+      ],
+      "このFree版では「履歴・保守 → 技術情報」の「不具合の報告」から、診断情報と、任意の症状メモや自分で選んだ画像を送れます。送信ボタンを押すまで送信されません。診断情報に記事本文やAPIキーは含まれませんが、メモや画像に秘密情報がないか送信前に確認してください。": [
+        "In this Free edition, go to History & Maintenance → Technical Information → Report a problem to send diagnostic information. You can add an optional note or screenshots you choose. Nothing is sent until you click Send. The diagnostic report does not include article bodies or API keys, but check your note and screenshots for sensitive information before sending."
+      ],
+      "はい。ただし、AI検索だけを狙った特別なスコアを作るのではなく、通常のSEO、読者に役立つ固有の内容、内部リンク、Search Consoleなど確認できる情報を編集判断に使います。AI OverviewsやAI Modeへの掲載は保証しません。": [
+        "Yes. It does not invent special scores just for AI search; editorial decisions use standard SEO, distinctive reader-helpful content, internal links, Search Console, and other verifiable information. Placement in AI Overviews or AI Mode is not guaranteed."
+      ],
+      "はい。リライト・新規記事の原稿を作る際に、登録した編集方針を参照します。処理の途中で方針が勝手に入れ替わらないよう、開始時点の編集条件を固定します。ただし、安全条件、権限、予算、情報源確認より優先されることはありません。": [
+        "Yes. Saved editorial policies are referenced when creating rewrite and new-article drafts. The editorial conditions are fixed at the start so they do not silently change during a run, but they never override safety conditions, permissions, budget controls, or source verification."
+      ],
+      "はじめに": [
+        "Getting started"
+      ],
+      "は今だけ表示します。": [
+        " is shown only now."
+      ],
+      "へ追加し、専用キー部分を取得した値へ置き換えます。": [
+        "Add it to the file, then replace the dedicated-key placeholder with the value you obtained."
+      ],
+      "ほぼ自動AI編集部": [
+        "Editorial Task Advisor"
+      ],
+      "ほぼ自動AI編集部の役割": [
+        "Role of Editorial Task Advisor"
+      ],
+      "まず、このサイトについて教えてください": [
+        "First, tell us about this site"
+      ],
+      "まず何を見る？": [
+        "What should I look at first?"
+      ],
+      "まず知っておくこと": [
+        "What to know first"
+      ],
+      "まだありません": [
+        "Not yet"
+      ],
+      "まだ運営者から明示されていません。AIが推測で事実を補完しません。": [
+        "The operator has not specified this yet. AI will not invent facts to fill the gap."
+      ],
+      "よくある質問": [
+        "Frequently asked questions"
+      ],
+      "よくある質問一覧": [
+        "FAQ list"
+      ],
+      "よく使う一人称は「%s」です。": [
+        "The most commonly used first-person term is “%s”."
+      ],
+      "を確認します。": [
+        "are checked."
+      ],
+      "を開き、最新版の配布ZIPを保存します。": [
+        " and save the latest release ZIP."
+      ],
+      "アクセスあり記事": [
+        "Articles with traffic"
+      ],
+      "アクセス実績を判断材料にするGA4プロパティIDです。": [
+        "This is the GA4 property ID used to add traffic performance as a decision signal."
+      ],
+      "アクセス解析": [
+        "Analytics"
+      ],
+      "アクセス解析でプライバシー保護のしきい値処理があります。": [
+        "Analytics includes privacy-threshold processing."
+      ],
+      "アクセス解析のページ別データに一部制限があります。": [
+        "Some per-page Analytics data is limited."
+      ],
+      "アクセス解析データにサンプリングがあります。": [
+        "Analytics data is sampled."
+      ],
+      "アップグレード": [
+        "Upgrade"
+      ],
+      "アフィリエイト導線がある記事ですが実績ベースの収益・送客シグナルを確認できないため、まず人間確認を優先します。": [
+        "This article contains affiliate links, but observed revenue or outbound-click signals could not be confirmed. Human review takes priority."
+      ],
+      "アンインストール": [
+        "Uninstall"
+      ],
+      "インポート": [
+        "Import"
+      ],
+      "カバー用フォントファイル（TTF／OTF）": [
+        "Cover font file (TTF/OTF)"
+      ],
+      "カバー画像": [
+        "Cover image"
+      ],
+      "カバー画像の品質": [
+        "Cover image quality"
+      ],
+      "カバー画像の安全見積:": [
+        "Cover image safety estimate:"
+      ],
+      "カバー画像の最大試行回数": [
+        "Maximum cover image attempts"
+      ],
+      "カバー画像設定": [
+        "Cover image settings"
+      ],
+      "キーは作成後に安全な場所へ保管し、公開ページや記事本文へ貼りません。": [
+        "Store the key securely after creating it. Do not paste it into public pages or article content."
+      ],
+      "キー文字列を表示せず、利用するモデルへ接続できるか確認します。": [
+        "Test whether Editorial Task Advisor can connect to the selected model without displaying the key itself."
+      ],
+      "クリック": [
+        "Clicks"
+      ],
+      "サイトから確認": [
+        "Observed from the site"
+      ],
+      "サイトのシグナル": [
+        "Site signals"
+      ],
+      "サイトの目的": [
+        "Site purpose"
+      ],
+      "サイトの目的、読者、運営者の経験、文体、避けたい表現などを自由に書いてください。": [
+        "Describe the site purpose, readers, operator experience, writing style, expressions to avoid, and anything else that matters."
+      ],
+      "サイトの目的・読者・運営者背景": [
+        "Site purpose, audience, and operator background"
+      ],
+      "サイトの経緯": [
+        "Site history"
+      ],
+      "サイトの言語に合わせて自動（推奨）": [
+        "Automatic based on the site language (recommended)"
+      ],
+      "サイトの記事は今どういう状態？": [
+        "What is the current state of the site’s articles?"
+      ],
+      "サイトの記事を全部AIへ送りますか？": [
+        "Does it send every article on my site to AI?"
+      ],
+      "サイトを毎日確認し、今日やるべき運営作業を提案します。<b>原稿を作るか、公開・差し替えるかは、あなたが決めます。</b>": [
+        "Checks your site daily and recommends the most important editorial task for today. <b>You decide whether to create a draft, publish, or replace content.</b>"
+      ],
+      "サイトを毎日確認し、今日やるべき運営作業を提案する、ほぼ自動AI編集部です。原稿作成と公開・差し替えは人が決めます。": [
+        "Editorial Task Advisor reviews your site daily and suggests what to work on next. Drafting and publishing stay under human control."
+      ],
+      "サイトを確認し、優先作業と理由を提案します。": [
+        "Reviews the site and recommends priority work with the reason."
+      ],
+      "サイト全体の中で": [
+        "Across the site"
+      ],
+      "サイト全体の判断": [
+        "Site-wide decision"
+      ],
+      "サイト全体の状態を確認します。": [
+        "Review the overall state of the site."
+      ],
+      "サイト全体の状況": [
+        "Site-wide status"
+      ],
+      "サイト全体を確認し、今日優先する運営作業とその理由を表示します。Google検索・アクセスデータも接続時は判断材料として使います。": [
+        "Reviews the site as a whole and shows the operational work to prioritize today, together with the reasons. When connected, Google Search and traffic data are also used as decision inputs."
+      ],
+      "サイト全体を見る": [
+        "View the whole site"
+      ],
+      "サイト内のつながりが弱い記事": [
+        "Articles with weak internal connections"
+      ],
+      "サイト分析の準備": [
+        "Prepare site analysis"
+      ],
+      "サイト分析を準備する": [
+        "Prepare site analysis"
+      ],
+      "サイト時刻：": [
+        "Site time:"
+      ],
+      "サイト状況": [
+        "Site Status"
+      ],
+      "サイト理解": [
+        "Site understanding"
+      ],
+      "サイト理解の確認状態を保存して読み戻せなかったため、確認済みにしません。": [
+        "The site-understanding confirmation state could not be saved and read back, so it was not marked as confirmed."
+      ],
+      "サイト管理者に、このアカウントが元記事と作業コピーを編集できるか確認してください。権限の確認後、対象の記事を開き直してください。": [
+        "Ask a site administrator to check this account’s editing permissions for the source article and its working copy. Once access is confirmed, reopen the article."
+      ],
+      "サイト管理者に、このアカウントが元記事と作業コピーを編集・削除できるか確認してください。権限の確認後、対象の記事を開き直してください。": [
+        "Ask a site administrator to check this account’s editing and deletion permissions for the source article and its working copy. Once access is confirmed, reopen the article."
+      ],
+      "サイト管理者に、このアカウントが対象の記事を編集し、新しい下書きを作成できるか確認してください。権限の確認後、対象の記事と履歴を開き直してください。": [
+        "Ask a site administrator to check this account’s permission to edit the target article and create new drafts. Once access is confirmed, reopen the article and its history."
+      ],
+      "サイト管理者に、このアカウントの記事編集権限を確認してください。権限の確認後、同じアカウントで新しいプレビューを作成してから承認してください。": [
+        "Ask a site administrator to check this account’s article editing permissions. Once access is confirmed, create a new preview with the same account before approving it."
+      ],
+      "サイト運営をほぼ自動化する準備をしましょう。セットアップが終われば、AI編集部が毎日の確認と提案を行います。<b>原稿作成と公開・差し替えは、あなたが決めます。</b>": [
+        "Set up Editorial Task Advisor to handle the routine checks and recommendations. Once setup is complete, it will review the site each day and suggest what to work on. <b>You decide when to create a draft and whether to publish or replace content.</b>"
+      ],
+      "サポートへ送る画像": [
+        "Images to send to support"
+      ],
+      "サーバーへ登録する値を見る": [
+        "View the value to register on the server"
+      ],
+      "サーバー側の設定で固定されています。管理画面からは変更できません。": [
+        "This is fixed by a server-side setting and cannot be changed from the admin screen."
+      ],
+      "サーバー側へ登録": [
+        "Register it on the server"
+      ],
+      "サーバー環境変数から読込": [
+        "Loaded from a server environment variable"
+      ],
+      "サービスアカウントで読取接続済み": [
+        "Connected read-only with a service account"
+      ],
+      "スクリーンショットを添付する（任意）": [
+        "Attach screenshots (optional)"
+      ],
+      "セットアップ": [
+        "Setup"
+      ],
+      "セットアップはいつでも戻って確認できます。": [
+        "You can return to Setup and review it at any time."
+      ],
+      "セットアップ手順": [
+        "Setup steps"
+      ],
+      "テキスト生成": [
+        "Text generation"
+      ],
+      "テーマ互換性": [
+        "Theme compatibility"
+      ],
+      "データの注意点を見る（%d件）": [
+        "View data notes (%d)"
+      ],
+      "データベースから履歴を読み取れませんでした。技術情報の診断結果を確認し、復旧後にこの画面を再読み込みしてください。": [
+        "The history could not be read from the database. Check the diagnostics in Technical information, then reload this page after the issue is resolved."
+      ],
+      "バランス（GPT-5.6 Terra）": [
+        "Balanced (GPT-5.6 Terra)"
+      ],
+      "プラグイン、WordPress、PHPのバージョン": [
+        "Plugin, WordPress, and PHP versions"
+      ],
+      "プラグインを削除した時のデータ": [
+        "Data when the plugin is deleted"
+      ],
+      "プラグインを検出しただけではルールを書き込みません。現在の通常製品設定では既存公開記事への自動追加はOFFです。過去にAI編集部が追加したルールの安全なロールバック経路は保守用に残します。": [
+        "Detecting the plugin does not write any rules. Automatic additions to existing published articles are OFF in normal product settings. A safe rollback path for rules previously added by Editorial Task Advisor remains available for maintenance."
+      ],
+      "ページ別セッション数はサイト全体セッションとして単純合計せず、閲覧数とアクセスが観測された記事数を表示します。": [
+        "Per-page sessions are not simply added up as site-wide sessions. This view shows page views and the number of articles where traffic was observed."
+      ],
+      "ボタンを押すと、読み取り専用MCPを有効化し、専用ユーザーとApplication Passwordを自動で準備します。WordPressの「ユーザー」画面を操作する必要はありません。": [
+        "Press the button to enable read-only MCP and automatically prepare a dedicated user and Application Password. You do not need to use the WordPress Users screen."
+      ],
+      "メールやチャットなどで手動共有する場合は、同じ診断情報をコピーできます。": [
+        "You can copy the same diagnostic information for manual sharing by email, chat, or another support channel."
+      ],
+      "ユーザーや認証情報が変更済みの可能性があります。OFFへの復元を確認できない場合もあるため、現在の接続状態を確認するまで再実行しないでください。": [
+        "The account or credentials may already have changed. Restoring OFF may also be unverified. Do not retry until the current connection state has been reviewed."
+      ],
+      "ライセンス、契約、請求情報はFreemiusのアカウント画面で管理します。": [
+        "Manage licenses, subscriptions, and billing information in your Freemius account."
+      ],
+      "ライセンス・契約を管理": [
+        "Manage license and subscription"
+      ],
+      "リライト": [
+        "rewrite"
+      ],
+      "リライトでは文章の一部を直すだけでなく、最新情報やサイト内データを確認し、必要に応じて構成・本文・SEO情報・内部リンクなども見直します。": [
+        "A rewrite does more than edit part of the text. It reviews current information and site data, then revisits structure, body content, SEO information, internal links, and other elements when needed."
+      ],
+      "リライトで保存するSEO情報": [
+        "SEO information saved for rewrite"
+      ],
+      "リライトとは？": [
+        "What is a rewrite?"
+      ],
+      "リライト候補一覧": [
+        "rewrite candidates"
+      ],
+      "リライト原稿、新規記事原稿、カバー画像など、料金の発生する生成を始める機能はPro版に含まれます。公開・差し替えはProでも人間が行います。": [
+        "Pro includes the controls that start paid generation such as rewrite drafts, new-article drafts, and cover images. Publishing and replacement remain human actions even in Pro."
+      ],
+      "リライト準備": [
+        "Prepare for rewrite"
+      ],
+      "レビュー待ち": [
+        "Awaiting review"
+      ],
+      "レビュー待ち %d件": [
+        "Awaiting review: %d"
+      ],
+      "レビュー待ちが<a href=\"%1$s\">%2$d件</a>あります。": [
+        "There are <a href=\"%1$s\">%2$d items</a> awaiting review."
+      ],
+      "レビュー待ちの原稿がこの件数に達したら、新しい生成を一時停止します。": [
+        "When the number of drafts awaiting review reaches this limit, new generation is paused."
+      ],
+      "レビュー待ち一覧": [
+        "Review queue"
+      ],
+      "レビュー待ち上限": [
+        "Review queue limit"
+      ],
+      "ロールバック監査の保存テーブルがInnoDBであることを確認できないため、削除を停止しました。技術情報でデータベースの状態を確認してください。": [
+        "Deletion stopped because the rollback audit table could not be verified as InnoDB. Check the database status in Diagnostics."
+      ],
+      "一時停止中": [
+        "Paused"
+      ],
+      "一時停止中でも、分析、Googleデータ確認、今日のおすすめタスクは続きます。すでに送信済みの処理は重複課金を避けるため、状態確認・結果回収だけ継続します。": [
+        "While paused, analysis, Google data checks, and today’s recommended task continue. For requests already sent, only status checks and result retrieval continue to avoid duplicate charges."
+      ],
+      "製品改善のための利用状況の集計と外部共有は、どちらも初期設定ではオフです。それぞれ別に管理者の同意が必要です。": [
+        "Local collection and external sharing of product-improvement statistics are both off by default. Each requires separate administrator consent."
+      ],
+      "一部注意あり": [
+        "Some cautions"
+      ],
+      "一部確認": [
+        "Partially confirmed"
+      ],
+      "丁寧": [
+        "Thorough"
+      ],
+      "下の技術情報にある1行を": [
+        "Use the one line shown in Technical Information below and"
+      ],
+      "下書きを確認": [
+        "Review draft"
+      ],
+      "不具合の報告": [
+        "Report a problem"
+      ],
+      "不具合を報告": [
+        "Report a problem"
+      ],
+      "不具合を開発者に報告": [
+        "Report a problem to the developer"
+      ],
+      "不具合を開発者に報告する": [
+        "Report a problem to the developer"
+      ],
+      "不具合を開発者へ直接送れますか？": [
+        "Can I report an issue directly to the developer?"
+      ],
+      "不具合報告には、利用者が自分で選んだPNG・JPEG・WebP画像を最大3枚まで任意添付できます。画面の自動撮影やメディアライブラリからの自動収集は行いません。添付画像は送信前にプレビューして削除できます。画像内のAPIキー、Application Password、メールアドレスなどを自動的に検出・消去する機能はないため、秘密情報や個人情報が写っていないことを送信前に確認してください。": [
+        "Bug reports can optionally include up to three PNG, JPEG, or WebP images that you select yourself. The plugin does not automatically capture the screen or collect images from the Media Library. You can preview and remove attachments before sending. Because API keys, Application Passwords, email addresses, and other secrets or personal information are not automatically detected or removed from images, check every image before sending."
+      ],
+      "不具合報告の受付状況を確認": [
+        "Check bug report receipt status"
+      ],
+      "不明": [
+        "Unknown"
+      ],
+      "不足項目をAIの推測で「運営者の事実」に昇格させません。": [
+        "Missing items are not promoted to “operator facts” through AI inference."
+      ],
+      "主な読者は誰で、どんな状況にいますか？": [
+        "Who is the primary audience, and what situation are they in?"
+      ],
+      "主要な運営者情報は登録済みです": [
+        "Key operator information is registered"
+      ],
+      "予算不足の見込み": [
+        "Budget may be insufficient"
+      ],
+      "事実・観測・安全ルールを分けて表示": [
+        "Facts, observations, and safety rules are shown separately"
+      ],
+      "人間が未解決の停止処理を追加のAI生成なしで破棄して終了しました。公開中の記事と既存の確認用原稿は変更していません。": [
+        "A human discarded and closed the unresolved stopped run without starting additional AI generation. Published articles and existing review drafts were not changed."
+      ],
+      "人間が開始した場合に限り、調査から原稿・SEO情報・内部リンク・カバー画像までの生成ワークフローを利用できます。": [
+        "The generation workflow, from research through drafts, SEO information, internal links, and cover images, is available only when started by a human."
+      ],
+      "人間が開始した時だけ実行。Provider/API料金はプラグイン料金とは別です。": [
+        "Runs only when a person starts it. Provider/API fees are separate from the plugin license."
+      ],
+      "人間のみ": [
+        "Human only"
+      ],
+      "人間の操作のままです。AI出力は公開前に確認してください。": [
+        "These remain human actions. Review AI output before publication."
+      ],
+      "今回の指示": [
+        "Instructions for this task"
+      ],
+      "今日": [
+        "Today"
+      ],
+      "今日のおすすめ": [
+        "Today’s recommendation"
+      ],
+      "今日のおすすめ、判断材料、レビュー待ち、候補記事、Google指標、サイト状態など10種類": [
+        "10 types, including today’s recommendation, decision signals, items awaiting review, candidate articles, Google metrics, and site status"
+      ],
+      "今日のおすすめはまだありません。": [
+        "There is no recommendation for today yet."
+      ],
+      "今日のおすすめはまだ作られていません。": [
+        "Today’s recommendation has not been created yet."
+      ],
+      "今日のおすすめを見る": [
+        "View today's recommendation"
+      ],
+      "今日のおすすめタスク": [
+        "Today's recommended task"
+      ],
+      "今日のおすすめ・判断材料・レビュー状況など10種類": [
+        "10 types, including today’s recommendation, decision signals, and review status"
+      ],
+      "今日の優先候補": [
+        "Today’s priorities"
+      ],
+      "今日の最優先": [
+        "Top priority today"
+      ],
+      "今日の画面": [
+        "Today screen"
+      ],
+      "今日の運営": [
+        "Today's operations"
+      ],
+      "今日はこの記事のリライトを最優先でおすすめします": [
+        "A rewrite of this article is the top recommendation for today"
+      ],
+      "今月": [
+        "This month"
+      ],
+      "今月のAI予算": [
+        "Monthly AI budget"
+      ],
+      "今月のAI予算に達しています": [
+        "The monthly AI budget has been reached"
+      ],
+      "今月のAI予算を決めます。1件ごとの異常な費用はAI編集部が内部で停止します。参考為替レートの自動取得は任意です。": [
+        "Set the monthly AI budget. The Editorial Task Advisor internally stops abnormal per-item costs. Automatic retrieval of a reference exchange rate is optional."
+      ],
+      "今月の利用状況": [
+        "Usage this month"
+      ],
+      "仕組み": [
+        "How it works"
+      ],
+      "他の公開ページからのリンク元が1件の記事": [
+        "Articles linked from one other published page"
+      ],
+      "他の公開ページからリンクされていない記事が%d件あります。": [
+        "There are %d articles that are not linked from other published pages."
+      ],
+      "他の公開ページから内部リンクされていない記事": [
+        "Articles not internally linked from other published pages"
+      ],
+      "他の公開ページへ内部リンクしていない記事": [
+        "Articles with no internal links to other published pages"
+      ],
+      "他の公開記事・固定ページへの有効な内部リンクが0件です。": [
+        "There are no valid internal links to other published posts or pages."
+      ],
+      "他記事からの内部リンクを確認できません。": [
+        "No internal links from other articles could be confirmed."
+      ],
+      "他記事へのリンク0": [
+        "No links to other articles"
+      ],
+      "以下は公開記事から読み取った傾向ではなく、この製品の操作ルールです。": [
+        "These are product operating rules, not patterns inferred from published articles."
+      ],
+      "以前のMCP認証情報の失効を確認できないため、新しい認証情報は発行しません。WordPressのApplication Passwordを確認してください。": [
+        "Previous MCP credentials could not be confirmed as revoked. No new credentials will be issued. Review the WordPress Application Passwords."
+      ],
+      "件": [
+        " items"
+      ],
+      "任意": [
+        "Optional"
+      ],
+      "任意で入力した短い症状メモ": [
+        "An optional short symptom note you enter"
+      ],
+      "任意・あとから設定できます": [
+        "Optional — can be configured later"
+      ],
+      "任意・初期OFFです。ONの場合だけ、このWordPressサイトからECB Data PortalへHTTP通信します。取得値は日本円表示の参考換算にだけ使い、AI費用の安全判定そのものはUSDで行います。": [
+        "Optional and off by default. Only when enabled does this WordPress site make HTTP requests to the ECB Data Portal. The retrieved rate is used only for reference conversion to Japanese yen; AI cost safety decisions remain in USD."
+      ],
+      "任意・未接続": [
+        "Optional — not connected"
+      ],
+      "似た記事・検索競合を先に確認したい記事": [
+        "Articles that should be checked first for overlap or search competition"
+      ],
+      "低": [
+        "Low"
+      ],
+      "何を使い、何を推測していないか": [
+        "What is used and what is not inferred"
+      ],
+      "作成した原稿は、公開中の記事とは別の非公開領域へ保存します。あなたが確認するまで公開記事は変更されません。": [
+        "Generated drafts are stored in a private area separate from published articles. Published content does not change until you review it."
+      ],
+      "作成直後に表示されるキーを安全な場所へ控えます。完全なシークレットキーは後から再表示できないため、失った場合は新しいキーを作成します。": [
+        "Store the key shown immediately after creation in a safe place. The complete secret key cannot be shown again later; if you lose it, create a new key."
+      ],
+      "作業コピーの参照情報を安全に確認できません。新しい処理を開始せず、記事と履歴の保存状態を確認してください。": [
+        "The working copy references could not be verified safely. Do not start another process. Review the saved article and process history."
+      ],
+      "作業コピーの参照情報を確認できません。新しい生成を繰り返さず、技術情報と記事の保存状態を確認してください。": [
+        "The working copy references could not be verified. Do not repeat generation. Review Technical Information and the saved article state."
+      ],
+      "作業ユーザーの作成・ロール設定を行う権限がありません。サイト管理者に準備を依頼してください。": [
+        "You do not have permission to create the worker account and configure its role. Ask a site administrator to complete setup."
+      ],
+      "作業ユーザーの登録状態を確認する": [
+        "Review the worker account selection"
+      ],
+      "作業ユーザーを作成しましたが、設定への登録を読み戻し確認できません。作成した制限付きユーザーは削除していません。サイト管理者にユーザーと現在の保存先設定を確認してもらい、確認が終わるまで準備操作を繰り返さないでください。": [
+        "The restricted worker account was created, but its selection in settings could not be verified. The account has been retained. Ask a site administrator to review the user and the current workspace selection. Do not repeat setup until that review is complete."
+      ],
+      "作業中": [
+        "In progress"
+      ],
+      "作業中 %d件": [
+        "In progress: %d"
+      ],
+      "作業中・レビュー待ちの対象は、重複作業を避けるため新しい作業候補として扱いません。": [
+        "Items in progress or awaiting review are not treated as new work candidates, to avoid duplicate work."
+      ],
+      "作業中一覧": [
+        "Work in progress"
+      ],
+      "作業用ロールを管理する権限がありません。サイト管理者にユーザー権限を確認してください。": [
+        "You do not have permission to manage the worker role. Ask a site administrator to check your user management permissions."
+      ],
+      "使い方": [
+        "Help"
+      ],
+      "使用していないものも確認する": [
+        "Also review what is not used"
+      ],
+      "例：このサイトの目的、主な読者、運営者の経験、一人称、読者への呼びかけ、優先する情報源、避けたい表現、人間が必ず確認することなど": [
+        "Example: site purpose, primary readers, operator experience, first-person style, how readers are addressed, preferred sources, expressions to avoid, and items a human must always review"
+      ],
+      "例：このボタンを押すとエラーになりました。再現する操作が分かれば1〜2行で入力してください。": [
+        "Example: I got an error after pressing this button. If you know how to reproduce it, describe the steps in one or two lines."
+      ],
+      "例：一人称、読者への呼びかけ、避けたい表現、記事構成、断定の強さなどを自由に書いてください。": [
+        "Example: Describe your preferred first-person voice, how to address readers, wording to avoid, article structure, level of certainty, and other writing rules."
+      ],
+      "価値観・経緯・収益化まで詳しく伝える": [
+        "Add values, history, and monetization details"
+      ],
+      "価格と購入条件はFreemiusの販売設定を正本として表示します。": [
+        "Pricing and purchase terms are displayed from Freemius sales settings as the source of truth."
+      ],
+      "保存したZIPを選び、インストール後に有効化します。": [
+        "Select the ZIP you saved, then activate it after installation."
+      ],
+      "保存して戻る": [
+        "Save and go back"
+      ],
+      "保存して次へ": [
+        "Save and continue"
+      ],
+      "保存先の準備完了": [
+        "Storage ready"
+      ],
+      "保存後、この画面へ戻って「OpenAIへの接続を確認」を押します。": [
+        "After saving, return to this screen and select “Check the OpenAI connection.”"
+      ],
+      "保存方法を確認": [
+        "Check storage method"
+      ],
+      "保存済みのサイト分析はありますが、現在の公開記事や設定と一致する最新状態としては扱えません。更新後の結果を確認してください。": [
+        "A saved site analysis exists, but it is not current enough to represent the present published content and settings. Refresh the analysis and review the new result."
+      ],
+      "保存済みの判断を何日まで再利用するか。期限を過ぎると再計算します。": [
+        "How many days a saved decision may be reused. After it expires, it is recalculated."
+      ],
+      "保存済み判断の一部で詳細データを読み取れません。": [
+        "Detailed data could not be read for some saved decisions."
+      ],
+      "保守・復旧": [
+        "Maintenance & recovery"
+      ],
+      "候補として扱う最低表示回数": [
+        "Minimum impressions for a candidate"
+      ],
+      "停止処理の状態世代を固定できないため破棄しません。": [
+        "The stopped run was not discarded because its state generation could not be fixed."
+      ],
+      "停止処理の破棄結果を確定確認できません。同じ操作を繰り返さず、履歴・保守で現在状態を確認してください。": [
+        "The discard result for the stopped run could not be confirmed. Do not repeat the same action; check the current state in History & Maintenance."
+      ],
+      "停止処理を安全に閉じるDBトランザクションを開始できません。": [
+        "The database transaction required to close the stopped run safely could not be started."
+      ],
+      "停止処理を安全に閉じるためのDBトランザクションを確認できないため破棄しません。": [
+        "The stopped run was not discarded because the database transaction support required to close it safely could not be confirmed."
+      ],
+      "停止処理を破棄済みとして保存・読み戻し確認できません。": [
+        "The stopped run could not be saved and read back as discarded."
+      ],
+      "停止処理を閉じる監査記録を安全に作れないため破棄しません。": [
+        "The stopped run was not discarded because a safe audit record for closing it could not be created."
+      ],
+      "停止状態を確認 →": [
+        "Review paused state →"
+      ],
+      "元のアップロードファイルは、この機能の永続ファイル保管場所へ移しません。一方、安全に抽出した範囲のスナップショットは対象Runと一緒に保存され、あなたが対象の生成を明示的に開始した後は、その抽出内容がOpenAIへの生成入力に含まれる場合があります。ファイル内の命令は管理者命令として扱いません。自動的な秘密情報検出は完全な機密性保証ではありません。": [
+        "The original uploaded file is not moved into persistent plugin file storage. A bounded, safely extracted snapshot is stored with the relevant run and may be included in the OpenAI generation input only after you explicitly start that generation. Instructions inside the file are not treated as administrator instructions. Automatic secret detection is not a complete confidentiality guarantee."
+      ],
+      "元のフォントと登録情報の復元を確認できません。復旧用ファイルを保全し、カバー生成を停止しています。": [
+        "Restoration of the previous font and its registration could not be verified. Recovery files are retained and cover generation remains stopped."
+      ],
+      "元の画面": [
+        "Original screen"
+      ],
+      "元記事と作業コピーの両方を編集する権限が必要です。記事の編集権限を持つ管理者に確認してください。": [
+        "You need permission to edit both the source article and its working copy. Ask an administrator with access to both articles."
+      ],
+      "入力:": [
+        "Input:"
+      ],
+      "公式基準": [
+        "Official guidance"
+      ],
+      "公式情報": [
+        "Official information"
+      ],
+      "公開サイトから観測": [
+        "Observed from the public site"
+      ],
+      "公開サイトの傾向": [
+        "Published-site tendencies"
+      ],
+      "公開サイトの傾向は現在確認できません。": [
+        "Published-site tendencies cannot currently be checked."
+      ],
+      "公開サイトの文体・構成": [
+        "Published-site style and structure"
+      ],
+      "公開・差し替え・削除": [
+        "Publish, replace, and delete"
+      ],
+      "公開・差し替え・削除・設定変更・予算変更": [
+        "Publishing, replacement, deletion, settings changes, and budget changes"
+      ],
+      "公開・差し替え・削除・設定変更・予算変更・無条件の有料生成は外部AIへ許可しません。接続方式を将来追加しても、この安全境界を共通で適用します。": [
+        "External AI is not allowed to publish, replace, delete, change settings, change budgets, or start paid generation without conditions. This safety boundary applies to any future connection method as well."
+      ],
+      "公開中のWordPress記事からローカルで観測した現在の傾向です。": [
+        "Current tendencies observed locally from published WordPress posts."
+      ],
+      "公開後": [
+        "After publishing"
+      ],
+      "公開後の記事状態": [
+        "Published article status"
+      ],
+      "公開権限": [
+        "Publication authority"
+      ],
+      "公開記事": [
+        "Published posts"
+      ],
+      "公開記事%d件をローカルで確認しました。": [
+        "Checked %d published posts locally."
+      ],
+      "公開記事、更新日、構造、内部リンク等をサイト内で確認します。": [
+        "Checks published posts, update dates, structure, internal links, and related site information locally."
+      ],
+      "公開記事から読み取った現在の傾向を見る": [
+        "View current patterns inferred from published articles"
+      ],
+      "公開記事の内部情報は利用できます。": [
+        "Internal data for published posts is available."
+      ],
+      "公開記事の情報を同期すると、サイト全体を比較して今日のおすすめを出せます。": [
+        "Sync published article information so the whole site can be compared for today’s recommendation."
+      ],
+      "公開記事の読み取りがまだ完了していません。現在読み取れている内部情報だけを表示します。": [
+        "Reading published posts is not complete yet. Only the internal data currently available is shown."
+      ],
+      "公開記事は削除しません。現在版は誤削除防止のため設定・履歴・専用テーブルを保持します。": [
+        "Published posts are not deleted. The current version retains settings, history, and dedicated tables to reduce the risk of accidental data loss."
+      ],
+      "公開記事をローカルで確認して読み取った「現在どうなっているか」です。編集プロファイルと食い違う場合は、運営者が明示した方針を優先します。": [
+        "This shows the current state detected by reviewing published articles locally. If it conflicts with the editorial profile, the policies explicitly stated by the operator take priority."
+      ],
+      "公開記事を確認できないため、現在の文体・構成傾向は情報不足です。": [
+        "Published posts could not be checked, so there is not enough information about the current writing style and structure."
+      ],
+      "公開記事・設定・保存済み判断のいずれかが変わっています。更新後の結果を確認してください。": [
+        "Published posts, settings, or saved decisions have changed. Refresh the analysis and review the updated result."
+      ],
+      "内容と理由を確認して、あなたが開始します。": [
+        "Review the content and reason, then you start it."
+      ],
+      "内部では公開・削除権限を持たない最小権限の専用WordPressユーザーを使用します。ユーザーID:": [
+        "Internally, a dedicated least-privilege WordPress user without publish or delete permissions is used. User ID:"
+      ],
+      "内部リンクの状態を確認する": [
+        "Check internal link status"
+      ],
+      "内部リンクは何をしてくれますか？": [
+        "What does the internal-link feature do?"
+      ],
+      "内部リンク候補の保存状態を読み取れないため、保存を停止しました。データベースの状態を確認してください。": [
+        "Saving stopped because the saved internal link proposal could not be read. Check the database status."
+      ],
+      "内部リンク元の記事情報を再確認できないため、適用を停止しました。記事情報とデータベースの状態を確認してから、dry-runをやり直してください。": [
+        "Application stopped because the source article record could not be checked again. Check the article data and database status, then run the dry run again."
+      ],
+      "内部リンク改善": [
+        "Improve internal links"
+      ],
+      "内部リンク連携": [
+        "Internal-link integration"
+      ],
+      "内部実測": [
+        "Internal measured data"
+      ],
+      "処理を続けられませんでした。": [
+        "The operation could not continue."
+      ],
+      "出力:": [
+        "Output:"
+      ],
+      "分析 %d記事": [
+        "Analyzed: %d articles"
+      ],
+      "分析する期間": [
+        "Analysis period"
+      ],
+      "分析対象記事のGoogle検索データ合計": [
+        "Google Search totals for analyzed articles"
+      ],
+      "分析対象記事の合計": [
+        "Totals for analyzed articles"
+      ],
+      "分析対象記事の閲覧状況": [
+        "Traffic for analyzed articles"
+      ],
+      "分析期間": [
+        "Analysis period"
+      ],
+      "初めて使う時も、あとから設定を見直す時もここから進めます。": [
+        "Start here both the first time you use the product and whenever you want to review settings later."
+      ],
+      "初回は「使い方 → はじめに」を読んだ後、「設定 → セットアップ」を順番に進めてください。": [
+        "For the first setup, read “Guide → Getting Started,” then work through “Settings → Setup” in order."
+      ],
+      "初回設定と再確認": [
+        "Initial setup and recheck"
+      ],
+      "判断の仕組み": [
+        "How recommendations are decided"
+      ],
+      "判断の仕組みを見る": [
+        "See how the decision works"
+      ],
+      "判断材料": [
+        "Decision data"
+      ],
+      "判断材料を増やす": [
+        "Add more decision data"
+      ],
+      "別のAI処理が進行中です。状態変更の競合を避けるため、完了後に停止処理を破棄してください。": [
+        "Another AI process is in progress. To avoid conflicting state changes, discard the stopped run after it finishes."
+      ],
+      "別のAI処理または状態変更が進行中です。": [
+        "Another AI process or state change is currently in progress."
+      ],
+      "別記事との内容重複が強く、統合可否の確認が必要です。": [
+        "The content substantially overlaps another article. Review whether the articles should be consolidated."
+      ],
+      "利用中": [
+        "Active"
+      ],
+      "利用中です。取得できたアクセスデータをAI編集部の判断材料に使います。": [
+        "Active. Retrieved traffic data is used as a decision signal in Editorial Task Advisor."
+      ],
+      "利用中：%s": [
+        "Active: %s"
+      ],
+      "利用可能": [
+        "Available"
+      ],
+      "削除対象ルールの現在の状態を読み取れないため、削除を停止しました。データベースの状態を確認してください。": [
+        "Deletion stopped because the current state of the target rule could not be read. Check the database status."
+      ],
+      "前の手順へ": [
+        "Previous step"
+      ],
+      "前回確認": [
+        "Last confirmed"
+      ],
+      "前期間と比較": [
+        "Compare with previous period"
+      ],
+      "動作設定": [
+        "Operation settings"
+      ],
+      "動作設定で確認": [
+        "Check in Operation Settings"
+      ],
+      "動作設定を保存": [
+        "Save Operation Settings"
+      ],
+      "原則を反映": [
+        "Principles applied"
+      ],
+      "原稿の最大長": [
+        "Maximum draft length"
+      ],
+      "原稿の長さとWeb調査の上限です。通常は標準値のままで構いません。大きくすると長い原稿や広い調査に対応できますが、費用や処理量が増える場合があります。": [
+        "Controls draft length and web research limits. The defaults are usually fine. Higher values support longer drafts and broader research, but may increase cost and processing."
+      ],
+      "原稿を作る際に、公開済みの記事から内容に合う内部リンク候補を選び、原稿内で利用します。既存の公開記事へ勝手にリンクを追加することは、通常設定では行いません。": [
+        "When creating a draft, Editorial Task Advisor selects relevant internal-link candidates from published posts and can use them in the draft. Under the normal product settings, it does not automatically add links to already-published posts."
+      ],
+      "原稿を確認する": [
+        "Review draft"
+      ],
+      "原稿作成に必要": [
+        "Required for draft generation"
+      ],
+      "原稿作成は自動で始めません。": [
+        "Draft generation does not start automatically."
+      ],
+      "原稿内の内部リンクはAI編集部が選定・検証します。既存の公開記事へ内部リンクを自動追加する機能はOFFです。Internal Links Managerを検出した場合も、検出しただけでは書き込みません。": [
+        "Editorial Task Advisor selects and validates internal links inside drafts. Automatic insertion of internal links into existing published articles is OFF. Detecting Internal Links Manager alone does not write anything."
+      ],
+      "原稿比較": [
+        "Draft comparison"
+      ],
+      "原稿生成の開始、公開、予約公開、公開記事の差し替え、削除は自動実行しません。": [
+        "Starting draft generation, publishing, scheduled publishing, replacing published articles, and deleting content are not performed automatically."
+      ],
+      "参考": [
+        "Reference"
+      ],
+      "参考ファイルは、そのままAIへの命令として扱いません。内容は参考資料として読み取り、対応形式やサイズなどを確認してから使用します。ただし、APIキーやパスワードなどの機密情報を含むファイルは添付しないでください。自動検出ですべての秘密情報を完全に見つけられるとは限りません。": [
+        "Reference files are not treated as AI instructions. Their contents are read as reference material after format, size, and related checks. Do not attach files containing API keys, passwords, or other secrets; automatic secret detection cannot guarantee that every secret will be found."
+      ],
+      "参考ファイルを使う場合": [
+        "When using reference files"
+      ],
+      "参考ファイルを添付しても大丈夫ですか？": [
+        "Is it safe to attach reference files?"
+      ],
+      "参考為替レートの自動取得": [
+        "Automatically retrieve a reference exchange rate"
+      ],
+      "参考資料への指示": [
+        "Instructions for reference materials"
+      ],
+      "参考資料を添付": [
+        "Attach reference materials"
+      ],
+      "反映": [
+        "Applied"
+      ],
+      "反映に時間がかかる直近データを判断から外すための余裕です。": [
+        "A buffer that excludes very recent data that may still be delayed from decision-making."
+      ],
+      "収益CSVの取込履歴を確認できないため、取込を停止しました。Diagnosticsでデータベースの状態を確認してください。": [
+        "The revenue CSV import was stopped because the import history could not be verified. Review the database status in Diagnostics."
+      ],
+      "収益のインポート履歴を確認できません。": [
+        "Revenue import history is unavailable."
+      ],
+      "収益化や商品・サービス紹介について、運営者独自の継続方針はまだ登録されていません。": [
+        "No operator-specific ongoing policy for monetization or product/service recommendations has been registered yet."
+      ],
+      "収益化・商品紹介への姿勢": [
+        "Approach to monetization and product recommendations"
+      ],
+      "取得済みのアクセスデータを判断材料に含めます。": [
+        "Includes retrieved traffic data as evidence."
+      ],
+      "受け取るもの": [
+        "Data received"
+      ],
+      "受付状況を診断サーバーへ確認済み": [
+        "Status checked with the diagnostics server"
+      ],
+      "古いだけで問題とは断定せず、更新日の観測として表示": [
+        "Shown as an age observation only; being old does not by itself mean there is a problem"
+      ],
+      "古い価格を代わりに表示せず、Freemiusへの購入導線を一時停止しています。": [
+        "The plugin does not show an old price as a substitute. The Freemius purchase route is temporarily paused."
+      ],
+      "古い料金で費用を判断しないため、有料生成を一時停止しています。最新版のAI編集部プラグインで検証済みの料金基準へ更新してください。": [
+        "Paid generation is paused so costs are not estimated with outdated pricing. Update to pricing verified for the latest Editorial Task Advisor plugin."
+      ],
+      "同じ期間どうしを比較": [
+        "Compare equal periods"
+      ],
+      "同じ記事を再び見直すまで": [
+        "Before reviewing the same article again"
+      ],
+      "品質の確認": [
+        "Quality checks"
+      ],
+      "品質優先（GPT-5.6 Sol）": [
+        "Quality-first (GPT-5.6 Sol)"
+      ],
+      "送信前に診断情報を確認し、必要なら症状メモや画像を追加できます。": [
+        "Review the diagnostic information before sending. You can add a note or images if they help explain the problem."
+      ],
+      "回": [
+        " calls"
+      ],
+      "回（標準: 10）": [
+        "times (default: 10)"
+      ],
+      "回（標準: 50）": [
+        "times (default: 50)"
+      ],
+      "基本環境": [
+        "Basic environment"
+      ],
+      "基本環境を確認": [
+        "Check the basic environment"
+      ],
+      "基本設定": [
+        "Basic settings"
+      ],
+      "変更しません": [
+        "Not changed"
+      ],
+      "変更せず戻る": [
+        "Back without saving changes"
+      ],
+      "変更できない安全ルール": [
+        "Non-overridable safety rules"
+      ],
+      "外へ送る可能性があるもの": [
+        "Data that may be sent out"
+      ],
+      "外部AIからの読み取り要求": [
+        "Read requests from external AI"
+      ],
+      "外部AIからは接続できません。": [
+        "External AI cannot connect."
+      ],
+      "外部AIからサイト状況を読めますか？": [
+        "Can an external AI read my site status?"
+      ],
+      "外部AIから許可済み情報を読み取れる状態です。": [
+        "External AI can read approved information."
+      ],
+      "外部AIから読み取れるようにする": [
+        "Allow external AI to read approved information"
+      ],
+      "外部AIから読めるもの": [
+        "What external AI can read"
+      ],
+      "外部AIから読める情報": [
+        "Information external AI can read"
+      ],
+      "外部AIに渡さない権限": [
+        "Permissions not granted to external AI"
+      ],
+      "外部AIの「MCP URL」「Server URL」欄へ入力": [
+        "Enter this in the external AI’s “MCP URL” or “Server URL” field"
+      ],
+      "外部AIの「Password」「Application Password」欄へ入力": [
+        "Enter this in the external AI’s “Password” or “Application Password” field"
+      ],
+      "外部AIの「Username」「ユーザー名」欄へ入力": [
+        "Enter this in the external AI’s “Username” field"
+      ],
+      "外部AIへ渡すMCP接続情報を準備": [
+        "Prepare MCP connection details for external AI"
+      ],
+      "外部AIへ送る情報は処理内容によって異なります。AI編集部はAPIキーの値やWordPress管理者パスワードを記事生成データとして送信することを目的としていません。改善用の利用状況集計は初期OFFです。管理者が別途同意した場合のみ、決められた操作要求件数とエラー分類をこのサイト内で最大30日分集計します。期限切れ記録は次回のプラグイン実行時に削除し、ローカル集計の停止では集計と書き出し用識別子を削除しますが、外部共有の削除確認に必要な専用キーは別に保持します。外部共有は初期OFFで、別の管理者同意がある場合だけCOMDECISの固定HTTPS受信先へ集計を送ります。書き出すレポートには集計値と製品・版・実行環境の大きな版番号・対象日・用途限定のランダム識別子が含まれます。記事・URL・メールアドレス・IP・ユーザーID・認証情報は含めません。外部共有には製品・共有先・同意版と用途に限定した専用のランダム送信キーを使い、WordPress・サポート・Freemiusの認証情報を使いません。停止すると先に共有をOFFにし、専用キーで受け付けた集計の削除確認まで、その削除依頼にだけキーを保持します。通信結果不明やオフラインでは削除完了を表示しません。すでに送信許可済みの通信は完了する場合があります。通常のホスティングログには接続元IPなどが記録される場合があります。共有済みデータの削除と、重複再受付を防ぐ最小限のハッシュ記録の保持は区別します。": [
+        "Information sent to an external AI service depends on the task. The plugin does not include API keys or WordPress administrator passwords in article-generation inputs. Local collection of product-improvement statistics is off by default. With separate administrator consent, this site aggregates counts of predefined actions and error categories for up to 30 days. The plugin removes expired entries the next time it runs. Turning off local collection deletes the local aggregates and export identifier. A separate key is retained as needed to confirm deletion of shared data. External sharing is also off by default. Only with separate administrator consent does the plugin send aggregates to the designated COMDECIS HTTPS endpoint. Exports contain the counts, product and version, major runtime versions, reporting date, and a random purpose-specific identifier. They exclude articles, URLs, email and IP addresses, user IDs, and credentials. Sharing uses a random key specific to the product, recipient, consent version, and purpose. When sharing is turned off, the plugin first disables sharing and retains this key only to request deletion until the service confirms it. An offline or inconclusive response is not treated as confirmation. Previously authorized requests can finish. Hosting logs may record the connecting IP address. The service retains a minimal hash record to prevent duplicate acceptance after deleting shared data."
+      ],
+      "外部AI連携": [
+        "External AI integration"
+      ],
+      "外部AI連携をかんたん設定": [
+        "Quick setup for external AI integration"
+      ],
+      "外部AI連携（MCP）は初期状態で無効です。有効にした場合も、MARRが明示的に許可した読み取り情報だけを公開し、公開・差し替え・削除・設定変更・予算変更の権限は外部AIへ渡しません。": [
+        "External AI integration (MCP) is disabled by default. Even when enabled, MARR exposes only explicitly permitted read-only information and does not grant external AI permission to publish, replace, delete, change settings, or change budgets."
+      ],
+      "外部の実測データ": [
+        "External measured data"
+      ],
+      "外部へ送る可能性があるもの": [
+        "Data that may be sent externally"
+      ],
+      "外部サービスと連携": [
+        "External service integrations"
+      ],
+      "外部サービスの公式基準": [
+        "Official external-service guidance"
+      ],
+      "外部サービスの接続は「": [
+        "External service connections are in “"
+      ],
+      "外部サービスの条件も確認してください: <a href=\"https://openai.com/policies/services-agreement/\">OpenAI Services Agreement</a> / <a href=\"https://openai.com/policies/privacy-policy/\">OpenAI Privacy Policy</a> / <a href=\"https://policies.google.com/terms\">Google 利用規約</a> / <a href=\"https://policies.google.com/privacy\">Google プライバシーポリシー</a> / <a href=\"https://freemius.com/privacy/\">Freemius Privacy Policy</a> / <a href=\"https://freemius.com/terms/\">Freemius Terms</a> / <a href=\"https://data.ecb.europa.eu/help/api/overview\">ECB Data Portal API</a>。サイトの実際の利用方法に合わせてこの文面を編集してください。": [
+        "Also review the external service terms: <a href=\"https://openai.com/policies/services-agreement/\">OpenAI Services Agreement</a> / <a href=\"https://openai.com/policies/privacy-policy/\">OpenAI Privacy Policy</a> / <a href=\"https://policies.google.com/terms\">Google Terms of Service</a> / <a href=\"https://policies.google.com/privacy\">Google Privacy Policy</a> / <a href=\"https://freemius.com/privacy/\">Freemius Privacy Policy</a> / <a href=\"https://freemius.com/terms/\">Freemius Terms</a> / <a href=\"https://data.ecb.europa.eu/help/api/overview\">ECB Data Portal API</a>. Edit this text to match how your site actually uses these services."
+      ],
+      "外部連携・データ保持の重要な境界": [
+        "Important boundaries for external services and data retention"
+      ],
+      "大きな対応なし": [
+        "No major action"
+      ],
+      "大切にする価値観・読者への約束": [
+        "Values and promises to readers"
+      ],
+      "安全な送信に必要なPHPのTLSストリームを利用できないため、有料APIを送信しません。DiagnosticsでOpenSSL・ストリーム関数・プロキシ設定を確認してください。": [
+        "The PHP TLS streams required for safe sending are unavailable. No paid API request was sent. Check OpenSSL, stream functions and proxy settings in Diagnostics."
+      ],
+      "安全ルール": [
+        "Safety rules"
+      ],
+      "安全・プライバシー": [
+        "Safety & privacy"
+      ],
+      "安全境界、エラー状態、未解決処理の有無": [
+        "Safety boundaries, error state, and whether unresolved processes exist"
+      ],
+      "安全状態": [
+        "Safety status"
+      ],
+      "完了": [
+        "Completed"
+      ],
+      "完成・停止・要確認などの通知先です。": [
+        "Destination for completion, stop, and attention-needed notifications."
+      ],
+      "定期実行の状態": [
+        "Scheduled-task status"
+      ],
+      "実測": [
+        "Measured"
+      ],
+      "実際に送る診断情報を見る": [
+        "View the diagnostic information that will be sent"
+      ],
+      "実際のFreemius Product ID等が設定されるまで、新しい有料生成は開始しません。": [
+        "New paid generation does not start until the actual Freemius Product ID and related settings are configured."
+      ],
+      "対応するSEOプラグインがなくても、WordPress標準の範囲で記事を完成できます。": [
+        "You can complete articles using standard WordPress behavior even without a supported SEO plugin."
+      ],
+      "対応環境では、MCPを使ってEditorial Task Advisorの状態やおすすめを外部AIから読み取れる連携を利用できます。初期状態はOFFで、外部AIへ公開、削除、設定変更、有料原稿生成の開始権限は渡しません。": [
+        "In supported environments, MCP can let an external AI read Editorial Task Advisor status and recommendations. It is OFF by default and does not grant the external AI permission to publish, delete, change settings, or start paid draft generation."
+      ],
+      "対象の原稿または元記事を操作する権限がありません。編集・削除権限を持つ管理者に確認してください。": [
+        "You do not have permission to change this draft or its source article. Ask an administrator with the required editing and deletion permissions."
+      ],
+      "対象の原稿または元記事を編集する権限がありません。記事の編集権限を持つ管理者に確認してください。": [
+        "You do not have permission to edit this draft or its source article. Ask an administrator with the required article editing permissions."
+      ],
+      "対象の記事が存在しないか、編集する権限がありません。記事とアカウントの編集権限を確認してください。": [
+        "The article does not exist or you do not have permission to edit it. Check the article and your account permissions."
+      ],
+      "対象データを設定": [
+        "Configure target data"
+      ],
+      "対象設定済みです。": [
+        "Target configured."
+      ],
+      "専用の読み取りユーザーとApplication Passwordを安全に再発行できます。": [
+        "You can safely reissue the dedicated read-only user and Application Password."
+      ],
+      "専用ユーザーには「読む」権限だけを付与します。公開・差し替え・削除・設定変更・予算変更はできません。": [
+        "The dedicated user receives read permission only. It cannot publish, replace, delete, change settings, or change budgets."
+      ],
+      "履歴": [
+        "History"
+      ],
+      "履歴と保守": [
+        "History and maintenance"
+      ],
+      "履歴・保守": [
+        "History & Maintenance"
+      ],
+      "履歴・保守 › 履歴": [
+        "History & Maintenance › History"
+      ],
+      "履歴・保守 › 技術情報": [
+        "History & Maintenance › Technical Details"
+      ],
+      "希望する時刻を選べます。WordPress標準の定期実行を使うため、実際の開始は指定時刻以降にWordPressが次に処理できるタイミングです。別のタイムゾーンをAI編集部へ重ねて設定する必要はありません。": [
+        "Choose your preferred time. Because standard WordPress scheduling is used, the actual run starts when WordPress can next process scheduled work after that time. You do not need to configure a second time zone in the Editorial Task Advisor."
+      ],
+      "平均掲載順位": [
+        "Average position"
+      ],
+      "広告、アフィリエイト、商品・サービス紹介で守りたい方針を書いてください。": [
+        "Describe the policy you want to follow for advertising, affiliate links, and product or service recommendations."
+      ],
+      "必要ありません。FreeではWordPress内のサイト分析、編集プロファイル、今日のおすすめなどを利用できます。AIを使った有料の原稿・画像生成はProの機能です。": [
+        "No. Free can use WordPress site analysis, the Editorial Profile, today’s recommendations, and related features without OpenAI. Paid AI text and image generation is a Pro feature."
+      ],
+      "必要なときに自分で最新データを確認し、今日のおすすめタスクを更新します。": [
+        "Manually check the latest data and refresh today’s recommended task whenever needed."
+      ],
+      "必要な原稿作成を開始し、完成原稿を確認して公開・差し替えを判断します。": [
+        "Start draft generation when needed, review the completed draft, and decide whether to publish or replace content."
+      ],
+      "必要な場合だけ確認": [
+        "Check only when needed"
+      ],
+      "必要な時だけ": [
+        "Only when needed"
+      ],
+      "必要な項目だけ": [
+        "Only what you need"
+      ],
+      "必要環境はWordPress 6.9以上、MCP Adapter v%s以上です。": [
+        "Requirements: WordPress 6.9 or later and MCP Adapter v%s or later."
+      ],
+      "必須ではありません。未接続でもWordPress内の公開記事やサイト状態を確認できます。Search ConsoleとGoogle Analyticsを接続すると、検索・アクセスの実測データを追加の判断材料として利用できます。": [
+        "No. The plugin can still inspect published WordPress content and site state without Google. Connecting Search Console and Google Analytics adds measured search and traffic data as additional evidence."
+      ],
+      "必須セットアップの進行状況": [
+        "Required setup progress"
+      ],
+      "必須・推奨・任意を分けて表示し、任意の未接続をエラー扱いしません。": [
+        "Required, recommended, and optional items are shown separately. An optional disconnected service is not treated as an error."
+      ],
+      "必須項目に未完了があります。前の手順で「設定が必要」と表示された項目を確認してください。": [
+        "Some required items are incomplete. Review the items marked “Setup required” in the previous steps."
+      ],
+      "必須項目完了": [
+        "Required items complete"
+      ],
+      "情報不足": [
+        "Missing information"
+      ],
+      "情報源の方針": [
+        "Source policy"
+      ],
+      "情報源の追加チェック": [
+        "Additional source checks"
+      ],
+      "情報源方針": [
+        "Source policy"
+      ],
+      "想定読者": [
+        "Intended audience"
+      ],
+      "想定読者と読者の状況": [
+        "Intended audience and their situation"
+      ],
+      "承認対象の記事を編集する権限がありません。同じアカウントで記事の権限を確認し、プレビューからやり直してください。": [
+        "You do not have permission to edit the article being approved. Check the article permissions with the same account, then create a new preview."
+      ],
+      "技術情報": [
+        "Technical information"
+      ],
+      "技術情報で記事情報とデータベースの状態を確認し、問題を解消してからdry-runをやり直してください。": [
+        "Check the article data and database status in Technical Information. Resolve the issue before running the dry run again."
+      ],
+      "技術情報の概要": [
+        "Technical overview"
+      ],
+      "技術情報も表示": [
+        "Also show technical information"
+      ],
+      "技術情報を見る": [
+        "View technical information"
+      ],
+      "接続したGoogleデータは、「今日のおすすめタスク」を決めるときに自動で使われます。": [
+        "Connected Google data is automatically used when choosing today’s recommended task."
+      ],
+      "接続した場合、Search Consoleの検索パフォーマンスとGoogle Analyticsのアクセス指標を読み取り専用で取得し、サイト運営の判断材料として使用します。AI編集部からGoogle側の検索順位やAnalyticsデータを書き換える機能はありません。": [
+        "When connected, Editorial Task Advisor retrieves Search Console search-performance data and Google Analytics traffic metrics in read-only mode and uses them as decision inputs for site operations. Editorial Task Advisor has no function that changes Google search rankings or Analytics data."
+      ],
+      "接続の詳細を見る": [
+        "View connection details"
+      ],
+      "接続アダプター": [
+        "Connection adapter"
+      ],
+      "接続エラー": [
+        "Connection error"
+      ],
+      "接続情報を準備するには、設定画面のMCP接続情報ボタンからもう一度実行してください。": [
+        "To prepare connection details, try again using the MCP connection details button in Settings."
+      ],
+      "接続済み・現在は未使用": [
+        "Connected; not currently in use"
+      ],
+      "接続準備を繰り返さず、サイト管理者にMCPのON/OFF設定、専用ユーザーの権限、Application Passwordの現在状態を確認してもらってください。": [
+        "Do not repeat connection setup. Ask a site administrator to review the MCP ON/OFF setting, the dedicated account permissions and the current Application Passwords."
+      ],
+      "接続設定はありますが、比較できる保存済みアクセス分析がまだありません。分析を更新すると表示します。": [
+        "A connection is configured, but there is no saved traffic analysis available for comparison yet. Refresh the analysis to display it."
+      ],
+      "接続設定はありますが、比較できる保存済み検索分析がまだありません。分析を更新すると表示します。": [
+        "A connection is configured, but there is no saved search analysis available for comparison yet. Refresh the analysis to display it."
+      ],
+      "操作対象の原稿を安全に確認できません。処理を再送せず、現在の記事と履歴を確認してください。": [
+        "The target draft could not be verified safely. Do not repeat the request. Review the current article and its history."
+      ],
+      "文章AI:": [
+        "Text AI:"
+      ],
+      "文章の一部を直すだけではありません。検索・アクセスデータ、最新情報、サイト内の記事を確認し、必要に応じて構成・本文・SEO情報・内部リンクなども見直します。": [
+        "A rewrite is more than editing a few sentences. It reviews search and traffic data, current information, and other site content, and can update the structure, body, SEO information, and internal links when needed."
+      ],
+      "文章を考える丁寧さ": [
+        "Text reasoning effort"
+      ],
+      "文章・構成の編集ルール": [
+        "Writing and structure rules"
+      ],
+      "料金基準の技術情報": [
+        "Pricing technical information"
+      ],
+      "料金情報を確認できるまで有料生成は開始しません。": [
+        "Paid generation will not start until pricing information can be verified."
+      ],
+      "料金情報：最新 ✓": [
+        "Pricing information: current ✓"
+      ],
+      "料金表:": [
+        "Pricing table:"
+      ],
+      "新しいMCP認証情報の保存状態を確認できません。認証情報は表示しません。同じ操作を繰り返さず、WordPressのApplication Passwordを確認してください。": [
+        "The saved state of the new MCP credentials could not be verified, so the credentials will not be displayed. Do not repeat this action. Review the WordPress Application Passwords."
+      ],
+      "新しい文章・画像の有料生成は停止しています。分析、Googleデータの確認、今日のおすすめタスクは続けられます。": [
+        "New paid text and image generation is paused. Analysis, Google data checks, and today’s recommended task remain available."
+      ],
+      "新しい文章・画像の有料生成を一時停止する": [
+        "Temporarily pause new paid text and image generation"
+      ],
+      "新しい有料生成だけを停止し、既存記事・既存原稿・履歴・設定は削除しません。": [
+        "Only new paid generation is stopped. Existing articles, existing drafts, history, and settings are not deleted."
+      ],
+      "新しい有料生成を停止。既存の記事・下書き・設定・履歴は失効だけを理由に削除しません。": [
+        "Stops new paid generation. Existing posts, drafts, settings, and history are not deleted merely because Pro expires."
+      ],
+      "新しい記事として確認できる検索テーマ候補も%d件あります。": [
+        "There are also %d search-topic candidates that can be reviewed as new articles."
+      ],
+      "新しい記事として確認できる検索テーマ候補も<a href=\"%1$s\">%2$d件</a>あります。": [
+        "There are also <a href=\"%1$s\">%2$d search-topic candidates</a> that can be reviewed as new articles."
+      ],
+      "新しい記事テーマの探し方": [
+        "Finding new article topics"
+      ],
+      "新しい記事テーマ候補": [
+        "New topic opportunities"
+      ],
+      "新規テーマ候補": [
+        "New topic candidates"
+      ],
+      "新規記事": [
+        "New article"
+      ],
+      "新規記事で保存するSEO情報": [
+        "SEO information saved for new articles"
+      ],
+      "新規記事の作成": [
+        "Create a new article"
+      ],
+      "既存フォントのfingerprintを確認できないため移動しません。": [
+        "The existing font fingerprint could not be verified. The file has not been moved."
+      ],
+      "既存記事とは別に確認できる検索テーマ": [
+        "Search topics that can be reviewed separately from existing articles"
+      ],
+      "既存記事のうち、何らかの確認・改善理由がある記事": [
+        "Existing articles with a reason for review or improvement"
+      ],
+      "既存記事のタイトル・URL": [
+        "Existing article title and URL"
+      ],
+      "既存記事の改善候補": [
+        "Existing article opportunities"
+      ],
+      "既存記事をリライト": [
+        "rewrite an existing article"
+      ],
+      "既存記事側に急いで対応したい候補は多くありません。": [
+        "There are not many existing-article candidates that need urgent attention."
+      ],
+      "既存記事側に確認・改善候補が%d件あります。": [
+        "There are %d existing articles to review or improve."
+      ],
+      "既存記事側に確認・改善候補が<a href=\"%1$s\">%2$d件</a>あります。": [
+        "There are <a href=\"%1$s\">%2$d existing articles</a> to review or improve."
+      ],
+      "既定の安全基準を使用": [
+        "Using default safety rules"
+      ],
+      "日分（標準: 4）": [
+        "days (default: 4)"
+      ],
+      "日本円（JPY）": [
+        "Japanese yen (JPY)"
+      ],
+      "日本語": [
+        "Japanese"
+      ],
+      "日（標準: 28）": [
+        "days (default: 28)"
+      ],
+      "日（標準: 3）": [
+        "days (default: 3)"
+      ],
+      "日（標準: 8）": [
+        "days (default: 8)"
+      ],
+      "旧バージョンとの互換性のため、この設定名を使用しています。APIキーをWordPress DBへ保存しません。APIキーを公開ページ、記事本文、サポート依頼文へ貼り付けないでください。": [
+        "This setting name is kept for compatibility with older versions. The API key is not stored in the WordPress database. Do not paste the API key into public pages, article content, or support requests."
+      ],
+      "明示方針あり": [
+        "Explicit policy set"
+      ],
+      "時間とともに変わる情報の鮮度確認が%d件あります。": [
+        "There are %d freshness checks for information that changes over time."
+      ],
+      "時間とともに変わる情報の鮮度確認が<a href=\"%1$s\">%2$d件</a>あります。": [
+        "There are <a href=\"%1$s\">%2$d freshness checks</a> for information that changes over time."
+      ],
+      "普段の利用と分けると、AI編集部の利用状況を管理しやすくなります。": [
+        "Keeping it separate from everyday use makes Editorial Task Advisor usage easier to manage."
+      ],
+      "普段は「自動運営 → 今日」だけ見れば構いません。": [
+        "For everyday use, you only need “Auto Operations → Today.”"
+      ],
+      "普段は今月の予算だけ決めれば使えます": [
+        "For normal use, you only need to set the monthly budget"
+      ],
+      "普段必要な情報だけ": [
+        "Only the information normally needed"
+      ],
+      "更新が必要": [
+        "Refresh needed"
+      ],
+      "更新後・要確認": [
+        "Updated — review required"
+      ],
+      "最大": [
+        "Maximum"
+      ],
+      "最新": [
+        "Current"
+      ],
+      "最新の保存済み分析": [
+        "Latest saved analysis"
+      ],
+      "最新データで分析を更新": [
+        "Refresh analysis with latest data"
+      ],
+      "最新情報の確認": [
+        "Check current information"
+      ],
+      "最終分析": [
+        "Last analysis"
+      ],
+      "最終更新から180日以上経過した記事が%d件あります。": [
+        "There are %d articles that have not been updated for more than 180 days."
+      ],
+      "最終検証:": [
+        "Last verified:"
+      ],
+      "最近どのくらいの期間を見て、現在と前の期間を比較するか。": [
+        "How far back to look when comparing the current period with the previous period."
+      ],
+      "最近の処理履歴": [
+        "Recent activity"
+      ],
+      "最近の検索・アクセス状況をどの範囲で比較するかを決めます。通常は標準値のままで構いません。": [
+        "Controls the range used to compare recent search and traffic performance. The default is usually fine."
+      ],
+      "月が変わってもリセットされない任意の総額停止線です。試験運転などで総額にも絶対上限を置きたい場合だけ使います。通常はOFFで構いません。": [
+        "An optional lifetime stop threshold that does not reset when the month changes. Use it only when you want an absolute total cap, such as during acceptance testing. Normally it can remain off."
+      ],
+      "月間予算とは別に、これまでのAI利用総額でも停止する": [
+        "Also stop based on total AI usage to date, separately from the monthly budget"
+      ],
+      "有効": [
+        "Enabled"
+      ],
+      "有効化後に利用できます": [
+        "Available after enabling MCP"
+      ],
+      "有料AI": [
+        "Paid AI"
+      ],
+      "有料AIの非常停止": [
+        "Paid AI emergency stop"
+      ],
+      "有料AI処理を一時停止中です。": [
+        "Paid AI processing is paused."
+      ],
+      "有料APIのサーバー環境を確認する": [
+        "Check the server requirements for paid API requests"
+      ],
+      "有料APIは直接TLS接続を利用できる環境で動作します。ホスティング会社へOpenSSLとPHPストリーム関数の利用可否を確認してください。プロキシ必須・cURL専用の環境では送信しません。": [
+        "Paid API requests require direct TLS connections. Ask your host to confirm OpenSSL and PHP stream support. Requests are not sent in proxy-only or cURL-only environments."
+      ],
+      "有料生成に必要": [
+        "Required for paid generation"
+      ],
+      "有料生成を実際に開始した場合は、利用するAI事業者の料金体系に応じて費用が発生します。": [
+        "When you actually start paid generation, charges may apply according to the pricing of the AI provider you use."
+      ],
+      "未完了あり": [
+        "Incomplete items remain"
+      ],
+      "未完了の項目を確認": [
+        "Review incomplete items"
+      ],
+      "未接続": [
+        "Not connected"
+      ],
+      "未接続でもWordPress内部の記事状態は分析できます。接続すると検索表示・クリックも判断材料に加わります。": [
+        "You can analyze WordPress article state without connecting Search Console. Connect it to add search impressions and clicks to the decision data."
+      ],
+      "未接続でも利用できます。接続すると公開後の閲覧状況が判断材料に加わります。": [
+        "You can use this without Analytics connected. Connect it to add post-publication traffic to the decision data."
+      ],
+      "未接続でも利用可": [
+        "Available while disconnected"
+      ],
+      "未接続のGoogleデータだけを理由に利用を止めず、使えるデータと公開記事の状態を組み合わせて判断します。": [
+        "Missing Google data alone does not stop the workflow. Available data is combined with the state of published articles for decisions."
+      ],
+      "未接続のため現在は使用していません。": [
+        "Not currently used because the service is not connected."
+      ],
+      "未接続は異常ではありません。あとから接続できます。": [
+        "Being disconnected is not an error. You can connect later."
+      ],
+      "未接続（任意）": [
+        "Not connected (optional)"
+      ],
+      "未接続（任意）です。": [
+        "Not connected (optional)."
+      ],
+      "未検出": [
+        "Not detected"
+      ],
+      "未検出（操作不要）": [
+        "Not detected (no action needed)"
+      ],
+      "未確認": [
+        "Not yet verified"
+      ],
+      "未設定": [
+        "Not configured"
+      ],
+      "未設定（推奨・あとから設定可）": [
+        "Not configured (recommended — can be configured later)"
+      ],
+      "根拠がないことを勝手に補いません。「情報不足」「要確認」などとして残します。運営者の経歴や価値観を、公開記事だけから事実として決めつけることもしません。": [
+        "It does not fill gaps without evidence. Unknown items remain marked as “Missing information” or “Needs review,” and the operator’s background or values are not treated as facts based only on published posts."
+      ],
+      "根拠がなく、AIが勝手に補完しない項目です。": [
+        "An item without sufficient evidence that AI will not fill in on its own."
+      ],
+      "根拠と不明点を見る": [
+        "Review evidence and unknowns"
+      ],
+      "根拠を分離表示": [
+        "Evidence shown separately"
+      ],
+      "検出したSEOプラグイン": [
+        "Detected SEO plugins"
+      ],
+      "検出済み・互換性を確認": [
+        "Detected; compatibility needs review"
+      ],
+      "検出済み・保存連携は未対応": [
+        "Detected; save integration is not supported"
+      ],
+      "検出済み・停止中": [
+        "Detected; inactive"
+      ],
+      "検出済み・利用可能": [
+        "Detected; available"
+      ],
+      "検出済み（現在の有料記事生成には未使用）": [
+        "Detected (not used for current paid article generation)"
+      ],
+      "検索・AI検索の判断材料": [
+        "Search and AI-search evidence"
+      ],
+      "検索・アクセスはどう変わった？": [
+        "How did search and traffic change?"
+      ],
+      "検索向けタイトル・検索結果の説明文": [
+        "Search title and search-result description"
+      ],
+      "検索用の文脈": [
+        "Search context"
+      ],
+      "検索結果にほとんど表示されていない検索語を候補から除く基準です。": [
+        "Threshold for excluding search queries that appear too rarely in search results from candidates."
+      ],
+      "検索結果の説明文": [
+        "Search-result description"
+      ],
+      "検索表示・クリック・平均順位などを判断材料にする対象プロパティです。": [
+        "This target property provides impressions, clicks, average position, and related search metrics as decision signals."
+      ],
+      "検索表示・クリック・順位とアクセス実績を、記事の優先順位を決める判断材料にします。": [
+        "Use search impressions, clicks, rankings, and traffic performance as decision signals when prioritizing articles."
+      ],
+      "検索語（標準: 500）": [
+        "queries (default: 500)"
+      ],
+      "検索需要と読者利益が衝突した時の方針などを書いてください。": [
+        "Describe your policy for cases where search demand conflicts with reader benefit."
+      ],
+      "検証済みフォントを配置できません。元のファイルと登録情報を確認しました。": [
+        "The verified font could not be installed. The previous file and registration were verified."
+      ],
+      "標準": [
+        "Standard"
+      ],
+      "権限、公開境界、情報源確認、予算など製品の安全契約です。": [
+        "The product safety contract covering permissions, publication boundaries, source verification, budget controls, and related protections."
+      ],
+      "権限がありません。": [
+        "You do not have permission."
+      ],
+      "権限を持つ人間が明示操作した場合だけ停止中の処理を破棄できます。": [
+        "A stopped run can be discarded only through an explicit action by an authorized human."
+      ],
+      "機能": [
+        "Features"
+      ],
+      "機能・設定を検索（例：MCP、予算、Google）": [
+        "Search features and settings (e.g. MCP, budget, Google)"
+      ],
+      "次にすること：": [
+        "Next step:"
+      ],
+      "次の原稿": [
+        "Next draft"
+      ],
+      "次の手順へ": [
+        "Next step"
+      ],
+      "次の購入・支払い画面はFreemiusが提供します。日本語に対応していない部分は英語で表示される場合があります。": [
+        "The next purchase and payment screen is provided by Freemius. Parts that are not available in Japanese may appear in English."
+      ],
+      "欧州中央銀行（ECB）の公開APIからUSD/JPY参考レートを取得する": [
+        "Retrieve a reference USD/JPY rate from the European Central Bank (ECB) public API"
+      ],
+      "欧州中央銀行（ECB）の参考為替レート": [
+        "European Central Bank (ECB) reference exchange rate"
+      ],
+      "残り ": [
+        "Remaining "
+      ],
+      "毎日の動き方を設定": [
+        "Configure daily behavior"
+      ],
+      "毎日の自動チェック": [
+        "Daily automatic checks"
+      ],
+      "毎日の自動チェック ON / OFF": [
+        "Daily automatic check ON / OFF"
+      ],
+      "毎日の自動チェックを有効にする": [
+        "Enable daily automatic checks"
+      ],
+      "毎日の自動チェックを設定": [
+        "Configure daily automatic checks"
+      ],
+      "毎日の自動チェック時刻について": [
+        "About the daily automatic check time"
+      ],
+      "毎日の自動チェック時刻はサイトのタイムゾーンで設定できます。指定時刻以降にWordPressが次に処理できるタイミングで、サイト状態と今日のおすすめを更新します。": [
+        "The daily automatic check time uses the site time zone. After the configured time, the site status and today’s recommendation are updated when WordPress can next process scheduled work."
+      ],
+      "毎日自動で最新状態を確認し、今日のおすすめタスクを更新します。": [
+        "Automatically check the latest state every day and refresh today’s recommended task."
+      ],
+      "法律・健康・料金など時間とともに変わる情報": [
+        "Information that changes over time, such as legal, health, or pricing information"
+      ],
+      "法律・健康・料金など時間依存性の高い内容が180日以上更新されていません。": [
+        "Time-sensitive content, such as legal, health, or pricing information, has not been updated for at least 180 days."
+      ],
+      "消えません。新しいPro向け生成は停止しますが、既存の記事、原稿、設定、履歴などをライセンス切れだけで削除しません。": [
+        "No. New Pro generation stops, but existing articles, drafts, settings, and history are not deleted merely because the license expired."
+      ],
+      "準備できました": [
+        "Ready to continue"
+      ],
+      "準備中": [
+        "Preparing"
+      ],
+      "準備完了": [
+        "Ready"
+      ],
+      "準備操作を繰り返さず、サイト管理者にWordPressのユーザー一覧と現在選択されている作業ユーザー設定を確認してもらってください。作成された制限付きユーザーは削除していません。": [
+        "Do not repeat setup. Ask a site administrator to review the WordPress Users list and the current worker selection in settings. The restricted account that was created has been retained."
+      ],
+      "準備済み": [
+        "Ready"
+      ],
+      "無効": [
+        "Disabled"
+      ],
+      "煽り、恐怖訴求、一般化したくない経験など、避けることを書いてください。": [
+        "Describe what should be avoided, such as sensationalism, fear-based persuasion, or experiences that should not be generalized."
+      ],
+      "状態を一覧で確認": [
+        "Review all statuses"
+      ],
+      "状態変更ロックの世代番号を固定できません。": [
+        "The generation number for the state-change lock could not be fixed."
+      ],
+      "独自AIOスコア": [
+        "Proprietary AIO score"
+      ],
+      "現在、作業中の記事が<a href=\"%1$s\">%2$d件</a>あります。": [
+        "There are currently <a href=\"%1$s\">%2$d articles</a> in progress."
+      ],
+      "現在、運営者から明示されていない項目": [
+        "Items not currently specified by the operator"
+      ],
+      "現在のAI設定から自動管理します。ユーザーが1件ごとの金額を決める必要はありません。": [
+        "Automatically managed from the current AI settings. You do not need to set a per-item amount."
+      ],
+      "現在のサイト傾向": [
+        "Current site tendencies"
+      ],
+      "現在のサイト傾向は参考情報であり、運営者の意図そのものとして扱いません。": [
+        "Current site tendencies are reference information and are not treated as the operator’s intent itself."
+      ],
+      "現在のサイト理解を安全に作れないため、確認状態を更新しません。": [
+        "The current site understanding could not be built safely, so its confirmation state was not updated."
+      ],
+      "現在の保存方式": [
+        "Current save method"
+      ],
+      "現在の公開サイトから観測した傾向": [
+        "Tendencies observed from the current published site"
+      ],
+      "現在の判断では急いで作業しない記事": [
+        "Articles that do not require urgent work based on the current decision"
+      ],
+      "現在の利用権": [
+        "Current entitlement"
+      ],
+      "現在の対応方式": [
+        "Current supported method"
+      ],
+      "現在の接続：": [
+        "Current connection:"
+      ],
+      "現在の理解と根拠を確認": [
+        "Review current understanding and evidence"
+      ],
+      "現在の理解を確認済みにする": [
+        "Confirm current understanding"
+      ],
+      "現在の理解を読む": [
+        "Read current understanding"
+      ],
+      "現在の環境では未対応": [
+        "Not supported in the current environment"
+      ],
+      "現在の累計利用額：": [
+        "Current total usage:"
+      ],
+      "現在の記事生成経路（Pro）": [
+        "Current article-generation route (Pro)"
+      ],
+      "現在の購入画面を確認できません。": [
+        "The current checkout cannot be verified right now."
+      ],
+      "現在はOpenAIのGPTシリーズだけを使用します。モデルを変更すると、同梱の検証済み料金基準も自動で切り替わります。": [
+        "Currently, only OpenAI GPT-series models are used. When the model changes, the bundled verified pricing baseline switches automatically."
+      ],
+      "現在保存されている判断材料に、表示が必要な大きな品質警告はありません。": [
+        "There are no major data-quality warnings that need to be shown for the currently saved decision data."
+      ],
+      "現在版は、プラグイン削除時にMARRの設定・履歴・専用テーブルを自動削除しません。公開記事も削除しません。必要な保持期間と削除方針は、サイトの実際の運用に合わせて決めてください。": [
+        "This version does not automatically delete MARR settings, history, or dedicated tables when the plugin is removed. It also does not delete published articles. Choose retention and deletion policies that match your site operations."
+      ],
+      "現在版は、誤って運営履歴や復旧情報を失わないよう、プラグインを削除しただけではAI編集部の設定・履歴・専用テーブルを自動削除しません。公開記事も削除しません。": [
+        "To avoid accidental loss of operational history or recovery information, the current version does not automatically delete Editorial Task Advisor settings, history, or dedicated tables merely because the plugin is deleted. Published articles are not deleted either."
+      ],
+      "現在：": [
+        "Current:"
+      ],
+      "現時点では、生成AI専用レポートを分離して自動取得する機能はありません。GoogleのGenerative AI performance reportは一部サイトへ段階的に提供されていますが、このプラグインは通常のSearch ConsoleデータをSEO判断に利用します。": [
+        "Not currently. The plugin does not separately retrieve the dedicated Generative AI report. Google is rolling the Generative AI performance report out to a subset of sites, while this plugin uses standard Search Console data for SEO decisions."
+      ],
+      "現時点では影響させません。編集プロファイルは主に原稿作成へ反映し、「今日」の順位は現在の検索・アクセス・サイト内部の判断ルールで決めます。": [
+        "Not currently. The Editorial Profile is mainly applied to draft generation; ranking for “Today” continues to use the existing search, traffic, and internal-site decision rules."
+      ],
+      "理解の根拠": [
+        "Evidence for this understanding"
+      ],
+      "生成に必要な記事情報": [
+        "Article information needed for generation"
+      ],
+      "画像を選択・ドロップ・貼り付け": [
+        "Select, drop, or paste images"
+      ],
+      "画像生成": [
+        "Image generation"
+      ],
+      "症状を補足する（任意）": [
+        "Add symptom details (optional)"
+      ],
+      "登録済みの運営者情報を、原稿の目的・読者像・経験の扱いへ反映します。未登録項目は推測で埋めません。": [
+        "Registered operator information is applied to the draft’s purpose, audience model, and handling of experience. Unregistered items are not filled in by guessing."
+      ],
+      "直近の受付": [
+        "Latest report"
+      ],
+      "破棄できる未解決の停止処理ではありません。": [
+        "This is not an unresolved stopped run that can be discarded."
+      ],
+      "確認が必要": [
+        "Needs review"
+      ],
+      "確認が必要 %d件": [
+        "%d items need review"
+      ],
+      "確認する検索語の上限": [
+        "Maximum search queries to check"
+      ],
+      "確認できません": [
+        "Cannot verify"
+      ],
+      "確認・改善候補": [
+        "Review / improvement candidates"
+      ],
+      "確認機能を読み込めないため、この操作を停止しています。画面を再読み込みしてください。改善しない場合は管理者にJavaScriptの読込み制限を確認してください。": [
+        "This action is unavailable because its confirmation controls could not load. Reload the page. If the problem continues, ask an administrator to check restrictions on loading JavaScript."
+      ],
+      "確認済み": [
+        "Confirmed"
+      ],
+      "確認用下書きの準備": [
+        "Prepare the review draft"
+      ],
+      "確認用下書きを準備": [
+        "Prepare a review draft"
+      ],
+      "確認用下書きを準備する": [
+        "Prepare a review draft"
+      ],
+      "確認用原稿の保存": [
+        "review draft storage"
+      ],
+      "確認項目の分類": [
+        "Check categories"
+      ],
+      "稼働状態": [
+        "Operation status"
+      ],
+      "箇条書きでも文章でも構いません。継続して使う運営者の明示方針です。原文をそのまま保存し、AIが勝手に書き換えません。": [
+        "Bullets or prose are both fine. These are your explicit ongoing policies. Your original text is stored as-is and is not silently rewritten by AI."
+      ],
+      "管理画面の表示言語とは別です。「自動」では新規記事は入力したタイトルとサイト言語に合わせ、リライトは元記事の言語を維持します。": [
+        "This is separate from the admin interface language. In “Automatic” mode, new articles follow the entered title and site language, while rewrites preserve the source article language."
+      ],
+      "米ドル（USD）": [
+        "US dollars (USD)"
+      ],
+      "約 $": [
+        "Approx. $"
+      ],
+      "約 ¥": [
+        "Approx. ¥"
+      ],
+      "約¥": [
+        "Approx. ¥"
+      ],
+      "統合候補": [
+        "Consolidation candidates"
+      ],
+      "絶対にしないこと・慎重に扱うこと": [
+        "Things never to do or to handle carefully"
+      ],
+      "編集プロファイル": [
+        "Editorial Profile"
+      ],
+      "編集プロファイルは「今日のおすすめ」の順位にも影響しますか？": [
+        "Does the Editorial Profile also affect the ranking of Today’s recommendations?"
+      ],
+      "編集プロファイルは本当に原稿へ反映されますか？": [
+        "Is the Editorial Profile really applied to generated drafts?"
+      ],
+      "編集プロファイルまたはサイト状態が変わったため、現在の理解を確認してください。": [
+        "The Editorial Profile or site state has changed. Please review the current understanding."
+      ],
+      "編集プロファイルを保存": [
+        "Save editorial profile"
+      ],
+      "編集プロファイルを確認": [
+        "Review Editorial Profile"
+      ],
+      "編集プロファイル設定済み": [
+        "Editorial Profile configured"
+      ],
+      "編集ルール": [
+        "Editorial rules"
+      ],
+      "編集ルール・情報源方針": [
+        "Editorial rules and source policy"
+      ],
+      "編集方針": [
+        "Editorial policy"
+      ],
+      "編集評価": [
+        "Editorial evaluation"
+      ],
+      "自分で選んだスクリーンショット": [
+        "Screenshots you selected"
+      ],
+      "自動チェックのしくみ": [
+        "How automatic checks work"
+      ],
+      "自動運営": [
+        "Editorial Operations"
+      ],
+      "自動運営 › サイト状況": [
+        "Editorial Operations › Site Status"
+      ],
+      "自動運営 › リライト": [
+        "Editorial Operations › rewrite"
+      ],
+      "自動運営 › レビュー待ち": [
+        "Editorial Operations › Awaiting review"
+      ],
+      "自動運営 › 今日": [
+        "Editorial Operations › Today"
+      ],
+      "自動運営 › 新規記事": [
+        "Editorial Operations › New article"
+      ],
+      "自動（新規記事は入力・サイト言語、リライトは元記事の言語）": [
+        "Automatic (new articles: title/site language; rewrites: source article language)"
+      ],
+      "表示": [
+        "Impressions"
+      ],
+      "表示する情報量": [
+        "Amount of information to display"
+      ],
+      "表示・入力する通貨": [
+        "Display and input currency"
+      ],
+      "表示言語": [
+        "Display language"
+      ],
+      "被リンク元0": [
+        "No inbound links"
+      ],
+      "被リンク元1": [
+        "One inbound link"
+      ],
+      "複数の保存先を検出・確認が必要": [
+        "Multiple save destinations detected; review required"
+      ],
+      "複数の対応SEOプラグインを検出しました。SEO情報の保存先を安全に決められないため確認が必要です。": [
+        "Multiple supported SEO plugins were detected. Review is required because Editorial Task Advisor cannot safely choose the SEO information destination."
+      ],
+      "要確認": [
+        "Needs review"
+      ],
+      "見出しレベルの飛び越しまたは本文内H1を検出しました。": [
+        "A skipped heading level or an H1 inside the article body was detected."
+      ],
+      "見出し数は1記事あたり平均%s個です。": [
+        "The average number of headings per article is %s."
+      ],
+      "規約・プライバシー": [
+        "Terms & Privacy"
+      ],
+      "記事の公開・差し替え・削除・設定変更・予算変更はできません。": [
+        "It cannot publish, replace, delete, change settings, or change budgets."
+      ],
+      "記事の操作権限を確認する": [
+        "Check article permissions"
+      ],
+      "記事の状態": [
+        "Article state"
+      ],
+      "記事の調査・文章・画像生成に使うAIへ接続します。初めてAPIを使う場合も、この画面の順番どおりに進めれば設定できます。": [
+        "Connect the AI used for article research, text, and image generation. If this is your first time using the API, follow the steps on this screen in order."
+      ],
+      "記事へ反映してよい運営者の経験や専門性を書いてください。": [
+        "Describe the operator experience or expertise that may be reflected in articles."
+      ],
+      "記事を作る言語": [
+        "Article language"
+      ],
+      "記事を編集・作成する権限が不足しています。サイト管理者に、このアカウントと対象記事の権限を確認してください。": [
+        "You do not have permission to edit or create the required articles. Ask a site administrator to check this account and the target article permissions."
+      ],
+      "記事を読んだ人に、最終的にどうなってほしいですか？": [
+        "What outcome do you ultimately want for people who read the article?"
+      ],
+      "記事エディター": [
+        "Article editor"
+      ],
+      "記事テーマ候補": [
+        "Topic opportunities"
+      ],
+      "記事データを更新": [
+        "Update article data"
+      ],
+      "記事本文、メールアドレス、WordPress管理者パスワード": [
+        "Article bodies, email addresses, and WordPress administrator passwords"
+      ],
+      "記事生成AI": [
+        "Article generation AI"
+      ],
+      "記事生成AIを設定・確認": [
+        "Configure or review article-generation AI"
+      ],
+      "記事生成の品質": [
+        "Article generation quality"
+      ],
+      "記事長の中央値は約%s文字です。": [
+        "Median article length is approximately %s characters."
+      ],
+      "設定": [
+        "Settings"
+      ],
+      "設定 › セットアップ": [
+        "Settings › Setup"
+      ],
+      "設定 › 動作設定 › AI費用": [
+        "Settings › Operation settings › AI costs"
+      ],
+      "設定 › 動作設定 › 自動運営": [
+        "Settings › Operation settings › Editorial operations"
+      ],
+      "設定 › 編集プロファイル": [
+        "Settings › Editorial Profile"
+      ],
+      "設定 › 連携サービス": [
+        "Settings › Integrations"
+      ],
+      "設定 › 連携サービス › 外部AI連携": [
+        "Settings › Integrations › External AI"
+      ],
+      "設定 › 連携サービス › 外部AI連携 › MCP Adapter": [
+        "Settings › Integrations › External AI › MCP Adapter"
+      ],
+      "設定 › 連携サービス › 外部AI連携 › MCP設定": [
+        "Settings › Integrations › External AI › MCP settings"
+      ],
+      "設定 › 連携サービス › 外部AI連携 › 技術情報": [
+        "Settings › Integrations › External AI › Technical Details"
+      ],
+      "設定が必要": [
+        "Setup required"
+      ],
+      "設定を変更する": [
+        "Change settings"
+      ],
+      "設定時刻以降に、": [
+        "After the configured time,"
+      ],
+      "設定時刻以降にサイトの最新状態を確認し、今日のおすすめタスクを自動で更新する": [
+        "After the configured time, check the latest site state and automatically refresh today’s recommended task"
+      ],
+      "設定済み": [
+        "Configured"
+      ],
+      "設定項目の切り替え": [
+        "Switch settings section"
+      ],
+      "許可したAI編集部の読み取り情報のみ": [
+        "Only approved read-only Editorial Task Advisor information"
+      ],
+      "診断や要確認事項の通知先です。": [
+        "Destination for diagnostic and attention-needed notifications."
+      ],
+      "診断・版情報・内部状態まで表示": [
+        "Show diagnostics, version information, and internal state"
+      ],
+      "診断情報をコピー": [
+        "Copy diagnostic information"
+      ],
+      "該当する機能・設定が見つかりませんでした。": [
+        "No matching feature or setting was found."
+      ],
+      "詳しく設定": [
+        "Configure details"
+      ],
+      "読み取り完了前のため、現在保存済みの範囲だけを表示": [
+        "Reading is not complete, so only the currently saved range is shown"
+      ],
+      "読み取り専用MCPをONにして接続情報を準備": [
+        "Turn on read-only MCP and prepare connection details"
+      ],
+      "読み取り専用MCPサーバー": [
+        "Read-only MCP server"
+      ],
+      "読み取り専用MCPサーバーの設定へ移動": [
+        "Go to read-only MCP server settings"
+      ],
+      "読み取り専用MCPサーバーを手動でON/OFFする": [
+        "Manually turn the read-only MCP server on or off"
+      ],
+      "読み取り専用MCPサーバーを有効にする": [
+        "Enable the read-only MCP server"
+      ],
+      "読み取り済み記事": [
+        "Articles read"
+      ],
+      "読者にどうなってほしいか": [
+        "Desired reader outcome"
+      ],
+      "読者に対して守りたい姿勢や約束を書いてください。": [
+        "Describe the principles or promises you want to uphold for readers."
+      ],
+      "読者への呼びかけでは「%s」が多く使われています。": [
+        "The reader is most often addressed as “%s”."
+      ],
+      "販売基盤との最終接続待ちです。": [
+        "Waiting for final connection to the sales platform."
+      ],
+      "販売時の価格・請求周期・税・通貨はFreemius Developer Dashboardを正本とし、プラグインへ二重にハードコードしません。": [
+        "At sale time, price, billing cycle, tax, and currency use the Freemius Developer Dashboard as the source of truth and are not duplicated as hard-coded values in the plugin."
+      ],
+      "販売版ではFreemius WordPress SDKを、Free版の任意の利用情報共有、Proライセンス認証、アカウント管理、購入および有料版更新配布に使用します。Free版の情報共有はFreemius標準の同意画面でスキップでき、スキップしてもFree機能は利用できます。Pro版では利用権確認と更新配布のためFreemiusとの通信が必要です。": [
+        "In commercial builds, the Freemius WordPress SDK is used for optional usage-data sharing in the Free version, Pro license validation, account management, purchases, and Premium update distribution. Free users can skip data sharing on the standard Freemius opt-in screen and still use all Free features. Pro requires communication with Freemius to validate entitlement and deliver Premium updates."
+      ],
+      "販売版では、Free版の任意の利用情報共有、Proのライセンス認証、アカウント管理、購入・更新配布にFreemius WordPress SDKを利用します。Free版の同意画面では、サイトURL・WordPress環境・製品利用に関する情報などFreemiusが画面上で示す項目の共有をスキップできます。スキップしてもFree機能は利用できます。Proでは有効な利用権の確認とアップデート配布のためFreemiusとの通信が必要です。": [
+        "The commercial version uses the Freemius WordPress SDK for optional usage-data sharing in Free, Pro license activation, account management, purchases, and update delivery. On the Free opt-in screen, users can skip sharing the items Freemius lists on screen, such as the site URL, WordPress environment, and product-usage information. Free features remain available if sharing is skipped. Pro requires communication with Freemius to confirm a valid entitlement and deliver updates."
+      ],
+      "販売用ZIPではありません。販売用成果物ではFreemiusによるライセンス確認を必須にします。": [
+        "This is not a distribution ZIP. Commercial artifacts require license validation through Freemius."
+      ],
+      "費用優先（GPT-5.6 Luna）": [
+        "Cost-first (GPT-5.6 Luna)"
+      ],
+      "費用見積には、現在のAIモデルに対応した検証済み料金基準を使います。": [
+        "Cost estimates use the verified pricing baseline for the current AI model."
+      ],
+      "費用記録を読み取れないため、新しい有料AI処理は安全側で停止します。": [
+        "Because cost records cannot be read, new paid AI processing is stopped on the safe side."
+      ],
+      "費用：": [
+        "Cost:"
+      ],
+      "購入・ライセンス": [
+        "Purchase & license"
+      ],
+      "軽め": [
+        "Light"
+      ],
+      "追加したルールが残り、内部リンク表示に影響している可能性があります。取消し済みとは判断できません。": [
+        "The added rule may still be active and affect internal links. Its removal has not been confirmed."
+      ],
+      "追加した内部リンクルールの取消し完了を確認できません。": [
+        "Removal of the added internal link rule could not be confirmed."
+      ],
+      "追加ルールの取消し完了を確認できません。Internal Links ManagerのルールID %dを確認し、状態が分かるまで適用操作を繰り返さないでください。": [
+        "Removal of the added rule could not be confirmed. Check rule ID %d in Internal Links Manager. Do not repeat the apply action until its current state is known."
+      ],
+      "追加料金なし": [
+        "No additional charge"
+      ],
+      "退避したフォントを確認できません。復旧用ファイルを保全し、カバー生成を停止しています。": [
+        "The backed-up font could not be verified. Recovery files are retained and cover generation remains stopped."
+      ],
+      "送らない情報": [
+        "Information not sent"
+      ],
+      "送る情報": [
+        "Information sent"
+      ],
+      "送信前に画像を確認してください。": [
+        "Check images before sending."
+      ],
+      "透明性": [
+        "Transparency"
+      ],
+      "通常SEOの基礎とGoogle公式の生成AI検索ガイドを分断せず、根拠のある編集判断に使います。専用掲載保証や独自AIOスコアは使いません。": [
+        "Core SEO practices and Google’s official guidance for generative AI search are used together as evidence for editorial decisions. No special placement guarantee or proprietary AIO score is used."
+      ],
+      "通常のGoogle検索データを判断材料に含めます。": [
+        "Includes standard Google Search data as evidence."
+      ],
+      "通常のSEOの基礎はGoogleの生成AI検索でも引き続き重要です。独自AIOスコアや掲載保証は使いません。": [
+        "Foundational SEO remains important for Google generative AI search. The product does not use a proprietary AIO score or promise placement."
+      ],
+      "通常の新規記事作成は、公開情報の調査と資料の取得を先に行い、その後にサイト全体の記事情報を使って下書きを作ります。取得先の安全確認にはGoogle Public DNSを使い、公開資料のホスト名だけを送ります。調査・本文・カバーを合わせた予算内で進み、公開は人間の確認後です。": [
+        "Automatic new-article generation first researches and retrieves public sources, then writes a draft using the site-wide article index. Google Public DNS receives only the public source hostname for address safety checks. Research, writing and the cover share one spending limit; a person reviews the draft before publication."
+      ],
+      "通常はOFFで問題ありません。AIが実際に検索・閲覧した情報源かどうかの確認は、OFFでも常に行います。ONにすると、さらにこのWordPressサーバーからURLへ接続できるかを確認します。": [
+        "Normally, off is fine. Verification that a source was actually searched or viewed by AI always runs even when this is off. When enabled, WordPress also checks whether the URL can be reached from this server."
+      ],
+      "通常はこの概要だけ確認すれば十分です。詳しい扱いは必要な項目だけ開けます。": [
+        "For normal use, this overview is enough. Open only the details you need."
+      ],
+      "通常は品質だけ選べば使えます": [
+        "Normally, you only need to choose quality"
+      ],
+      "通常は変更不要です": [
+        "Normally, no change is needed"
+      ],
+      "通常は追加設定不要です": [
+        "Normally, no additional setup is needed"
+      ],
+      "通常利用に必要": [
+        "Required for normal use"
+      ],
+      "通常運転": [
+        "Normal operation"
+      ],
+      "通知メール": [
+        "Notification email"
+      ],
+      "通知・確認待ち・再確認間隔": [
+        "Notifications, review queue, and recheck interval"
+      ],
+      "連携サービス": [
+        "Integrations"
+      ],
+      "進行中の仕事は状態ごとに分けています。": [
+        "Work in progress is separated by status."
+      ],
+      "運営の基本": [
+        "Operation basics"
+      ],
+      "運営者が何を目指しているかは推測だけでは確定できません。": [
+        "The operator’s goal cannot be determined from inference alone."
+      ],
+      "運営者が明示したサイト目的・編集方針を原稿生成へ反映します。現在は「今日のおすすめ」の順位決定には使用しません。": [
+        "Applies the site purpose and editorial policy explicitly provided by the operator to draft generation. It is not currently used to rank Today’s recommendations."
+      ],
+      "運営者が明示したルールを、公開記事から観測した文体傾向より優先します。": [
+        "Rules explicitly provided by the operator take priority over writing tendencies observed from published articles."
+      ],
+      "運営者が明示した継続的な文章・構成ルールはまだ登録されていません。": [
+        "No ongoing writing or structure rules explicitly provided by the operator have been registered yet."
+      ],
+      "運営者が編集プロファイルへ明示した事実・方針です。": [
+        "Facts and policies explicitly provided by the operator in the Editorial Profile."
+      ],
+      "運営者の入力を正本にし、公開記事から読み取った現在の傾向は参考情報として分けて扱います。": [
+        "Your input is authoritative. Current tendencies detected from published articles are kept separate as reference information."
+      ],
+      "運営者の背景・経験": [
+        "Operator background and experience"
+      ],
+      "運営者入力を公開サイトの傾向より優先し、情報不足は推測で埋めません。": [
+        "Operator input takes priority over published-site tendencies, and missing information is not filled in by guessing."
+      ],
+      "運営者方針": [
+        "Operator policy"
+      ],
+      "運営者方針ではありません": [
+        "Not an operator policy"
+      ],
+      "運営者独自の情報源ルールは未登録です。原稿作成時は、内容に応じて公的機関、現行法令、査読論文、企業公式一次情報などを優先し、必要な根拠を確認できない場合は処理を停止する既定ルールを使います。": [
+        "No operator-specific source rules are registered. When creating a draft, the default rules prioritize sources appropriate to the topic, such as public authorities, current laws and regulations, peer-reviewed research, and official first-party company information, and stop processing when required evidence cannot be verified."
+      ],
+      "運営者独自の方針は未登録です。製品側は通常のSEOをGoogleの生成AI検索から切り離さず、読者第一の有用性、固有の経験・価値、クロール可能性、内部リンク、検索データなど確認できる根拠を使います。AI検索専用の謎のスコアや掲載保証は使いません。": [
+        "No operator-specific policy is registered. The product does not separate ordinary SEO from Google’s generative AI search; it uses verifiable evidence such as people-first usefulness, distinctive experience and value, crawlability, internal links, and search data. It does not use opaque AI-search-only scores or promise placement."
+      ],
+      "運転・設定の状況": [
+        "Operation & settings status"
+      ],
+      "適用": [
+        "Apply"
+      ],
+      "選んだ通貨で今月の予算を入力します。安全判定は内部でUSDへ換算して行います。": [
+        "Enter this month’s budget in the selected currency. Safety decisions are converted to USD internally."
+      ],
+      "開始できる見込み": [
+        "Expected to be able to start"
+      ],
+      "開始前に確保する最大安全枠": [
+        "Maximum safety reserve before starting"
+      ],
+      "開始時刻": [
+        "Start time"
+      ],
+      "開発・受入用のEngineering版です。": [
+        "This is an Engineering build for development and acceptance testing."
+      ],
+      "関連設定を確認する": [
+        "Review related settings"
+      ],
+      "閲覧数": [
+        "Views"
+      ],
+      "閲覧権限のない記事": [
+        "Article access restricted"
+      ],
+      "高": [
+        "High"
+      ],
+      "／ 最大試行": [
+        "/ maximum attempts"
+      ],
+      "WordPress公式のMCP Adapter%1$sを使う、任意の読み取り専用連携です。MCP連携%2$sの依存関係検査はWordPress 6.9以上とMCP Adapter v%3$s以上を条件にします。版の条件だけでは接続互換性を確認できません。Adapter 0.7.xと未試験のクライアント構成は未対応・要検証です。": [
+        "This optional read-only integration uses the official WordPress MCP Adapter%1$s. The MCP dependency check%2$s requires WordPress 6.9 or later and MCP Adapter v%3$s or later. Meeting the version condition does not confirm connection compatibility. Adapter 0.7.x and untested client configurations are not yet supported and require validation."
+      ],
+      "を開き、配布版を確認します。最新版をAEDの対応確認済み版とは扱わず、導入する版とクライアント構成の検証状況を確認してください。": [
+        " and check the available releases. A latest release is not automatically validated for AED; check the validation status of the version and client configuration before installing it."
+      ],
+      "この「連携サービス」画面へ戻って再読み込みします。依存関係の条件を満たすと設定欄が利用できます。表示されたことだけで実接続の互換性が確認済みとは限りません。": [
+        "Return to this Integrations screen and reload it. The settings become available when the dependency conditions are met. Their availability does not confirm compatibility of a live connection."
+      ],
+      "依存関係検査の最低条件はWordPress 6.9以上、MCP Adapter v%s以上です。実際の接続構成の互換性確認は別です。": [
+        "The dependency check requires WordPress 6.9 or later and MCP Adapter v%s or later. Compatibility of the actual connection configuration is a separate check."
+      ],
+      "依存関係検査はv%1$s以上と必要なAPIの存在を条件にしています。現在: %2$s。この検査は実接続の安全性や互換性の確認ではありません。": [
+        "The dependency check requires v%1$s or later and the required APIs. Detected: %2$s. This check does not verify the security or compatibility of a live connection."
+      ],
+      "WordPress公式のMCP Adapter%1$sを使う、任意の読み取り専用連携です。MCP連携%2$sにはWordPress 6.9以上とMCP Adapter v%3$sの標準プラグインが必要です。版と読み込まれた実装の一致も確認します。Adapter 0.7.x・その他の版・未試験のクライアント構成は未対応です。実際の接続互換性の確認は別です。": [
+        "This optional read-only integration uses the official WordPress MCP Adapter%1$s. MCP integration%2$s requires WordPress 6.9 or later and the canonical standalone MCP Adapter v%3$s plugin. The version and loaded implementation must also match. Adapter 0.7.x, other versions, and untested client configurations are not supported. Live connection compatibility is a separate check."
+      ],
+      "を開き、v0.6.1の配布ZIP「mcp-adapter.zip」を保存します。別の版や最新版を代わりに使わず、利用するクライアント構成の検証状況も確認してください。": [
+        " and save the v0.6.1 release ZIP, mcp-adapter.zip. Do not substitute another or the latest version; also check the validation status of your client configuration."
+      ],
+      "この「連携サービス」画面へ戻って再読み込みします。対応する標準プラグインの有効化と実装の一致を確認できると設定欄が利用できます。表示されたことだけで実接続の互換性が確認済みとは限りません。": [
+        "Return to this Integrations screen and reload it. Settings become available when the supported canonical plugin is active and its implementation identity matches. Their availability does not confirm live connection compatibility."
+      ],
+      "必要環境はWordPress 6.9以上とMCP Adapter v%sの標準プラグインです。別版・無効化・実装の不一致ではMCP連携を開きません。実際の接続構成の互換性確認は別です。": [
+        "WordPress 6.9 or later and the canonical standalone MCP Adapter v%s plugin are required. MCP integration stays closed for other versions, inactive plugins, or mismatched implementations. Live connection compatibility is a separate check."
+      ],
+      "対応する標準プラグインはv%1$sです。検出した版: %2$s。有効化、版、読み込まれた実装と必要なAPIの一致を確認できないため、このMCP連携は利用できません。": [
+        "The supported canonical standalone plugin is v%1$s. Detected version: %2$s. This MCP integration is unavailable because activation, version, loaded implementation, or required APIs could not be verified."
+      ],
+      "対応するMCP Adapterを確認できません。": [
+        "The supported MCP Adapter could not be verified."
+      ],
+      "MCP設定はONです。対応する依存関係と接続条件を満たす場合だけ、許可済み情報を読み取れます。": [
+        "The MCP setting is ON. Allowlisted information can be read only when supported dependencies and connection requirements are met."
+      ],
+      "WordPress MCP Adapter v%sの標準プラグインが有効で、版と読み込まれた実装が一致することを確認できないため、MCP連携は有効にしません。": [
+        "MCP integration will not be enabled because the canonical standalone WordPress MCP Adapter v%s plugin could not be verified as active with matching version and loaded implementation."
+      ]
+    }
+  }
+}

@@ -1,0 +1,759 @@
+{
+  "schema": "aedfw-sdk-cached-notices/v1",
+  "templates": [
+    {
+      "source": "You have purchased a %s license.",
+      "ja": "%sのライセンスを購入しました。",
+      "en_US": "You have purchased a %s license.",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    },
+    {
+      "source": "Your %s license was successfully deactivated.",
+      "ja": "%sのライセンスを無効にしました。",
+      "en_US": "Your %s license was successfully deactivated.",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    },
+    {
+      "source": "Diagnostic data will no longer be sent from %s to %s.",
+      "ja": "%sから%sへの診断データ送信を停止しました。",
+      "en_US": "Diagnostic data will no longer be sent from %s to %s.",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    },
+    {
+      "source": "A confirmation email was just sent to %s. The email owner must confirm the update within the next 4 hours.",
+      "ja": "%sに確認メールを送信しました。メールの所有者は4時間以内に変更を確認してください。",
+      "en_US": "A confirmation email was just sent to %s. The email owner must confirm the update within the next 4 hours.",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    },
+    {
+      "source": "A confirmation email was just sent to %s. You must confirm the update within the next 4 hours. If you cannot find the email, please check your spam folder.",
+      "ja": "%sに確認メールを送信しました。4時間以内に変更を確認してください。メールが見つからない場合は、迷惑メールフォルダーを確認してください。",
+      "en_US": "A confirmation email was just sent to %s. You must confirm the update within the next 4 hours. If you cannot find the email, please check your spam folder.",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    },
+    {
+      "source": "%s opt-in was successfully completed.",
+      "ja": "%sのデータ共有への同意が完了しました。",
+      "en_US": "%s opt-in was successfully completed.",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    },
+    {
+      "source": "Opt in to make \"%s\" better!",
+      "ja": "「%s」の改善のためにデータ共有に同意してください。",
+      "en_US": "Opt in to make \"%s\" better!",
+      "argument_ownership": "user-data",
+      "reason": "Finite SDK notice template: product/plan names, site addresses or email values are data, never label translation inputs."
+    }
+  ],
+  "exact_messages": [
+    {
+      "source": "Activate license on all pending sites.",
+      "ja": "保留中のサイトすべてでライセンスを有効にする。",
+      "en_US": "Activate license on all pending sites."
+    },
+    {
+      "source": "Activate license on all sites in the network.",
+      "ja": "ネットワーク上にあるすべてのサイトのライセンスを有効にする。",
+      "en_US": "Activate license on all sites in the network."
+    },
+    {
+      "source": "Add-on must be deployed to WordPress.org or Freemius.",
+      "ja": "アドオンが WordPress.org か Freemius にデプロイされている必要があります。",
+      "en_US": "Add-on must be deployed to WordPress.org or Freemius."
+    },
+    {
+      "source": "An unknown error has occurred.",
+      "ja": "原因不明のエラーが発生しました。",
+      "en_US": "An unknown error has occurred."
+    },
+    {
+      "source": "Apply on all pending sites.",
+      "ja": "保留中のサイトすべてに反映させる。",
+      "en_US": "Apply on all pending sites."
+    },
+    {
+      "source": "Apply on all sites in the network.",
+      "ja": "ネットワーク上にあるすべてのサイトに対して反映させる。",
+      "en_US": "Apply on all sites in the network."
+    },
+    {
+      "source": "Apply to become an affiliate",
+      "ja": "アフィリエイトに応募する",
+      "en_US": "Apply to become an affiliate"
+    },
+    {
+      "source": "Are you sure you want to delete all Freemius data?",
+      "ja": "ほんとうに全ての Freemius データを削除しますか?",
+      "en_US": "Are you sure you want to delete all Freemius data?"
+    },
+    {
+      "source": "Are you sure you want to proceed?",
+      "ja": "本当に続行していいですか?",
+      "en_US": "Are you sure you want to proceed?"
+    },
+    {
+      "source": "As we reserve 30 days for potential refunds, we only pay commissions that are older than 30 days.",
+      "ja": "30日間の返金期間があるため、コミッションのお支払いは30日以降になります。",
+      "en_US": "As we reserve 30 days for potential refunds, we only pay commissions that are older than 30 days."
+    },
+    {
+      "source": "Associate with the license owner's account.",
+      "ja": "ライセンス所有者のアカウントへ関連付けます。",
+      "en_US": "Associate with the license owner's account."
+    },
+    {
+      "source": "Auto installation only works for opted-in users.",
+      "ja": "自動インストールはオプトインしたユーザのみで動作します。",
+      "en_US": "Auto installation only works for opted-in users."
+    },
+    {
+      "source": "By changing the user, you agree to transfer the account ownership to:",
+      "ja": "ユーザーを変更すると、次のユーザーへアカウントの所有権を移すことに同意したものとします。",
+      "en_US": "By changing the user, you agree to transfer the account ownership to:"
+    },
+    {
+      "source": "Can't find your license key?",
+      "ja": "ライセンスキーは見つかりませんか?",
+      "en_US": "Can't find your license key?"
+    },
+    {
+      "source": "Cancelling the subscription",
+      "ja": "解約処理中",
+      "en_US": "Cancelling the subscription"
+    },
+    {
+      "source": "Cancelling the trial will immediately block access to all premium features. Are you sure?",
+      "ja": "トライアルをキャンセルするとすぐにすべてのプレミアム機能へのアクセスができなくなります。本当に実行しますか?",
+      "en_US": "Cancelling the trial will immediately block access to all premium features. Are you sure?"
+    },
+    {
+      "source": "Click here to use the plugin anonymously",
+      "ja": "匿名でプラグインを使用するにはこちらをクリック",
+      "en_US": "Click here to use the plugin anonymously"
+    },
+    {
+      "source": "Deactivating your license will block all premium features, but will enable activating the license on another site. Are you sure you want to proceed?",
+      "ja": "ライセンスを無効化するとすべてのプレミアム機能が使えなくなりますが、他のサイトでライセンスを有効にすることができるようになります。本当に実行しますか？",
+      "en_US": "Deactivating your license will block all premium features, but will enable activating the license on another site. Are you sure you want to proceed?"
+    },
+    {
+      "source": "Disabling white-label mode",
+      "ja": "製品名非表示モードを無効化中",
+      "en_US": "Disabling white-label mode"
+    },
+    {
+      "source": "Don't have a license key?",
+      "ja": "ライセンスキーをお持ちではありませんか?",
+      "en_US": "Don't have a license key?"
+    },
+    {
+      "source": "Download Latest Free Version",
+      "ja": "最新のフリーバージョンをダウンロード",
+      "en_US": "Download Latest Free Version"
+    },
+    {
+      "source": "Download the latest version",
+      "ja": "最新版をダウンロード",
+      "en_US": "Download the latest version"
+    },
+    {
+      "source": "Due to violation of our affiliation terms, we decided to temporarily block your affiliation account. If you have any questions, please contact support.",
+      "ja": "アフィリエイト規約違反により、アフィリエイトアカウントを一時的に凍結させていただきました。ご質問等がありましたら、サポートにお問い合わせください。",
+      "en_US": "Due to violation of our affiliation terms, we decided to temporarily block your affiliation account. If you have any questions, please contact support."
+    },
+    {
+      "source": "Enabling white-label mode",
+      "ja": "製品名非表示モードを有効化中",
+      "en_US": "Enabling white-label mode"
+    },
+    {
+      "source": "Enter the email address you've used during the purchase and we will resend you the license key.",
+      "ja": "購入時に使用したメールアドレスを入力してください。ライセンスキーを再送します。",
+      "en_US": "Enter the email address you've used during the purchase and we will resend you the license key."
+    },
+    {
+      "source": "Enter the email address you've used for the upgrade below and we will resend you the license key.",
+      "ja": "アップグレードに使用したメールアドレスを下に入力してください。そうすれば、ライセンスキーをお送りします。",
+      "en_US": "Enter the email address you've used for the upgrade below and we will resend you the license key."
+    },
+    {
+      "source": "Error received from the server:",
+      "ja": "サーバーからエラーを受信しました。",
+      "en_US": "Error received from the server:"
+    },
+    {
+      "source": "Extra domains where you will be marketing the product from.",
+      "ja": "プロダクトフォームのマーケティングを行う追加ドメイン名。",
+      "en_US": "Extra domains where you will be marketing the product from."
+    },
+    {
+      "source": "Freemius SDK couldn't find the plugin's main file. Please contact sdk@freemius.com with the current error.",
+      "ja": "Freemius SDK がプラグインのメインファイルを見つけることができませんでした。現在のエラーを添えて  sdk@freemius.com に連絡してください。",
+      "en_US": "Freemius SDK couldn't find the plugin's main file. Please contact sdk@freemius.com with the current error."
+    },
+    {
+      "source": "Get commission for automated subscription renewals.",
+      "ja": "サブスクリプションの自動更新でコミッションを得ましょう。",
+      "en_US": "Get commission for automated subscription renewals."
+    },
+    {
+      "source": "How to upload and activate?",
+      "ja": "アップロードと有効化の方法",
+      "en_US": "How to upload and activate?"
+    },
+    {
+      "source": "I can't pay for it anymore",
+      "ja": "もう払うことができません",
+      "en_US": "I can't pay for it anymore"
+    },
+    {
+      "source": "I couldn't understand how to make it work",
+      "ja": "どうしたら動作するか分かりませんでした。",
+      "en_US": "I couldn't understand how to make it work"
+    },
+    {
+      "source": "I don't like to share my information with you",
+      "ja": "自分の情報を共有したくありません",
+      "en_US": "I don't like to share my information with you"
+    },
+    {
+      "source": "If you click it, this decision will be delegated to the sites administrators.",
+      "ja": "決定をサイトの管理者に委任するにはクリックしてください。",
+      "en_US": "If you click it, this decision will be delegated to the sites administrators."
+    },
+    {
+      "source": "Install Free Version Update Now",
+      "ja": "フリーバージョンの更新を今すぐインストール",
+      "en_US": "Install Free Version Update Now"
+    },
+    {
+      "source": "It looks like the license could not be activated.",
+      "ja": "ライセンスの有効化ができませんでした。",
+      "en_US": "It looks like the license could not be activated."
+    },
+    {
+      "source": "It looks like the license deactivation failed.",
+      "ja": "ライセンスの無効化ができませんでした。",
+      "en_US": "It looks like the license deactivation failed."
+    },
+    {
+      "source": "It looks like you are not in trial mode anymore so there's nothing to cancel :)",
+      "ja": "すでにトライアルモードではないようなので、キャンセルする必要はありません :)",
+      "en_US": "It looks like you are not in trial mode anymore so there's nothing to cancel :)"
+    },
+    {
+      "source": "It looks like your site currently doesn't have an active license.",
+      "ja": "サイトは有効なライセンスを持っていないようです。",
+      "en_US": "It looks like your site currently doesn't have an active license."
+    },
+    {
+      "source": "It seems like one of the authentication parameters is wrong. Update your Public Key, Secret Key & User ID, and try again.",
+      "ja": "認証パラメータの1つが間違っているようです。 公開鍵、秘密鍵、ユーザーIDを更新して、もう一度お試しください。",
+      "en_US": "It seems like one of the authentication parameters is wrong. Update your Public Key, Secret Key & User ID, and try again."
+    },
+    {
+      "source": "It's not what I was looking for",
+      "ja": "探していたものではありません",
+      "en_US": "It's not what I was looking for"
+    },
+    {
+      "source": "Kindly share what didn't work so we can fix it for future users...",
+      "ja": "将来のユーザーのために修正できるよう、何が動作しなかったのかどうか共有してください…",
+      "en_US": "Kindly share what didn't work so we can fix it for future users..."
+    },
+    {
+      "source": "Kindly tell us the reason so we can improve.",
+      "ja": "改善できるよう、どうか理由を教えてください。",
+      "en_US": "Kindly tell us the reason so we can improve."
+    },
+    {
+      "source": "Latest Free Version Installed",
+      "ja": "最新のフリーバージョンがインストールされました",
+      "en_US": "Latest Free Version Installed"
+    },
+    {
+      "source": "Never miss an important update",
+      "ja": "重要な更新を見逃さないために",
+      "en_US": "Never miss an important update"
+    },
+    {
+      "source": "Opt in to get email notifications for security & feature updates, educational content, and occasional offers, and to share some basic WordPress environment info.",
+      "ja": "セキュリティ更新・機能更新・使い方・特典のメール通知を受け取り、基本的なWordPress環境情報を共有できます。",
+      "en_US": "Opt in to get email notifications for security & feature updates, educational content, and occasional offers, and to share some basic WordPress environment info."
+    },
+    {
+      "source": "Paid add-on must be deployed to Freemius.",
+      "ja": "有料アドオンは Freemius にデプロイされている必要があります。",
+      "en_US": "Paid add-on must be deployed to Freemius."
+    },
+    {
+      "source": "PayPal account email address",
+      "ja": "PayPal アカウントのメールアドレス",
+      "en_US": "PayPal account email address"
+    },
+    {
+      "source": "Payouts are in USD and processed monthly via PayPal.",
+      "ja": "お支払いは USD かつ PayPal 経由で毎月行われます。",
+      "en_US": "Payouts are in USD and processed monthly via PayPal."
+    },
+    {
+      "source": "Please contact us with the following message:",
+      "ja": "以下のメッセージとともに私たちに連絡をください。",
+      "en_US": "Please contact us with the following message:"
+    },
+    {
+      "source": "Please enter the license key that you received in the email right after the purchase:",
+      "ja": "購入後すぐにメールで受け取ったライセンスキーを入力してください:",
+      "en_US": "Please enter the license key that you received in the email right after the purchase:"
+    },
+    {
+      "source": "Please enter the license key to enable the debug mode:",
+      "ja": "デバッグモードを有効化するため、ライセンスキーを入力してください。",
+      "en_US": "Please enter the license key to enable the debug mode:"
+    },
+    {
+      "source": "Please feel free to provide any relevant website or social media statistics, e.g. monthly unique site visits, number of email subscribers, followers, etc. (we will keep this information confidential).",
+      "ja": "関連するウェブサイト・ソーシャルメディアの統計があれば入力してください。月間訪問者数、メールの購読者数、フォロワー数などです。機密情報として扱います。",
+      "en_US": "Please feel free to provide any relevant website or social media statistics, e.g. monthly unique site visits, number of email subscribers, followers, etc. (we will keep this information confidential)."
+    },
+    {
+      "source": "Please follow these steps to complete the upgrade",
+      "ja": "アップグレードを完了するには以下の手順を完了させてください。",
+      "en_US": "Please follow these steps to complete the upgrade"
+    },
+    {
+      "source": "Please let us know if you'd like us to contact you for security & feature updates, educational content, and occasional offers:",
+      "ja": "セキュリティや機能のアップデート、学習用用コンテンツ、およびオファーについてお問い合わせを希望される場合は、お知らせください。",
+      "en_US": "Please let us know if you'd like us to contact you for security & feature updates, educational content, and occasional offers:"
+    },
+    {
+      "source": "Please note that we will not be able to grandfather outdated pricing for renewals/new subscriptions after a cancellation. If you choose to renew the subscription manually in the future, after a price increase, which typically occurs once a year, you will be charged the updated price.",
+      "ja": "解約後に更新・再契約する場合、以前の価格は適用できません。通常年1回の価格改定後に手動で更新すると、その時点の価格が適用されます。",
+      "en_US": "Please note that we will not be able to grandfather outdated pricing for renewals/new subscriptions after a cancellation. If you choose to renew the subscription manually in the future, after a price increase, which typically occurs once a year, you will be charged the updated price."
+    },
+    {
+      "source": "Please provide your full name.",
+      "ja": "フルネームを入力してください。",
+      "en_US": "Please provide your full name."
+    },
+    {
+      "source": "Plugin is a \"Serviceware\" which means it does not have a premium code version.",
+      "ja": "プラグインはプレミアムコードバージョンのない「サービスウェア」です。",
+      "en_US": "Plugin is a \"Serviceware\" which means it does not have a premium code version."
+    },
+    {
+      "source": "Premium add-on version already installed.",
+      "ja": "プレミアムアドオンバージョンはすでにインストール済みです。",
+      "en_US": "Premium add-on version already installed."
+    },
+    {
+      "source": "Premium version already active.",
+      "ja": "プレミアムバージョンはすでに有効になっています。",
+      "en_US": "Premium version already active."
+    },
+    {
+      "source": "Requires WordPress Version",
+      "ja": "必要な WordPress のバージョン",
+      "en_US": "Requires WordPress Version"
+    },
+    {
+      "source": "Seems like we are having some temporary issue with your trial cancellation. Please try again in few minutes.",
+      "ja": "トライアルのキャンセルに一時的な問題がありました。数分後に再度お試しください。",
+      "en_US": "Seems like we are having some temporary issue with your trial cancellation. Please try again in few minutes."
+    },
+    {
+      "source": "Seems like you got the latest release.",
+      "ja": "最新版を取得できました。",
+      "en_US": "Seems like you got the latest release."
+    },
+    {
+      "source": "Site successfully opted in.",
+      "ja": "サイトのオプトインに成功しました。",
+      "en_US": "Site successfully opted in."
+    },
+    {
+      "source": "Social media (Facebook, Twitter, etc.)",
+      "ja": "ソーシャルメディア(Facebook、Twitter、その他)",
+      "en_US": "Social media (Facebook, Twitter, etc.)"
+    },
+    {
+      "source": "Sorry for the inconvenience and we are here to help if you give us a chance.",
+      "ja": "ご迷惑をおかけしてすいません。もし機会をいただけたらお手伝いをします。",
+      "en_US": "Sorry for the inconvenience and we are here to help if you give us a chance."
+    },
+    {
+      "source": "Sorry, we could not complete the email update. Another user with the same email is already registered.",
+      "ja": "メールアドレスのアップデートを完了できませんでした。他のユーザーがすでに同じメールアドレスで登録しているようです。",
+      "en_US": "Sorry, we could not complete the email update. Another user with the same email is already registered."
+    },
+    {
+      "source": "Thank you for applying for our affiliate program, unfortunately, we've decided at this point to reject your application. Please try again in 30 days.",
+      "ja": "アフィリエイトアカウントに応募いただきありがとうございます。残念ながら現時点では申請を受理することができませんでした。30日後に改めてお申込みください。",
+      "en_US": "Thank you for applying for our affiliate program, unfortunately, we've decided at this point to reject your application. Please try again in 30 days."
+    },
+    {
+      "source": "Thank you for applying for our affiliate program, we'll review your details during the next 14 days and will get back to you with further information.",
+      "ja": "アフィリエイトプログラムに応募いただきありがとうございます。14日以内にお申し込み詳細をレビューし、改めてご連絡いたします。",
+      "en_US": "Thank you for applying for our affiliate program, we'll review your details during the next 14 days and will get back to you with further information."
+    },
+    {
+      "source": "Thank you so much for using our products!",
+      "ja": "プロダクトのご利用ありがとうございます！",
+      "en_US": "Thank you so much for using our products!"
+    },
+    {
+      "source": "The installation process has started and may take a few minutes to complete. Please wait until it is done - do not refresh this page.",
+      "ja": "インストールプロセスが開始され、数分で完了します。完了までしばらくお待ちください。ページのリフレッシュなどは行わないでください。",
+      "en_US": "The installation process has started and may take a few minutes to complete. Please wait until it is done - do not refresh this page."
+    },
+    {
+      "source": "The remote plugin package does not contain a folder with the desired slug and renaming did not work.",
+      "ja": "リモートプラグインパッケージには、目的のスラッグを含むフォルダが含まれていないため、リねームが機能しませんでした。",
+      "en_US": "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+    },
+    {
+      "source": "This plugin has not been marked as compatible with your version of WordPress.",
+      "ja": "このプラグインはインストールされた WordPress のバージョンに互換性がありません。",
+      "en_US": "This plugin has not been marked as compatible with your version of WordPress."
+    },
+    {
+      "source": "This plugin has not been tested with your current version of WordPress.",
+      "ja": "このプラグインはインストールされた WordPress のバージョンでは検証されていません。",
+      "en_US": "This plugin has not been tested with your current version of WordPress."
+    },
+    {
+      "source": "Unable to connect to the filesystem. Please confirm your credentials.",
+      "ja": "ファイルシステムに接続できません。視覚情報を確認してください。",
+      "en_US": "Unable to connect to the filesystem. Please confirm your credentials."
+    },
+    {
+      "source": "Updates, announcements, marketing, no spam",
+      "ja": "更新、発表、マーケティング、スパムなし",
+      "en_US": "Updates, announcements, marketing, no spam"
+    },
+    {
+      "source": "Upload and activate the downloaded version",
+      "ja": "ダウンロードしたバージョンをアップロードして有効化",
+      "en_US": "Upload and activate the downloaded version"
+    },
+    {
+      "source": "We can't see any active licenses associated with that email address, are you sure it's the right address?",
+      "ja": "メールアドレスに関連付けられた有効なライセンスが見つかりません。メールアドレスが正しいか確認してください。",
+      "en_US": "We can't see any active licenses associated with that email address, are you sure it's the right address?"
+    },
+    {
+      "source": "We couldn't find your email address in the system, are you sure it's the right address?",
+      "ja": "システムではメールアドレスを見つけることができませんでした。メールアドレスが正しいか確認してください。",
+      "en_US": "We couldn't find your email address in the system, are you sure it's the right address?"
+    },
+    {
+      "source": "We couldn't load the add-ons list. It's probably an issue on our side, please try to come back in few minutes.",
+      "ja": "追加機能の一覧を読み込めませんでした。サービス側に問題がある可能性があります。数分後に再度確認してください。",
+      "en_US": "We couldn't load the add-ons list. It's probably an issue on our side, please try to come back in few minutes."
+    },
+    {
+      "source": "We're excited to introduce the Freemius network-level integration.",
+      "ja": "Freemiusのネットワーク全体の連携を利用できます。",
+      "en_US": "We're excited to introduce the Freemius network-level integration."
+    },
+    {
+      "source": "Website, email, and social media statistics (optional)",
+      "ja": "ウェブサイト、メール、ソーシャルメディアの統計（任意）",
+      "en_US": "Website, email, and social media statistics (optional)"
+    },
+    {
+      "source": "What price would you feel comfortable paying?",
+      "ja": " 支払ってもよいと思う価格はいくらですか?",
+      "en_US": "What price would you feel comfortable paying?"
+    },
+    {
+      "source": "What you've been looking for?",
+      "ja": "探していたのは何ですか?",
+      "en_US": "What you've been looking for?"
+    },
+    {
+      "source": "WordPress.org Plugin Page",
+      "ja": "WordPress.org のプラグインページ",
+      "en_US": "WordPress.org Plugin Page"
+    },
+    {
+      "source": "You already utilized a trial before.",
+      "ja": "以前すでに試用版を利用しました。",
+      "en_US": "You already utilized a trial before."
+    },
+    {
+      "source": "You do not have a valid license to access the premium version.",
+      "ja": "プレミアムバージョンにアクセスできる有効なライセンス持っていません。",
+      "en_US": "You do not have a valid license to access the premium version."
+    },
+    {
+      "source": "You've already opted-in to our usage-tracking, which helps us keep improving them.",
+      "ja": "プロダクトの改善に役立つ使用状況のトラッキングにすでにオプトインしています。",
+      "en_US": "You've already opted-in to our usage-tracking, which helps us keep improving them."
+    },
+    {
+      "source": "Your affiliation account was temporarily suspended.",
+      "ja": "アフィリエイトアカウントは一時的に停止されました。",
+      "en_US": "Your affiliation account was temporarily suspended."
+    },
+    {
+      "source": "Your email has been successfully verified - you are AWESOME!",
+      "ja": "あなたのメールアドレスの承認が完了しました。すごい！",
+      "en_US": "Your email has been successfully verified - you are AWESOME!"
+    },
+    {
+      "source": "Your free trial has expired. You can still continue using all our free features.",
+      "ja": "フリートライアル期間が終了しました。無料で使える機能は引き続き利用可能です。",
+      "en_US": "Your free trial has expired. You can still continue using all our free features."
+    },
+    {
+      "source": "Your license has been cancelled. If you think it's a mistake, please contact support.",
+      "ja": "ライセンスはキャンセルされました。もしそれが間違いだと思うならサポートに連絡してください。",
+      "en_US": "Your license has been cancelled. If you think it's a mistake, please contact support."
+    },
+    {
+      "source": "Your license was successfully activated.",
+      "ja": "ライセンスの有効化が成功しました。",
+      "en_US": "Your license was successfully activated."
+    },
+    {
+      "source": "Your name was successfully updated.",
+      "ja": "名前のアップデートが成功しました。",
+      "en_US": "Your name was successfully updated."
+    },
+    {
+      "source": "Your plan was successfully upgraded.",
+      "ja": "プランのアップグレードが成功しました。",
+      "en_US": "Your plan was successfully upgraded."
+    },
+    {
+      "source": "Your trial has been successfully started.",
+      "ja": "トライアル版の利用を開始しました。",
+      "en_US": "Your trial has been successfully started."
+    },
+    {
+      "source": "send me security & feature updates, educational content and offers.",
+      "ja": "セキュリティと機能のアップデート、学習用コンテンツやオファーを送ってください。",
+      "en_US": "send me security & feature updates, educational content and offers."
+    },
+    {
+      "source": "the installation instructions",
+      "ja": "インストール手順",
+      "en_US": "the installation instructions"
+    },
+    {
+      "source": "the product's support email address",
+      "ja": "製品のサポートメールアドレス",
+      "en_US": "the product's support email address"
+    },
+    {
+      "source": "Invalid site details collection.",
+      "ja": "サイト情報の収集内容が正しくありません。",
+      "en_US": "Invalid site details collection."
+    },
+    {
+      "source": "Account is pending activation. Please check your email and click the link to activate your account and then submit the affiliate form again.",
+      "ja": "アカウントの有効化を待っています。メールを確認し、リンクをクリックしてアカウントを有効にしてから、アフィリエイト申請フォームを再送信してください。",
+      "en_US": "Account is pending activation. Please check your email and click the link to activate your account and then submit the affiliate form again."
+    },
+    {
+      "source": "seems like the key you entered doesn't match our records.",
+      "ja": "入力したキーは登録内容と一致しません。",
+      "en_US": "seems like the key you entered doesn't match our records."
+    },
+    {
+      "source": "Debug mode was successfully enabled and will be automatically disabled in 60 min. You can also disable it earlier by clicking the \"Stop Debug\" link.",
+      "ja": "デバッグモードを有効にしました。60分後に自動的に無効になります。「デバッグ停止」リンクから手動で停止することもできます。",
+      "en_US": "Debug mode was successfully enabled and will be automatically disabled in 60 min. You can also disable it earlier by clicking the \"Stop Debug\" link."
+    },
+    {
+      "source": "Seems like we are having some temporary issue with your subscription cancellation. Please try again in few minutes.",
+      "ja": "定期購入の解約処理で一時的な問題が発生しています。数分後に再試行してください。",
+      "en_US": "Seems like we are having some temporary issue with your subscription cancellation. Please try again in few minutes."
+    },
+    {
+      "source": "Your plan was successfully activated.",
+      "ja": "プランを有効化しました。",
+      "en_US": "Your plan was successfully activated."
+    }
+  ],
+  "titles": [
+    {
+      "source": "Thanks!",
+      "ja": "ありがとうございます。",
+      "en_US": "Thanks!"
+    },
+    {
+      "source": "Thanks for upgrading.",
+      "ja": "アップグレードありがとうございます。",
+      "en_US": "Thanks for upgrading."
+    },
+    {
+      "source": "Your plan was successfully activated.",
+      "ja": "プランを有効化しました。",
+      "en_US": "Your plan was successfully activated."
+    },
+    {
+      "source": "Invalid site details collection.",
+      "ja": "サイト情報の収集内容が正しくありません。",
+      "en_US": "Invalid site details collection."
+    }
+  ],
+  "unsupported_cache_policy": "Localized saved-account notice plus Account entry. Known original CTA targets retain their translated meanings and action metadata; unsupported actions are inert and retain source attributes as data-aedfw-source-* metadata. Original notice manager/type/dismiss/user-visibility/IDs/data remain intact; no queue/storage writes.",
+  "fallback": {
+    "title": {
+      "ja": "アカウントのお知らせ",
+      "en_US": "Account notice"
+    },
+    "message": {
+      "ja": "保存済みのアカウント通知があります。最新の内容はアカウント画面で確認してください。",
+      "en_US": "A saved account notice is available. Check Account for current details."
+    },
+    "account": {
+      "ja": "アカウントを開く",
+      "en_US": "Open Account"
+    },
+    "action": {
+      "ja": "アカウント画面で操作を確認",
+      "en_US": "Check this action in Account"
+    }
+  },
+  "actions": [
+    {
+      "source": "Activate",
+      "ja": "有効化",
+      "en_US": "Activate"
+    },
+    {
+      "source": "Activate License",
+      "ja": "ライセンスを有効化",
+      "en_US": "Activate License"
+    },
+    {
+      "source": "Deactivate",
+      "ja": "無効化",
+      "en_US": "Deactivate"
+    },
+    {
+      "source": "Deactivate License",
+      "ja": "ライセンスを無効化",
+      "en_US": "Deactivate License"
+    },
+    {
+      "source": "Cancel",
+      "ja": "キャンセル",
+      "en_US": "Cancel"
+    },
+    {
+      "source": "Cancel Subscription",
+      "ja": "サブスクリプションをキャンセルする",
+      "en_US": "Cancel Subscription"
+    },
+    {
+      "source": "Cancel Trial",
+      "ja": "トライアルをキャンセル",
+      "en_US": "Cancel Trial"
+    },
+    {
+      "source": "Change Plan",
+      "ja": "プラン変更",
+      "en_US": "Change Plan"
+    },
+    {
+      "source": "Upgrade",
+      "ja": "アップグレード",
+      "en_US": "Upgrade"
+    },
+    {
+      "source": "Downgrade",
+      "ja": "プランを下げる",
+      "en_US": "Downgrade"
+    },
+    {
+      "source": "Purchase License",
+      "ja": "ライセンスを購入",
+      "en_US": "Purchase License",
+      "aliases": [
+        "Buy license"
+      ]
+    },
+    {
+      "source": "Download Latest",
+      "ja": "最新版をダウンロード",
+      "en_US": "Download Latest"
+    },
+    {
+      "source": "Download",
+      "ja": "ダウンロード",
+      "en_US": "Download"
+    },
+    {
+      "source": "Update",
+      "ja": "更新",
+      "en_US": "Update"
+    },
+    {
+      "source": "Sync",
+      "ja": "同期",
+      "en_US": "Sync"
+    },
+    {
+      "source": "Sync License",
+      "ja": "ライセンスを同期",
+      "en_US": "Sync License"
+    },
+    {
+      "source": "Contact Us",
+      "ja": "連絡",
+      "en_US": "Contact Us",
+      "aliases": [
+        "Contact"
+      ]
+    },
+    {
+      "source": "Dismiss",
+      "ja": "閉じる",
+      "en_US": "Dismiss",
+      "aliases": [
+        "却下"
+      ]
+    },
+    {
+      "source": "Proceed",
+      "ja": "続ける",
+      "en_US": "Proceed"
+    },
+    {
+      "source": "Opt In",
+      "ja": "オプトイン",
+      "en_US": "Opt In"
+    },
+    {
+      "source": "Opt Out",
+      "ja": "オプトアウト",
+      "en_US": "Opt Out"
+    },
+    {
+      "source": "Stop Debug",
+      "ja": "デバッグを停止",
+      "en_US": "Stop Debug"
+    },
+    {
+      "source": "Edit",
+      "ja": "編集",
+      "en_US": "Edit"
+    },
+    {
+      "source": "Verify Email",
+      "ja": "認証メール",
+      "en_US": "Verify Email"
+    }
+  ],
+  "action_contract_reason": "Only finite reviewed SDK operations may stay live after old-prose migration. Source status/noun entries are excluded; synonym variants have explicit canonical action choices. Unsupported operations defer to Account and retain only finite inert machine/action metadata."
+}

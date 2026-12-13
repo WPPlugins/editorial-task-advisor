@@ -1,0 +1,413 @@
+{
+  "schema": "aedfw-sdk-composed-ui/v1",
+  "ownership": {
+    "product_slug": "ai-editorial-desk-for-wp",
+    "module_id": "37250",
+    "module_type": "plugin",
+    "source": "Pinned SDK2.13.4 builtin REASON_* IDs1–15; complete presentation sentences only, no response/licensing/control values."
+  },
+  "messages": {
+    "localeChecking": {
+      "ja": "表示言語を確認しています。入力内容を保持したまま、確認が終わるまでお待ちください。",
+      "en_US": "Checking the display language. Your input is retained while the check completes."
+    },
+    "localeFramePending": {
+      "ja": "表示言語が変更されました。このページには埋め込み画面があり、入力状態を確認できないため自動では再読み込みしません。入力内容を確認してから再読み込みしてください。",
+      "en_US": "The display language changed. This page contains an embedded frame whose input state cannot be verified, so it will not reload automatically. Check your input before reloading."
+    }
+  },
+  "snooze": {
+    "ja": {
+      "during": "問題の調査中は、この画面を一時的に表示しない",
+      "for": "この画面を表示しない期間",
+      "options": {
+        "3600": "1時間",
+        "86400": "24時間",
+        "604800": "7日",
+        "2592000": "30日"
+      }
+    },
+    "en_US": {
+      "during": "Snooze this panel during troubleshooting",
+      "for": "Snooze this panel for",
+      "options": {
+        "3600": "1 hour",
+        "86400": "24 hours",
+        "604800": "7 days",
+        "2592000": "30 days"
+      }
+    }
+  },
+  "subscription_confirmation_roles": {
+    "downgrade_action": {
+      "source": "Downgrading your plan",
+      "ja": "プランのダウングレード",
+      "en_US": "Downgrading your plan"
+    },
+    "cancel_action": {
+      "source": "Cancelling the subscription",
+      "ja": "サブスクリプションの解約",
+      "en_US": "Cancelling the subscription"
+    },
+    "expiration_sentence": {
+      "source": "%1$s will immediately stop all future recurring payments and your %2$s plan license will expire in %3$s.",
+      "ja": "%1$sを行うと、今後の定期支払いが直ちに停止し、%2$sプランのライセンスは%3$sで期限切れになります。",
+      "en_US": "%1$s will immediately stop all future recurring payments and your %2$s plan license will expire in %3$s."
+    }
+  },
+  "reasons": {
+    "1": {
+      "ja": {
+        "text": "このプラグインはもう不要です",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "I no longer need the plugin",
+        "placeholder": ""
+      }
+    },
+    "2": {
+      "ja": {
+        "text": "ほかのプラグインが見つかりました",
+        "placeholder": "プラグイン名を教えてください"
+      },
+      "en_US": {
+        "text": "I found a better plugin",
+        "placeholder": "What is the plugin name?"
+      }
+    },
+    "3": {
+      "ja": {
+        "text": "このプラグインは短期間だけ必要でした",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "I only needed the plugin for a short period",
+        "placeholder": ""
+      }
+    },
+    "4": {
+      "ja": {
+        "text": "このプラグインでサイトに問題が起きました",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "The plugin broke my site",
+        "placeholder": ""
+      }
+    },
+    "5": {
+      "ja": {
+        "text": "このプラグインが突然動かなくなりました",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "The plugin suddenly stopped working",
+        "placeholder": ""
+      }
+    },
+    "6": {
+      "ja": {
+        "text": "これ以上支払うことができません",
+        "placeholder": "支払える価格を教えてください"
+      },
+      "en_US": {
+        "text": "I cannot pay for it anymore",
+        "placeholder": "What price would you feel comfortable paying?"
+      }
+    },
+    "7": {
+      "ja": {
+        "text": "その他",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "Other",
+        "placeholder": ""
+      }
+    },
+    "8": {
+      "ja": {
+        "text": "このプラグインが動きませんでした",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "The plugin did not work",
+        "placeholder": ""
+      }
+    },
+    "9": {
+      "ja": {
+        "text": "情報を共有したくありません",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "I do not want to share my information",
+        "placeholder": ""
+      }
+    },
+    "10": {
+      "ja": {
+        "text": "使い方が分かりませんでした",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "I could not understand how to make it work",
+        "placeholder": ""
+      }
+    },
+    "11": {
+      "ja": {
+        "text": "このプラグインは便利ですが、必要な機能がありません",
+        "placeholder": "必要な機能を教えてください"
+      },
+      "en_US": {
+        "text": "The plugin is useful, but it does not support the feature I need",
+        "placeholder": "Which feature do you need?"
+      }
+    },
+    "12": {
+      "ja": {
+        "text": "このプラグインが動きません",
+        "placeholder": "動かなかった内容を教えてください"
+      },
+      "en_US": {
+        "text": "The plugin is not working",
+        "placeholder": "Please describe what did not work."
+      }
+    },
+    "13": {
+      "ja": {
+        "text": "求めていたものと違いました",
+        "placeholder": "求めていた内容を教えてください"
+      },
+      "en_US": {
+        "text": "It is not what I was looking for",
+        "placeholder": "What were you looking for?"
+      }
+    },
+    "14": {
+      "ja": {
+        "text": "このプラグインが期待どおりに動きませんでした",
+        "placeholder": "期待していた動作を教えてください"
+      },
+      "en_US": {
+        "text": "The plugin did not work as expected",
+        "placeholder": "What did you expect?"
+      }
+    },
+    "15": {
+      "ja": {
+        "text": "問題を調べるため、一時的に無効化します",
+        "placeholder": ""
+      },
+      "en_US": {
+        "text": "It is a temporary deactivation while I troubleshoot an issue",
+        "placeholder": ""
+      }
+    }
+  },
+  "body_form_presentation": {
+    "ja": {
+      "emailPrompt": "新しいメールアドレスを入力してください:",
+      "emailBoth": "はい、どちらも自分のメールアドレスです",
+      "dismiss": "閉じる",
+      "trialApprove": "承認して試用を開始",
+      "trialDisclosure": "WordPress.orgのガイドラインに準拠するため、無料トライアルを開始する前に、ユーザー情報と機密性のないサイト情報の共有への同意が必要です。これによりプラグインは、バージョン更新の確認とトライアルの有効性確認のため、%service%へ定期的にデータを送信できるようになります。",
+      "bundlePlanTitle": "プラグインのプラン"
+    },
+    "en_US": {
+      "emailPrompt": "Enter the new email address:",
+      "emailBoth": "Yes - both addresses are mine",
+      "dismiss": "Close",
+      "trialApprove": "Approve & Start Trial",
+      "trialDisclosure": "For compliance with the WordPress.org guidelines, before we start the trial we ask that you opt in with your user and non-sensitive site information, allowing the plugin to periodically send data to %service% to check for version updates and to validate your trial.",
+      "bundlePlanTitle": "Plugin Plan"
+    }
+  },
+  "template_module_presentation": {
+    "forms/optout.php": [
+      {
+        "source": "Sharing diagnostic data helps to provide additional functionality that's relevant to your website, avoid WordPress or PHP version incompatibilities that can break the website, and recognize which languages & regions the %s should be translated and tailored to.",
+        "ja": "診断データを共有すると、サイトに適した追加機能を提供し、サイトの不具合につながるWordPressやPHPのバージョンの非互換を回避し、プラグインの翻訳や調整が必要な言語と地域を把握できます。",
+        "en_US": "Sharing diagnostic data helps to provide additional functionality that's relevant to your website, avoid WordPress or PHP version incompatibilities that can break the website, and recognize which languages & regions the %s should be translated and tailored to.",
+        "role": "presentation-module-in-complete-permission-message",
+        "technical_module_enum": "preserved; presentation slot only"
+      },
+      {
+        "source": "To ensure that security & feature updates are automatically delivered directly to your WordPress Admin Dashboard while protecting your license from unauthorized abuse, %2$s needs to view the website’s homepage URL, %1$s version, SDK version, and whether the %1$s is active.",
+        "ja": "セキュリティ更新と機能更新をWordPress管理画面へ自動配信し、ライセンスを不正利用から保護するため、%2$sはサイトのホームページURL、プラグインのバージョン、SDKのバージョン、プラグインの有効状態を確認する必要があります。",
+        "en_US": "To ensure that security & feature updates are automatically delivered directly to your WordPress Admin Dashboard while protecting your license from unauthorized abuse, %2$s needs to view the website’s homepage URL, %1$s version, SDK version, and whether the %1$s is active.",
+        "role": "presentation-module-in-complete-permission-message",
+        "technical_module_enum": "preserved; presentation slot only"
+      },
+      {
+        "source": "By opting out from sharing this information with the updates server, you’ll have to check for new %1$s releases and manually download & install them. Not just a hassle, but missing an update can put your site at risk and cause undue compatibility issues, so we highly recommend keeping these essential permissions on.",
+        "ja": "更新サーバーへの情報共有を停止すると、プラグインの新しいリリースを自分で確認し、手動でダウンロードしてインストールする必要があります。手間がかかるだけでなく、更新の見落としはサイトの安全性や互換性に影響する可能性があります。そのため、これらの必須権限を有効に保つことを強く推奨します。",
+        "en_US": "By opting out from sharing this information with the updates server, you’ll have to check for new %1$s releases and manually download & install them. Not just a hassle, but missing an update can put your site at risk and cause undue compatibility issues, so we highly recommend keeping these essential permissions on.",
+        "role": "presentation-module-in-complete-permission-message",
+        "technical_module_enum": "preserved; presentation slot only"
+      },
+      {
+        "source": "Communication",
+        "ja": "連絡",
+        "en_US": "Communication",
+        "role": "permission-group-communication-title"
+      },
+      {
+        "source": "Diagnostic Info",
+        "ja": "診断情報",
+        "en_US": "Diagnostic Info",
+        "role": "permission-group-diagnostic-title"
+      },
+      {
+        "source": "Extensions",
+        "ja": "拡張機能",
+        "en_US": "Extensions",
+        "role": "permission-group-extension-title"
+      },
+      {
+        "source": "Done",
+        "ja": "完了",
+        "en_US": "Done",
+        "role": "permission-dialog-complete"
+      },
+      {
+        "source": "Stay Connected",
+        "ja": "接続を維持",
+        "en_US": "Stay Connected",
+        "role": "communication-disclaimer-cancel"
+      },
+      {
+        "source": "Keep Sharing",
+        "ja": "共有を維持",
+        "en_US": "Keep Sharing",
+        "role": "diagnostic-disclaimer-cancel"
+      },
+      {
+        "source": "Keep automatic updates",
+        "ja": "自動更新を維持",
+        "en_US": "Keep automatic updates",
+        "role": "essential-disclaimer-cancel"
+      },
+      {
+        "source": "Sharing your name and email allows us to keep you in the loop about new features and important updates, warn you about security issues before they become public knowledge, and send you special offers.",
+        "ja": "名前とメールアドレスを共有すると、新機能や重要な更新のお知らせ、セキュリティ問題が公になる前の警告、特別なご案内を受け取れます。",
+        "en_US": "Sharing your name and email allows us to keep you in the loop about new features and important updates, warn you about security issues before they become public knowledge, and send you special offers.",
+        "role": "complete-communication-disclosure"
+      },
+      {
+        "source": "By clicking \"Opt Out\", %s will no longer be able to view your name and email.",
+        "ja": "「共有を停止」を選択すると、%sは名前とメールアドレスを確認できなくなります。",
+        "en_US": "By clicking \"Opt Out\", %s will no longer be able to view your name and email.",
+        "role": "complete-communication-optout-consequence"
+      },
+      {
+        "source": "By clicking \"Opt Out\", diagnostic data will no longer be sent to %s.",
+        "ja": "「共有を停止」を選択すると、診断データは%sへ送信されなくなります。",
+        "en_US": "By clicking \"Opt Out\", diagnostic data will no longer be sent to %s.",
+        "role": "complete-diagnostic-optout-consequence"
+      },
+      {
+        "source": "For automatic delivery of security & feature updates, and license management & protection, %s needs to:",
+        "ja": "セキュリティ更新と機能更新の自動配信、ライセンスの管理と保護のため、%sは次の情報を確認する必要があります。",
+        "en_US": "For automatic delivery of security & feature updates, and license management & protection, %s needs to:",
+        "role": "complete-essential-disclosure-with-product-slot"
+      },
+      {
+        "source": "For ongoing compatibility with your website, you can optionally allow %s to:",
+        "ja": "サイトとの互換性を継続して保つため、任意で%sに次の情報の確認を許可できます。",
+        "en_US": "For ongoing compatibility with your website, you can optionally allow %s to:",
+        "role": "complete-optional-disclosure-with-product-slot"
+      }
+    ]
+  },
+  "permission_template_contract": {
+    "template": "forms/optout.php",
+    "ownership": "Explicit fs template invocation id37250 only; nearest other SDK template not adopted by route.",
+    "whole_form_roles": 15,
+    "technical_values": "All SDK permission/module/type/action/security/default/enable values unchanged; product HTML slots preserved."
+  },
+  "feedback_instruction": {
+    "ja": "差し支えなければ、このプラグインを無効化する理由を教えてください:",
+    "en_US": "If you have a moment, please let us know why you are deactivating:"
+  },
+  "feedback_presentation_contract": {
+    "boundary": "Exact emitted deactivation script with module37250 and fs_submit_uninstall_reason_37250; footer rendering for manage_options or activate_plugins.",
+    "roles": [
+      "complete feedback action instruction",
+      "whole during-troubleshooting slot",
+      "whole snooze-for slot",
+      "typed duration-code option labels"
+    ],
+    "limited_capability": "Presentation only, no restricted locale endpoint/adapter/action interception; native SDK behavior retained.",
+    "technical_values": "Reason IDs, response values, duration codes, actions, nonces, handlers and SDK module enum remain unchanged."
+  },
+  "license_form_presentation": {
+    "ja": {
+      "other": "その他:",
+      "licenseKey": "ライセンスキーを入力",
+      "single": "1",
+      "unlimited": "無制限",
+      "label": "%1$sサイト用 %2$s ライセンス — %3$s"
+    },
+    "en_US": {
+      "other": "Other:",
+      "licenseKey": "Enter license key",
+      "single": "Single",
+      "unlimited": "Unlimited",
+      "label": "%1$s-Site %2$s License - %3$s"
+    }
+  },
+  "server_body_presentation_contract": {
+    "boundary": "Exact numeric own module plus action; decode only pinned JSON HTML presentation variable, retain handlers and typed values; native activate_plugins users require no locale endpoint.",
+    "roles": [
+      "resend close accessibility title",
+      "saved account email source receipt",
+      "available-license quota/plan/masked value structured complete label",
+      "other-license label and placeholder"
+    ],
+    "license_data": "Cached available license IDs/quota/plan title/masked display only; no plaintext key lookup, no provider call; expected raw label must match typed cached value before conversion.",
+    "foreign": "Unknown module/action/body shape untouched."
+  },
+  "premium_upgrade_presentation": {
+    "ja": {
+      "heading": "新しいバージョンがあります",
+      "buy": "ライセンスを購入",
+      "renew": "ライセンスを更新",
+      "buyLink": "ライセンスを購入する",
+      "renewLink": "ライセンスを更新する",
+      "message": "%1$sの新しいバージョンがあります。バージョン%3$sのセキュリティ更新、機能更新、サポートを利用するには、%2$s。",
+      "cancel": "キャンセル",
+      "close": "閉じる"
+    },
+    "en_US": {
+      "heading": "New Version Available",
+      "buy": "Buy license",
+      "renew": "Renew license",
+      "buyLink": "Buy a license now",
+      "renewLink": "Renew your license now",
+      "message": "There is a new version of %1$s available. %2$s to access version %3$s security & feature updates, and support.",
+      "cancel": "Cancel",
+      "close": "Close"
+    }
+  },
+  "premium_upgrade_presentation_contract": {
+    "owner": "Exact cached own SDK plugin basename plus three pinned metadata slots; shared require_once handler is not adopted by route or .license-expired class.",
+    "whole_message": "Product-name anchor/version are typed preserved slots; one complete localized sentence template.",
+    "scope": "Own checkbox or select-all with a single own expired checkbox only; foreign targets use their original shared SDK handler unchanged.",
+    "provider": "All existing pricing URL metadata remains unchanged; renderer does not access provider or update/transient mutation."
+  },
+  "plugin_deactivation_subscription_roles": [
+    {
+      "source": "Uninstalling the %s will automatically disable the license, which you'll be able to use on another site.",
+      "ja": "%sの無効化では動作を停止し、ファイルは残します。下の選択肢で、定期契約または試用の解約を別に選びます。",
+      "en_US": "Deactivation stops the %s on this site and keeps its files. The choices below control whether to cancel your subscription or trial.",
+      "boundary": "Exact product subscription-cancellation template id37250 with is_license_deactivation strictly false; presentation only."
+    }
+  ],
+  "external_contact_boundary": {
+    "ja": "このお問い合わせ画面はFreemiusの外部サービスです。フォームやCookie同意は提供元の言語設定に従うため、英語で表示される場合があります。",
+    "en_US": "This contact form is provided by the external Freemius service. Its form and cookie consent follow the provider’s language settings and may appear in English."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kawasaki/ai-editorial-desk-for-wp",
+  "description": "Editorial Task Advisor",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "freemius/wordpress-sdk": "2.13.5"
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {}
+  }
+}
